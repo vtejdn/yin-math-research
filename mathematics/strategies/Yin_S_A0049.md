@@ -1044,9 +1044,36 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    The new limiting matrix inherits a finite logarithm from the original limit when the latter has one.
    This does not put any divergence at the torsion-free limit.
    Look for the required small kernels outside these series, testing first the role of growing holonomy in virtually abelian markings.
+   [C2664](../claims/Yin_C_A2664_v1.md#statement) gives a finite test for every nonzero scalar on a prescribed support.
+   Divide by a locally finite normal \(p\)-group, and use the exact size of the simple Artinian right quotient on the remaining elementary amenable group with no nontrivial finite normal subgroup.
+   A nonzero annihilator projects onto at least the reciprocal of that size times the number of coordinates in every finite restriction of its right ideal.
+   The first nonzero layer of a finite augmentation ideal keeps an annihilator after reduction modulo \(p\), even when the annihilator itself maps to zero.
+   [C2665](../claims/Yin_C_A2665_v1.md#statement) uses this test to get exact rank near a common amenable limit of the original and quotient markings with the specified domain condition.
+   The comparison is simultaneous for all complex parameters and uses just a uniform bound on the finite subgroup orders in the remaining quotient.
+   [C2666](../claims/Yin_C_A2666_v1.md#statement) gives a two-generator example beyond the series in C2659.
+   Even with torsion of order \(p\) first at word length \(3n\) and a subgroup of order \(p^{n/2-1}\), the rank agrees with the free metabelian rank for \(4rl<n\) at smaller dimension \(r\) and integer word length bound \(l\).
+   The scale \(rl\) is necessary up to absolute factors.
+   [C2667](../claims/Yin_C_A2667_v1.md#the-tests) excludes the disappearance in C2660 for all metabelian markings, for bounded index in the indicated virtually metabelian class, and through the stated successive extensions.
+   It gives a computable ball test with no series supplied, including a uniform bound for both logarithmic tails on rational expressions in the sense of (1) there.
+   Stop the search in these families.
+   To use C2660 outside them, one would still have to transfer some loss to the torsion-free limit.
+   In particular the factor \(\theta_i^{N_i+2}\) in (2) there tends to zero and the markers of the first factor separate.
    On 31 December 2026 UTC I rechecked the other roots and paused siblings in the [Task navigation](index.md#task-yin_t_a0006).
    No eligible untested root remained.
    Since the bounded-size tail on torsion-free groups is still the central obstruction, I also requested a separate search for a way to transport small spectral subspaces through programs of increasing length with a fixed integral matrix, avoiding fractional algebraic projections.
+   [C2661](../claims/Yin_C_A2661_v1.md#statement) settles the exact transport proposal with prescribed unitary matrices and a common internal action at all positions.
+   A finite projective image is necessary and sufficient for realization.
+   The numerical factors leave every word trace unchanged in every realization exactly when their group has no nontrivial abelian normal subgroup.
+   This excludes a gain from a long cycle and neighboring swap even with no restriction on the dimension.
+   An abelian normal subgroup can give strict changes of either sign on a virtually abelian group, both logarithms still finite.
+   [C2662](../claims/Yin_C_A2662_v1.md#word-estimates) gives uniformity in the number of positions also for approximate moves.
+   At precision \(e^{-T}\), changes in the weighted truncated negative logarithms through depth \(T\) tend to zero on Laurent matrices in a single word of polynomially growing format.
+   [C2663](../claims/Yin_C_A2663_v1.md#statement) lets the internal operators vary across the positions.
+   With an extreme word of coefficient modulus at least one, in particular on signed trinomials, a cycle of length at least \(T\) still gives a common bound through depth \(T\).
+   Each relation of nonzero height forces one of the two errors in (4) there.
+   Keep [S25](Yin_S_A0025.md) paused.
+   For a new transport proposal require a source of gain beyond the common action, the one-word comparison and the extreme coefficient at the available height.
+   A shorter cycle leaves the \(T/d\) cost and a balanced matrix may have no useful extreme coefficient.
    [C2653](../claims/Yin_C_A2653_v1.md#decision-reviewed-abelian-coset-deletion) tests the new proposal to isolate a turn by deleting a whole abelian coset of one column type.
    If the group is perfect there are bypasses of uniformly bounded length for a given marking and base graph under the stated connectivity hypothesis.
    Thus the component character test gives nothing here, even with no charge for the number of deleted columns.

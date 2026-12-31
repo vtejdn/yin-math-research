@@ -46,6 +46,13 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The comparison law](../claims/Yin_C_A2658_v1.md#the-tests) is that of \(2\sqrt2\cos\theta\) at uniform angle.
 [The marked ball condition](../claims/Yin_C_A2659_v1.md#a-marked-limit-and-a-finite-radius) tests orders of finite subgroups entirely contained in the ball.
 [The disappearing kernel condition](../claims/Yin_C_A2660_v1.md#statement) uses a single rectangular integral word matrix with positive nullities on a subsequence and nullity zero at the limit.
+[Unitary transport](../claims/Yin_C_A2661_v1.md#statement) uses a normalized corner trace on the common initial projection and normalized matrix trace for the transported subspaces.
+[The approximate comparison](../claims/Yin_C_A2662_v1.md#word-estimates) weights both laws by the total trace of those spaces.
+[The comparison by heights](../claims/Yin_C_A2663_v1.md#hypotheses-and-logarithmic-comparison) measures leakage in the trace Hilbert space and separately charges the projections at which the assigned height changes incorrectly.
+[The boundary for the modular test](../claims/Yin_C_A2664_v1.md#a-finite-witness-over-a-field) is the union of the left translates minus their intersection.
+[The two markings](../claims/Yin_C_A2665_v1.md#marked-groups-and-expressions) keep the same letter list before and after the locally finite quotient.
+[The paired rows on a grid](../claims/Yin_C_A2666_v1.md#paths-and-the-finite-quotients) use signed edge flows with equal horizontal coefficients on opposite rows.
+[The computable rank test](../claims/Yin_C_A2667_v1.md#the-tests) takes the ball condition as a promise and uses no membership bits.
 
 ### Approximate groups and the trace norm
 

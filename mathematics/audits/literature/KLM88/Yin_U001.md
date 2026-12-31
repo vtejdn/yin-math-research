@@ -20,6 +20,15 @@ In particular the coefficient condition holds over a field, including a finite f
 For a division ring \(k\) and torsion-free elementary amenable \(G\), Theorem 1.4 gives that \(kG\) is a domain.
 This last statement is about the ordinary group ring.
 
+### The matrix size of the right quotient
+
+On 31 December 2026 UTC I checked the statement of [Theorem 1.3, p. 676](../../../literature/pdf/KLM88.pdf#page=2) in the same edition.
+Let \(k\) be a division ring and \(G\) elementary amenable with \(\Delta^+(G)=1\) and a bound on the orders of finite subgroups.
+If \(m\) is the least common multiple of those orders, the right quotient of \(kG\) is \(M_m(D)\) for some division ring \(D\).
+In particular this size holds over a field of characteristic \(p\) even if some finite subgroups have order divisible by \(p\).
+I accept this statement with those hypotheses, without a new check of its induction proof.
+The matrix size controls the length of the regular right module, which allows a comparison on finite sets of coefficients.
+
 ## Crossed products and the finite orbits of simple factors
 
 Take \(H\) normal of finite index in the elementary amenable group \(G\), with bounded finite subgroup orders in \(G\) and \(\Delta^+(H)=1\).

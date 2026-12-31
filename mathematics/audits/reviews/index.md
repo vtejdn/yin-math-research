@@ -2619,6 +2619,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2640](Yin_R_A2640_v1.md) | Independent review of the fixed group and arcsine test reductions of C2658 | [v1](Yin_R_A2640_v1.md) |
 | [Yin_R_A2641](Yin_R_A2641_v1.md) | Independent review of simultaneous rank stabilization and uniform logarithmic costs in C2659 | [v1](Yin_R_A2641_v1.md) |
 | [Yin_R_A2642](Yin_R_A2642_v1.md) | Independent review of the conditional construction from a disappearing kernel in C2660 | [v1](Yin_R_A2642_v1.md) |
+| [Yin_R_A2643](Yin_R_A2643_v1.md) | Independent review of the unitary transport criterion and strict comparisons of C2661 | [v1](Yin_R_A2643_v1.md) |
+| [Yin_R_A2644](Yin_R_A2644_v1.md) | Independent review of dimension-independent approximate transport and spectral cuts in C2662 | [v1](Yin_R_A2644_v1.md) |
+| [Yin_R_A2645](Yin_R_A2645_v1.md) | Independent review of the approximate transfer and logarithmic height comparison of C2663 | [v1](Yin_R_A2645_v1.md) |
+| [Yin_R_A2646](Yin_R_A2646_v1.md) | Independent review of finite localization through a locally finite normal subgroup in C2664 | [v1](Yin_R_A2646_v1.md) |
+| [Yin_R_A2647](Yin_R_A2647_v1.md) | Independent review of exact rank on two markings and rational logarithmic estimates in C2665 | [v1](Yin_R_A2647_v1.md) |
+| [Yin_R_A2648](Yin_R_A2648_v1.md) | Independent review of the finite grids with distant torsion and linear rank comparison in C2666 | [v1](Yin_R_A2648_v1.md) |
+| [Yin_R_A2649](Yin_R_A2649_v1.md) | Independent review of the computable ball criterion with no series supplied in C2667 | [v1](Yin_R_A2649_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
