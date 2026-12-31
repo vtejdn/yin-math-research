@@ -2744,6 +2744,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2765](Yin_R_A2765_v1.md) | Resolvent comparison and the logarithmic gap estimate in C2779 | [v1](Yin_R_A2765_v1.md) |
 | [Yin_R_A2766](Yin_R_A2766_v1.md) | The signed logarithm on a subgroup with possibly larger rank in C2780 | [v1](Yin_R_A2766_v1.md) |
 | [Yin_R_A2767](Yin_R_A2767_v1.md) | Finite cutoff changes of inverse columns and rows in C2781 | [v1](Yin_R_A2767_v1.md) |
+| [Yin_R_A2768](Yin_R_A2768_v1.md) | Independent review of ordered subgroup elimination for C2782 | [v1](Yin_R_A2768_v1.md) |
+| [Yin_R_A2769](Yin_R_A2769_v1.md) | Independent review of the short binary product tests in C2783 | [v1](Yin_R_A2769_v1.md) |
+| [Yin_R_A2770](Yin_R_A2770_v1.md) | Independent review of the single integral test in C2784 | [v1](Yin_R_A2770_v1.md) |
+| [Yin_R_A2771](Yin_R_A2771_v1.md) | Independent review of the inverse column and interval estimates in C2785 | [v1](Yin_R_A2771_v1.md) |
+| [Yin_R_A2772](Yin_R_A2772_v1.md) | Independent review of the single output in C2786 | [v1](Yin_R_A2772_v1.md) |
+| [Yin_R_A2773](Yin_R_A2773_v1.md) | Independent review of binary lists with separate inputs in C2787 | [v1](Yin_R_A2773_v1.md) |
+| [Yin_R_A2774](Yin_R_A2774_v1.md) | Independent review of the cubic test in C2788 | [v1](Yin_R_A2774_v1.md) |
+| [Yin_R_A2775](Yin_R_A2775_v1.md) | Independent review of the fixed blocks and the failed weight estimate in C2789 v1 | [v1](Yin_R_A2775_v1.md) |
+| [Yin_R_A2776](Yin_R_A2776_v1.md) | Independent review of the two selections per block in C2790 | [v1](Yin_R_A2776_v1.md) |
+| [Yin_R_A2777](Yin_R_A2777_v1.md) | Independent review of C2789 v2 and the weight counterexample to v1 | [v1](Yin_R_A2777_v1.md) |
+| [Yin_R_A2778](Yin_R_A2778_v1.md) | Independent review of the exact correction on the base in C2791 | [v1](Yin_R_A2778_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

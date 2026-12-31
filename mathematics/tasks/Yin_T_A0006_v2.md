@@ -769,6 +769,16 @@ The comparison works even when the kernel is nonzero.
 [C2781](../claims/Yin_C_A2781_v1.md#minimal-failures) gives a separate test on every column of the generalized inverse in a minimal failure, at every finite logarithmic height.
 Controlling the generator costs or exhibiting a divergent integral input on a torsion-free group remains open.
 
+For two subgroups with locally indicable subgroups of bounded index, [C2785](../claims/Yin_C_A2785_v1.md#the-same-cutoff-for-the-column-and-the-error) measures the part of an inverse column left after approximation on the subgroups, with integral multipliers of bounded format.
+The test also permits a change of trial on each interval with the same multipliers and subgroups.
+
+For a proposed finite encoding of the systems in C1108, [C2784](../claims/Yin_C_A2784_v1.md#alternative-and-constants) reduces a sufficiently accurate joint simulation of the specified short words to a rank failure or one integral matrix of bounded complexity with large loss.
+There is a separate reduction for a single list read between columns on the base.
+[C2789 v2](../claims/Yin_C_A2789_v2.md#a-consequence-for-a-proposed-uniform-counterexample) uses the maximum total mass of the representatives occurring under any one prefix and [C2790](../claims/Yin_C_A2790_v1.md#boundaries) allows varying intermediate dimensions under an injectivity condition.
+A bound on the weights assigned separately to individual addresses does not suffice.
+With complementary sums of gates and a common input, [C2791](../claims/Yin_C_A2791_v1.md#kernel-and-cost) corrects the entire pair on the base and bounds the number of addresses needed by all exact solutions under the indicated rank hypothesis.
+The remaining issue for these tests is an integral realization on the full group with an unbounded logarithmic loss.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
