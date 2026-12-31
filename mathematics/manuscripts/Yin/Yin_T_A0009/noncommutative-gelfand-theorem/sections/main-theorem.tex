@@ -1,11 +1,15 @@
 % Responsible local sources: Yin_C_A1281_v2 (Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clause 3).
 \section{Proofs of the main results}\label{sec:main-theorem}
 
-We now prove Theorem~\ref{thm:main} and Proposition~\ref{prop:single-map-product}, followed by the commutative specialization in Corollary~\ref{cor:commutative-case}.
+We first prove Proposition~\ref{prop:cstar-quadratic-envelope}, then deduce Theorem~\ref{thm:main} and Proposition~\ref{prop:single-map-product}, and conclude with the commutative specialization in Corollary~\ref{cor:commutative-case}.
 
-\begin{proof}[Proof of Theorem~\ref{thm:main}]
-We first show that $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for every $a\in\cA$, and that the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained at every $\varphi\in S(\cA)$.
+\begin{proposition}\label{prop:cstar-quadratic-envelope}
+Let $\cA$ be a unital $C^*$-algebra.
+For every $a\in\cA$ and every $\varphi\in S(\cA)$, the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained by some $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$, and equals $\varphi(a^*a)$.
+In particular, $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$ for every $a\in\cA$.
+\end{proposition}
 
+\begin{proof}
 Fix $a\in\cA$ and $\varphi\in S(\cA)$.
 Let $\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ satisfy $\Theta_\Phi(e_1 e_1^*)=\varphi$.
 By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:choi-schwarz}, we have
@@ -68,15 +72,19 @@ Consequently,
 \]
 In both cases, the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained and equals $\varphi(a^*a)=\Gamma(a^*a)(\varphi)$.
 Since $\varphi\in S(\cA)$ was arbitrary, we obtain $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$.
-By Lemma~\ref{lem:kadison-surjectivity}, $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective, so for every $f\in\Aff(S(\cA))$ the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at each $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Lemma~\ref{lem:kadison-surjectivity}, $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an involution-preserving complex-linear bijection.
+By Proposition~\ref{prop:cstar-quadratic-envelope}, we have $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$ for every $a\in\cA$.
+Since $\Gamma$ is surjective, it follows that $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$ for every $f\in\Aff(S(\cA))$.
 
 It remains to verify that $\Gamma$ preserves multiplication and the norm.
 For any $a,b\in\cA$, direct expansion gives
 \[
  \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(b+\mathrm{i}^k a^*\bigr)^*\bigl(b+\mathrm{i}^k a^*\bigr)=ab.
 \]
-By Lemma~\ref{lem:kadison-surjectivity}, $\Gamma$ is complex-linear and preserves the involution.
-Combining this with $\cQ_{\cG(\cA)}(\Gamma(w))=\Gamma(w^*w)$ yields
+Since $\Gamma$ is complex-linear and preserves the involution, combining this with $\cQ_{\cG(\cA)}(\Gamma(w))=\Gamma(w^*w)$ yields
 \begin{align*}
  \Gamma(a)\star\Gamma(b)
  &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(\Gamma(b+\mathrm{i}^k a^*)\bigr)\\
@@ -110,9 +118,9 @@ Moreover, for every $f\in\Aff(S(\cA))$ and every such maximizer $\Theta\in\cG(\c
 \end{proposition}
 
 \begin{proof}
-Attainment of the supremum defining $\cQ_{\cG(\cA)}(g)(\varphi)$ was established in the proof of Theorem~\ref{thm:main}.
 By Lemma~\ref{lem:kadison-surjectivity}, we may write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$.
-Let $\Theta=\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ satisfy $\Theta(e_1 e_1^*)=\varphi$ and
+By Proposition~\ref{prop:cstar-quadratic-envelope}, the supremum defining $\cQ_{\cG(\cA)}(g)(\varphi)$ is attained by some $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$, and equals $\varphi(b^*b)$.
+Let $\Theta=\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ be any such maximizer, so that
 \[
  \bigl\|\Theta^\#(g)e_1\bigr\|_2^2
  =\cQ_{\cG(\cA)}(g)(\varphi)
