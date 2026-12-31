@@ -141,10 +141,19 @@ By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 
 For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
 By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
-Since $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi^\#(g)=\Phi(b)$ by \eqref{eq:probe-pullback-is-phi}, we have
+By \eqref{eq:rank-one-pullback}, \eqref{eq:probe-pullback-is-phi}, and $\Theta_\Phi(e_1 e_1^*)=\varphi$, we have
+\[
+ e_1^*\Phi(c)e_1
+ =e_1^*\Theta_\Phi^\#(\Gamma(c))e_1
+ =\Gamma(c)\bigl(\Theta_\Phi(e_1 e_1^*)\bigr)
+ =\varphi(c)
+ \qquad(c\in\cA).
+\]
+In particular, since $\Phi(b)=\Theta_\Phi^\#(g)$ by \eqref{eq:probe-pullback-is-phi},
 \[
  e_1^*\Delta(b)e_1
- =\varphi(b^*b)-\bigl\|\Phi(b)e_1\bigr\|_2^2
+ =e_1^*\Phi(b^*b)e_1-\bigl\|\Phi(b)e_1\bigr\|_2^2
+ =\varphi(b^*b)-\bigl\|\Theta_\Phi^\#(g)e_1\bigr\|_2^2
  =0.
 \]
 Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, the positivity of $\Delta(b+\lambda a^*)$ gives that for every $\lambda\in\C$,
