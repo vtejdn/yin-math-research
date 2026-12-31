@@ -173,6 +173,8 @@ An [admitted cover](../claims/Yin_C_A2822_v1.md#statement) presents the element 
 The [coefficient functional](../claims/Yin_C_A2826_v1.md#reading-coefficients) is right linear over the coefficient division ring.
 The [minimum combination rank](../claims/Yin_C_A2825_v1.md#statement) uses every nonzero scalar coefficient vector.
 In the [three radius conditions](../claims/Yin_C_A2829_v1.md#three-radius-conditions) the radius can depend on the expression, with the coefficient values and marking chosen afterwards.
+For the [comparison with a model](../claims/Yin_C_A2835_v1.md#tests-against-a-model) the marked groups must give the same identity tests through the specified length.
+The [two subgroup constructions](../claims/Yin_C_A2836_v1.md#a-class-of-locally-indicable-groups) allow the subgroup or the cover to vary with the finite requirements.
 
 ### Approximate groups and the trace norm
 

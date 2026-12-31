@@ -978,6 +978,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BJ23 unaudited discovery overview](BJ23/readme.md#unaudited-discovery-overview) | Categorical matrix factorizations, regular central endomorphisms and exact periodic complexes. |
 | [CW16 unaudited discovery overview](CW16/readme.md#unaudited-discovery-overview) | Rational discrete modules, compact stabilizers and normalized transfer in the standard bimodule. |
 | [ET26 unaudited discovery overview](ET26/readme.md#unaudited-discovery-overview) | Hierarchies of groups and contractibility of acyclic complexes of projective modules. |
+| [JMBMdlS18 unaudited discovery overview](JMBMdlS18/readme.md#unaudited-discovery-overview) | Extensive amenability, finite subsets, configurations and the inverted orbit in the switch-walk-switch comparison. |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

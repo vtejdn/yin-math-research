@@ -2796,6 +2796,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2817](Yin_R_A2817_v1.md) | Independent review of the row and block comparisons in C2828 | [v1](Yin_R_A2817_v1.md) |
 | [Yin_R_A2818](Yin_R_A2818_v1.md) | Independent review of the three radius conditions in C2829 | [v1](Yin_R_A2818_v1.md) |
 | [Yin_R_A2819](Yin_R_A2819_v1.md) | Independent review of the local quotient hypotheses in C2830 | [v1](Yin_R_A2819_v1.md) |
+| [Yin_R_A2820](Yin_R_A2820_v1.md) | Independent review of extension by coset sets in C2831 | [v1](Yin_R_A2820_v1.md) |
+| [Yin_R_A2821](Yin_R_A2821_v1.md) | Independent review of marked covers acting on trees in C2832 | [v1](Yin_R_A2821_v1.md) |
+| [Yin_R_A2822](Yin_R_A2822_v1.md) | Independent review of the recursive groups and chain height in C2833 | [v1](Yin_R_A2822_v1.md) |
+| [Yin_R_A2823](Yin_R_A2823_v1.md) | Independent review of the return estimate and amenability in C2834 | [v1](Yin_R_A2823_v1.md) |
+| [Yin_R_A2824](Yin_R_A2824_v1.md) | Independent review of the effective rank tests in C2835 | [v1](Yin_R_A2824_v1.md) |
+| [Yin_R_A2825](Yin_R_A2825_v1.md) | Independent review of the two subgroup constructions in C2836 | [v1](Yin_R_A2825_v1.md) |
+| [Yin_R_A2826](Yin_R_A2826_v1.md) | Independent review of substitutions at the last level in C2837 | [v1](Yin_R_A2826_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
