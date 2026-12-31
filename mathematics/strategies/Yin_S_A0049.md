@@ -147,7 +147,19 @@ For dispersed outputs test whether (4) there can use a common list of few words 
 [C2583](../claims/Yin_C_A2583_v1.md#decision-reviewed-successive-translates) tests all \(mD\) successive divisions against coefficients on infinite index intersections and gives a support bound even for arbitrary translates in the independent coordinates.
 At each output coset the actual circuit needs only boundedly many labels across the divisions.
 The total count can still accommodate \(mD\) independent outputs.
-Test simultaneous use of the same multiplication table at different cosets, keeping the successive equations in (1) there.
+[C2680](../claims/Yin_C_A2680_v1.md#decision-reviewed-orbit-cancellation) tests a single input by the torsion-free quotients killing the closed path products, including after splitting at separate cancellations.
+In the independent coordinates of C2575, [C2681](../claims/Yin_C_A2681_v1.md#decision-reviewed-compatible-choice) makes one compatible choice of the arithmetic embeddings at all scales.
+Even one exact division on one column would then give a rational scalar zero divisor over a torsion-free group, hence an individual divergence.
+An extension of the separating quotient to arbitrary larger coordinate groups is not automatic.
+[C2683](../claims/Yin_C_A2683_v1.md#decision-reviewed-halving) excludes small inverse cost for every scalar of subexponential support in \(\sqrt L\) after adjoining only two halving equations, including for repeated translates.
+Set that modification aside.
+In the original circuit [C2684](../claims/Yin_C_A2684_v1.md#decision-reviewed-modular-columns) forces the same primitive scalar to admit right annihilators in the actual group at all but at most two primes up to \(s\).
+At least half the columns work together modulo \(A^u\) with \(\log A\ge s\) and \(u=m-o(\sqrt L)\).
+Modular annihilation alone gives no characteristic-zero zero divisor.
+Test how many positions must be used at the first stage and how short loops at different positions can share their products.
+For small norm without exact division, [C2682](../claims/Yin_C_A2682_v1.md#decision-reviewed-compression) detects a kernel in the limit when a dispersed small projection has sufficiently small off-diagonal Fourier coefficients at independent coordinates.
+Its two by two unitary example asks only for vanishing average squared output.
+Test short intervals of layers for repeated nontrivial loop products before passing to the limit.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
    Couple the fixed-size uniformly gapped pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$, Freiman $3/2$ resolvent conductance, and bilinear $\ell^1(G)$ polarization residual $\lVert T_0^* z_c\rVert_2^2\le c^{-1}(-\widetilde\psi'(\log c))$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C2167 v2 Part 1](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance)) across dyadic integer scales $c=2^k$—curtailing single-scale Cheeger/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$, which hold on unsigned Markov-Gram pencils (`C2170 v2 (1)`) but are refuted by $\widetilde\psi(s)=\frac{\pi^2}{6s^2}+O(s^{-5/2}\sqrt{\log s})$ on $\mathbb Z\wr\mathbb Z$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement))—with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)'s single-pivot identity augmentation and congruence at one fixed modulus, selecting frames equivariantly in $c$ so as to escape [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames) and the [countermodels](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions) at the [scope in v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees).

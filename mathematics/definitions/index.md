@@ -67,6 +67,10 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The distance of monomial matrices](../claims/Yin_C_A2677_v1.md#statement) counts the fraction of different columns, including changes only to phases or group labels.
 [The weighted translations](../claims/Yin_C_A2678_v1.md#statement) allow a point-dependent power of the multiplier.
 [The power comparisons for an ordinary product](../claims/Yin_C_A2679_v1.md#a-scaled-intertwining) use the output Gram matrices of the powers and a single coefficient field for the whole family of certificates.
+[The quotient tests](../claims/Yin_C_A2680_v1.md#two-tests) kill the indicated intersections or loop products before imposing torsion-freeness.
+[The compression estimate](../claims/Yin_C_A2682_v1.md#a-compression-estimate) counts the largest squared Fourier coefficient separately at every off-diagonal entry.
+[The halving equations](../claims/Yin_C_A2683_v1.md#setup) supply two new variables for the enlarged test.
+[The original modular test](../claims/Yin_C_A2684_v1.md#conclusion) uses right linear combinations over the coordinate group and a common reduction of the primitive scalar.
 
 ### Approximate groups and the trace norm
 
