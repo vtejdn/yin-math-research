@@ -751,6 +751,24 @@ The example separating the regular and finite losses has finite logarithmic inte
 [C2769](../claims/Yin_C_A2769_v1.md#two-integral-factors) gives the necessary height gains from a proposed product identity, but the Gram version with coordinate swaps is impossible for injective inputs.
 Neither the required sequence of gains nor a bound on the full dyadic sum is known in the unrestricted torsion-free case.
 
+## Transporting the small spaces
+
+For an injective scaled Gram identity [C2771](../claims/Yin_C_A2771_v1.md#the-scaled-gram-identity) places a divergent matrix on the intersection obtained by every inverse word.
+[C2773](../claims/Yin_C_A2773_v1.md#application-to-integral-squares-and-scaled-grams) and [C2774](../claims/Yin_C_A2774_v1.md#hypotheses-on-the-action) give effective bounds instead when two order inequalities hold and the action separates the indicated points and abelian classes rapidly enough.
+With bounded point multiplicities, the identity would require the finite orbit in [C2776](../claims/Yin_C_A2776_v1.md#a-necessary-finite-orbit).
+For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
+
+For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
+Under the gap and fixed-algebra hypotheses of [C2780](../claims/Yin_C_A2780_v1.md#integral-gram-matrices), the omitted logarithm of \(A\) is bounded below by the corresponding logarithm of its stacked coset parts minus a constant times
+\[
+        \sum_{a\in F}\mathrm t\log\cosh\big(\log|(aP)^{1/2}P^{-1/2}|\big).
+\]
+Here the coset parts are translated into the subgroup before stacking.
+For conjugation by generators with a spectral gap off the invariant vectors, the subgroup of finite conjugacy classes gives a nonnegative first term.
+The comparison works even when the kernel is nonzero.
+[C2781](../claims/Yin_C_A2781_v1.md#minimal-failures) gives a separate test on every column of the generalized inverse in a minimal failure, at every finite logarithmic height.
+Controlling the generator costs or exhibiting a divergent integral input on a torsion-free group remains open.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

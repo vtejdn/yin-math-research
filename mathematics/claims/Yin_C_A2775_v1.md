@@ -192,7 +192,7 @@ The argument uses no rank integrality for \(H\) and allows arbitrary matrix size
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-list-tests)
 
 ## Assessment history
 
@@ -213,3 +213,22 @@ The argument uses no rank integrality for \(H\) and allows arbitrary matrix size
 | dependency | [C1311](Yin_C_A1311_v1.md#decision-reviewed-coset-minimality) | Product tail comparison for the powers with a shifted factor. |
 | support | [C2319](Yin_C_A2319_v1.md#decision-reviewed-middle-subgroups) | Affiliated ring and inverses for injective squares. |
 | support | [C2015](Yin_C_A2015_v1.md#decision-reviewed-incidence-obstructions) | Form of the original two-factor proposal. |
+
+### Decision reviewed-list-tests
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-31T16:56 |
+| status | proved |
+| reason | The finite residue tests and simultaneous bounded moves hold for arbitrary site maps in the indicated cases. Both incompatible inversions exclude the five-state example. The strictly fractional trace in general requires an injective full product as well as a noninjective test meeting all residues. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Coordinate projections by residues, the two noninjectivity tests (2)–(3), the kernel trace consequence and the five-state exclusion for (1). |
+| argument | [Argument](#argument) | Moving selected entries, bounded hitting times, a quotient inverted by two maps, tight products on a return path and the finite example. |
+| dependency | [C2769](Yin_C_A2769_v1.md#decision-reviewed-scaled-shifts) | Shift formula and kernel trace convergence, and the consequence of an actual injective integral product in (3) there. |
+| dependency | [C1114](Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) | Torsion-free divergence from a complex rank failure. |
+| dependency | [C1311](Yin_C_A1311_v1.md#decision-reviewed-coset-minimality) | Product tail comparison for the powers with a shifted factor. |
+| support | [C2319](Yin_C_A2319_v1.md#decision-reviewed-middle-subgroups) | Affiliated ring and inverses for injective squares. |
+| support | [C2015](Yin_C_A2015_v1.md#decision-reviewed-incidence-obstructions) | Form of the original two-factor proposal. |
+| review | [R2761](../audits/reviews/Yin_R_A2761_v1.md#finding) | Isolated independent review of the entire statement and argument, including the scope of the reference to C2769 (3). |

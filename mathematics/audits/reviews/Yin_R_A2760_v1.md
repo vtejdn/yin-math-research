@@ -41,7 +41,7 @@ The trivial target and the height-zero case follow from the point bound on cycli
 
 ### Covering and constants
 
-The [fourth moment](../../claims/Yin_C_A2773_v1.md#making-the-fourth-moment) and [extraction](../../claims/Yin_C_A2773_v1.md#extracting-a-nilpotent-coset) in C2773 v1 give \(V_0\ge1\) and at least \(2^n/d_0\) distinct images for the selected label.
+The [fourth moment](../../claims/Yin_C_A2773_v1.md#making-the-fourth-moment-large) and [extraction](../../claims/Yin_C_A2773_v1.md#extracting-a-nilpotent-coset) in C2773 v1 give \(V_0\ge1\) and at least \(2^n/d_0\) distinct images for the selected label.
 The subset and translate retain at least the fractions \(1/(2d_0)\) and \(1/(2L_0)\), respectively, before the covering loss.
 The symmetric approximate group satisfies \(A^2\subseteq XA\) with \(e\in X=X^{-1}\subseteq A^3\) and integer \(K=129L_0^{10}\) bounding its number of centers.
 

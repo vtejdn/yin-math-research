@@ -2732,6 +2732,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2753](Yin_R_A2753_v1.md) | Regular and finite losses of a single integer Gram pencil in C2767 | [v1](Yin_R_A2753_v1.md) |
 | [Yin_R_A2754](Yin_R_A2754_v1.md) | Densities on finite supports and the subgroup criterion in C2768 | [v1](Yin_R_A2754_v1.md) |
 | [Yin_R_A2755](Yin_R_A2755_v1.md) | Scaled Gram identities and two factors under changes of coordinates in C2769 | [v1](Yin_R_A2755_v1.md) |
+| [Yin_R_A2756](Yin_R_A2756_v1.md) | Logarithmic row splitting over subgroups for C2770 | [v1](Yin_R_A2756_v1.md) |
+| [Yin_R_A2757](Yin_R_A2757_v1.md) | One choice of word for all continued restrictions in C2771 | [v1](Yin_R_A2757_v1.md) |
+| [Yin_R_A2758](Yin_R_A2758_v1.md) | Double coset intersections and geometric means for C2772 | [v1](Yin_R_A2758_v1.md) |
+| [Yin_R_A2759](Yin_R_A2759_v1.md) | Fourth moments of orbit sums in C2773 | [v1](Yin_R_A2759_v1.md) |
+| [Yin_R_A2760](Yin_R_A2760_v1.md) | Abelian classes and the orbit bound in C2774 | [v1](Yin_R_A2760_v1.md) |
+| [Yin_R_A2761](Yin_R_A2761_v1.md) | Moving coordinate lists in C2775 | [v1](Yin_R_A2761_v1.md) |
+| [Yin_R_A2762](Yin_R_A2762_v1.md) | The finite orbit obstruction in C2776 | [v1](Yin_R_A2762_v1.md) |
+| [Yin_R_A2763](Yin_R_A2763_v1.md) | Directed logarithmic costs and word averages in C2777 | [v1](Yin_R_A2763_v1.md) |
+| [Yin_R_A2764](Yin_R_A2764_v1.md) | Moving subgroups and omitted zeros for C2778 | [v1](Yin_R_A2764_v1.md) |
+| [Yin_R_A2765](Yin_R_A2765_v1.md) | Resolvent comparison and the logarithmic gap estimate in C2779 | [v1](Yin_R_A2765_v1.md) |
+| [Yin_R_A2766](Yin_R_A2766_v1.md) | The signed logarithm on a subgroup with possibly larger rank in C2780 | [v1](Yin_R_A2766_v1.md) |
+| [Yin_R_A2767](Yin_R_A2767_v1.md) | Finite cutoff changes of inverse columns and rows in C2781 | [v1](Yin_R_A2767_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
