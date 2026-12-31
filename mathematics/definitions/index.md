@@ -121,6 +121,13 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 [Signed lamp visits](../claims/Yin_C_A2736_v1.md#two-types-of-lamps) count the two types and their inverses, independently of the motion between visits.
 [Subgroup support from finitely many copies](../claims/Yin_C_A2737_v1.md#a-finite-join) uses equality of consecutive dimensions of joins over the normal free subgroup.
 [Membership data for changing commutations](../claims/Yin_C_A2738_v1.md#markings) use words in the old labels, with the first lamp translated to the identity.
+[The least residual over a subgroup](../claims/Yin_C_A2739_v1.md#a-comparison-on-any-group) uses a lower bound for the conditional mean of the Gram matrix.
+[Coefficients from torsion-free overgroups](../claims/Yin_C_A2740_v1.md#two-choices-of-scalars) are tested on their smallest supporting subgroups and [by transport across edges](../claims/Yin_C_A2741_v1.md#scalar-tests).
+[The lists of positions for a word](../claims/Yin_C_A2742_v1.md#bounded-lists) use right cosets with a distinguished starting position for each target left coset.
+[Collecting coefficients on a free group](../claims/Yin_C_A2743_v1.md#reduction-of-words) allows limits for each label, and [the path grading](../claims/Yin_C_A2744_v1.md#finite-generation) addresses cancellation outside [the surviving subgroup](../claims/Yin_C_A2745_v1.md#cancellation-in-a-finite-union).
+[Algebraic sums on cosets](../claims/Yin_C_A2746_v1.md#intersection-with-a-sum) use affiliated coefficients, with [right translates for the linear systems](../claims/Yin_C_A2747_v1.md#equations) and [left translates for two subgroup directions](../claims/Yin_C_A2748_v1.md#statement).
+[The test by sums of fractions](../claims/Yin_C_A2749_v1.md#marked-limits) chooses subgroups of the limiting marking.
+[The dimension retained by supports on amenable cosets](../claims/Yin_C_A2750_v1.md#trace-and-relation-hypotheses) takes the closed right invariant span of the indicated kernel vectors.
 
 ### Approximate groups and the trace norm
 

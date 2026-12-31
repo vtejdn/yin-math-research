@@ -2700,6 +2700,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2721](Yin_R_A2721_v1.md) | Independent review of signed lamp visits and finite commutations in C2736 | [v1](Yin_R_A2721_v1.md) |
 | [Yin_R_A2722](Yin_R_A2722_v1.md) | Independent review of supports inside a normal free subgroup in C2737 | [v1](Yin_R_A2722_v1.md) |
 | [Yin_R_A2723](Yin_R_A2723_v1.md) | Independent review of rank and logarithm under changing lamp commutations in C2738 | [v1](Yin_R_A2723_v1.md) |
+| [Yin_R_A2724](Yin_R_A2724_v1.md) | Independent review of the least residual over a subgroup in C2739 | [v1](Yin_R_A2724_v1.md) |
+| [Yin_R_A2725](Yin_R_A2725_v1.md) | Independent review of increasing edge groups and a disappearing rank in C2740 | [v1](Yin_R_A2725_v1.md) |
+| [Yin_R_A2726](Yin_R_A2726_v1.md) | Independent review of changing edge isomorphisms in C2741 | [v1](Yin_R_A2726_v1.md) |
+| [Yin_R_A2727](Yin_R_A2727_v1.md) | Independent review of finite coset lists for nonzero words in C2742 | [v1](Yin_R_A2727_v1.md) |
+| [Yin_R_A2728](Yin_R_A2728_v1.md) | Independent review of first visits in a free group in C2743 | [v1](Yin_R_A2728_v1.md) |
+| [Yin_R_A2729](Yin_R_A2729_v1.md) | Independent review of costs on cancelling paths in C2744 | [v1](Yin_R_A2729_v1.md) |
+| [Yin_R_A2730](Yin_R_A2730_v1.md) | Independent review of collecting words over overlapping cosets in C2745 | [v1](Yin_R_A2730_v1.md) |
+| [Yin_R_A2731](Yin_R_A2731_v1.md) | Independent review of free group fractions on a union of cosets in C2746 | [v1](Yin_R_A2731_v1.md) |
+| [Yin_R_A2732](Yin_R_A2732_v1.md) | Independent review of linear equations on amenable cosets in C2747 | [v1](Yin_R_A2732_v1.md) |
+| [Yin_R_A2733](Yin_R_A2733_v1.md) | Independent review of two subgroup directions in C2748 | [v1](Yin_R_A2733_v1.md) |
+| [Yin_R_A2734](Yin_R_A2734_v1.md) | Independent review of sums of fractions at a marked limit in C2749 | [v1](Yin_R_A2734_v1.md) |
+| [Yin_R_A2735](Yin_R_A2735_v1.md) | Independent review of kernel vectors supported on amenable cosets in C2750 | [v1](Yin_R_A2735_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

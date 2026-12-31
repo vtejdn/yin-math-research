@@ -712,6 +712,18 @@ Adding continuity of all integral ranks in the marked group topology gives the f
 [C2731](../claims/Yin_C_A2731_v1.md#decision-reviewed-single-coordinate) instead uses one coordinate of a kernel projection and continuity of injectivity for positive two by two matrices formed using uniformly bounded inverses.
 These criteria leave the needed bounds open and give no effective numerical bound by compactness.
 
+## A rank loss on doubles and a test at a limiting marking
+
+Assume complex strong Atiyah on all torsion-free groups, which is necessary for the individual assertion.
+By [C2740](../claims/Yin_C_A2740_v1.md#decision-reviewed-nested-doubles), rank continuity on doubles along increasing finitely generated edge groups is equivalent to finite generation of the smallest supporting subgroup of every element of the division closure, for all fixed base groups.
+If this fails, one fixed integral square has unbounded negative logarithmic integral on the doubles.
+It is injective at the finite stages and has nullity one at the limit.
+The construction leaves individual finiteness undecided.
+By [C2749](../claims/Yin_C_A2749_v1.md#decision-reviewed-fractions-at-the-limit), at any limit of injective integral squares of a fixed template, a nonzero limiting kernel column cannot be a sum of the indicated translates of fractions, even with unbounded inverses.
+[C2750](../claims/Yin_C_A2750_v1.md#decision-reviewed-coset-kernels) gives a support restriction without either the integer rank or rationality hypothesis.
+For a convergent sequence of marked groups and a fixed complex word matrix injective at every finite index, no nonzero vector in the limiting kernel is supported on a finite union of left cosets of amenable subgroups.
+Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
