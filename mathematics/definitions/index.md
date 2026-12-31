@@ -112,6 +112,15 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 [The mixed weight](../claims/Yin_C_A2727_v1.md#two-displacements) uses the cardinality of a symmetric difference and the displacement of an affine isometric action.
 [Horizontal length for the graph](../claims/Yin_C_A2728_v1.md#weighted-propagation) uses the original support with inverses.
 [The orbit formula](../claims/Yin_C_A2729_v1.md#arbitrarily-spaced-positions) counts runs and following gaps, including the final infinite gap on a line.
+[The two shifts with independent weights](../claims/Yin_C_A2730_v1.md#two-families-of-equations) allow different letters in the defining equations and in the output.
+[The single-coordinate test](../claims/Yin_C_A2731_v1.md#single-coordinate) bounds the negative logarithm of one diagonal entry of a kernel projection with a uniform lower bound on the row Gram matrix.
+[The ring of limiting values](../claims/Yin_C_A2732_v1.md#conditional-consequences-for-the-positive-matrix) allows only expressions whose inverses used in the construction have common operator norm bounds.
+[The cutoff for low mass](../claims/Yin_C_A2733_v1.md#marked-groups-and-low-mass) counts strictly positive singular values in the summed trace.
+[The subgroup variance](../claims/Yin_C_A2734_v1.md#variance-and-the-test-group) subtracts the squared conditional mean from the second moment in the same order of the factors.
+[The free length in a semidirect product](../claims/Yin_C_A2735_v1.md#number-of-letters) counts only the normal factor, with inversions allowed in the permutation of the basis.
+[Signed lamp visits](../claims/Yin_C_A2736_v1.md#two-types-of-lamps) count the two types and their inverses, independently of the motion between visits.
+[Subgroup support from finitely many copies](../claims/Yin_C_A2737_v1.md#a-finite-join) uses equality of consecutive dimensions of joins over the normal free subgroup.
+[Membership data for changing commutations](../claims/Yin_C_A2738_v1.md#markings) use words in the old labels, with the first lamp translated to the identity.
 
 ### Approximate groups and the trace norm
 

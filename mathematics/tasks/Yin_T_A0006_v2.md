@@ -703,6 +703,15 @@ On the graph of [C2210 (2)](../claims/Yin_C_A2210_v1.md#the-integral-questions),
 That coefficient is outside the contract.
 Both bounds on torsion-free groups remain open.
 
+## A cutoff below one unit of positive mass
+
+Write \(b_X(s)=\mathrm t\mathbf1_{(0,s]}(|X|)\), with the trace summed on the matrix diagonals.
+By [C2733](../claims/Yin_C_A2733_v1.md#decision-reviewed-local-low-mass), a uniform bound at fixed complexity under \(b_X(s)\le1-\eta\) for each fixed \(s>0\) and \(0<\eta<1\) would give individual finiteness on every torsion-free group.
+This condition is equivalent to local boundedness at each marking among markings of the same rank for the fixed integral matrix.
+Adding continuity of all integral ranks in the marked group topology gives the full qualitative uniform question.
+[C2731](../claims/Yin_C_A2731_v1.md#decision-reviewed-single-coordinate) instead uses one coordinate of a kernel projection and continuity of injectivity for positive two by two matrices formed using uniformly bounded inverses.
+These criteria leave the needed bounds open and give no effective numerical bound by compactness.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
