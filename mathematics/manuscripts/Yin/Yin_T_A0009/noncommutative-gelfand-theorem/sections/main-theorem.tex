@@ -160,7 +160,7 @@ Hence
  =e_1^*\Phi(b)^*\Phi(a^*)e_1.
 \]
 
-Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints \cite[pp.~66--67]{AS01} gives $\varphi(ab)=e_1^*\Phi(a)\Phi(b)e_1$.
+Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints gives $\varphi(ab)=e_1^*\Phi(a)\Phi(b)e_1$.
 Using Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{e_1,e_2\}$ of $\C^2$, we obtain
 \begin{align*}
  (f\star g)(\varphi)
@@ -284,6 +284,6 @@ In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduce
 Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra $\cA^{\mathrm{op}}$ and reconstruct the $C^*$-product on $S_1(\cA)$ via orientations and Jordan-algebraic structure.
 In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are continuous affine maps $B^3\rightarrow S_1(\cA)$ induced by unital $2$-positive maps.
 For the opposite algebra $\cA^{\mathrm{op}}$ (which has the same state space $S_1(\cA^{\mathrm{op}})=S_1(\cA)$), a map $\Phi\colon\cA^{\mathrm{op}}\rightarrow M_2(\C)$ lies in $S_2(\cA^{\mathrm{op}})$ if and only if $T\circ\Phi\in S_2(\cA)$, where $T(M):=M^{\mathsf T}$ is the matrix transpose on $M_2(\C)$: indeed, for $D=(d_{ij})\in M_2(\cA)$ and $C:=(d_{ij}^*)$, one has $(T\circ\Phi)^{(2)}(C^*C)=\Phi^{(2)}(D^*\cdot_{\mathrm{op}} D)^{\mathsf T}$ (where $\cdot_{\mathrm{op}}$ denotes multiplication in $\cA^{\mathrm{op}}$).
-Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive (since $T^{(2)}$ maps the positive matrix $\bigl(\begin{smallmatrix}e_1 e_1^*&e_1 e_2^*\\e_2 e_1^*&e_2 e_2^*\end{smallmatrix}\bigr)$ to a matrix taking value $-2$ on $\binom{e_2}{-e_1}$), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
+Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive \cite[Proposition~5.34]{AS01} (see also \cite[Chapter~1, p.~5]{Pau02}), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
 \end{enumerate}
 \end{remark}
