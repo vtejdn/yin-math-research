@@ -102,8 +102,8 @@ Applying Lemma~\ref{lem:kadison-surjectivity} to the self-adjoint element $a^*a\
  =\|a^*a\|
  =\|a\|^2.
 \]
-Therefore $\Gamma\colon\cA\rightarrow(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is an isometric $*$-isomorphism.
-In particular, $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
+Therefore $\Gamma\colon\cA\rightarrow(\Aff(S(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is an isometric $*$-isomorphism.
+In particular, $(\Aff(S(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
 \end{proof}
 
 \begin{proposition}\label{prop:single-map-product}
@@ -177,12 +177,12 @@ The following conditions are equivalent:
 \begin{enumerate}
 \item $\cA$ is commutative;
 \item $f\star g=g\star f$ for all $f,g\in\Aff(S(\cA))$;
-\item $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ for all $f\in\Aff(S(\cA))$;
+\item $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(\overline{f})$ for all $f\in\Aff(S(\cA))$;
 \item $\cQ_{\cG(\cA)}(f)(\psi)=|f(\psi)|^2$ for all $f\in\Aff(S(\cA))$ and all $\psi\in\partial_{\mathrm{e}}S(\cA)$;
 \item for every $f\in\Aff(S(\cA))$, the function $\cQ_{\cG(\cA)}(f)$ is the pointwise least element of $\{h\in\Aff_{\R}(S(\cA))\mid h(\varphi)\ge|f(\varphi)|^2\text{ for all }\varphi\in S(\cA)\}$.
 \end{enumerate}
 Whenever \textup{(i)}--\textup{(v)} hold, one has $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$, and the extreme boundary $X:=\partial_{\mathrm{e}}S(\cA)$ is a non-empty closed (hence compact Hausdorff) subset of $S(\cA)$.
-Moreover, the restriction map $f\mapsto f|_X$ is an isometric $*$-isomorphism from $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
+Moreover, the restriction map $f\mapsto f|_X$ is an isometric $*$-isomorphism from $(\Aff(S(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
 \end{corollary}
 
 \begin{proof}
@@ -203,7 +203,7 @@ Hence $\cA$ is commutative.
 
 \textup{(iv)} $\Longrightarrow$ \textup{(ii)}.
 Suppose \textup{(iv)} holds, and let $f,g\in\Aff(S(\cA))$.
-For every $\psi\in\partial_{\mathrm{e}}S(\cA)$, substituting $\cQ_{\cG(\cA)}(g+\mathrm{i}^k f^*)(\psi)=|g(\psi)+\mathrm{i}^k\overline{f(\psi)}|^2$ into \eqref{eq:intro-polarized-product} gives
+For every $\psi\in\partial_{\mathrm{e}}S(\cA)$, substituting $\cQ_{\cG(\cA)}(g+\mathrm{i}^k\overline{f})(\psi)=|g(\psi)+\mathrm{i}^k\overline{f(\psi)}|^2$ into \eqref{eq:intro-polarized-product} gives
 \[
  (f\star g)(\psi)=f(\psi)g(\psi)=(g\star f)(\psi).
 \]
@@ -212,8 +212,8 @@ By the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90}, we obtain $f\star g=g\
 
 \textup{(v)} $\Longrightarrow$ \textup{(iii)}.
 Suppose \textup{(v)} holds.
-Since $|f^*(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S(\cA)$, the majorant sets in \textup{(v)} for $f$ and $f^*$ coincide.
-Hence $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$.
+Since $|\overline{f}(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S(\cA)$, the majorant sets in \textup{(v)} for $f$ and $\overline{f}$ coincide.
+Hence $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(\overline{f})$.
 
 Assume now that \textup{(i)} holds.
 We prove \textup{(v)}, the norm equality, the identification of $X:=\partial_{\mathrm{e}}S(\cA)$, \textup{(iv)}, and the isomorphism onto $C(X)$.
