@@ -15,6 +15,7 @@ Selected results verified at statement and locator level:
 - [Corollary I.1.5, p. 4](../../../literature/pdf/Alf71.pdf#page=14) shows that $A(K;E)$ is uniformly dense in $A(K)$, and the remark immediately below it notes that density alone follows directly by separating $\operatorname{graph}(a)$ from $\operatorname{graph}(a-\varepsilon)$ in $E\times\mathbb{R}$.
 - [Theorem II.1.8 (Kadison), p. 74](../../../literature/pdf/Alf71.pdf#page=84) shows that the canonical evaluation map $\rho\colon A\to A(S)$ of an Archimedean order-unit space $(A,e)$ onto functions on its state space $S$ is an order- and norm-preserving linear isomorphism onto $A(S;A^*)$ (dense in $A(S)$ by Corollary I.1.5), and satisfies $\rho(A)=A(S)$ if and only if $(A,e)$ is complete in the order-unit norm.
 - [Notes to Chapter II §1, p. 78](../../../literature/pdf/Alf71.pdf#page=88) record that Kadison (1951, `Kad51`) proved the linear order-isomorphism and isometry onto its image, while surjectivity $\rho(A)=A(S)$ for complete $A$ was established by Kadison (1963) and independently by Semadeni (1965).
+- [Corollary II.4.2, p. 104](../../../literature/pdf/Alf71.pdf#page=114) shows that for any compact Hausdorff space $X$, the probability-measure space $M_1^+(X)$ is a Bauer simplex with $\partial_{\mathrm{e}}M_1^+(X)\cong X$.
 
 ## Yin
 

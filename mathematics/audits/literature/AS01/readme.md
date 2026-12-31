@@ -14,6 +14,7 @@ Selected results verified at statement and locator level:
 - [Theorem 1.19, pp. 12–13](../../../literature/pdf/AS01.pdf#page=23) establishes the duality between order unit spaces and base norm spaces.
 - [Theorem 1.20, p. 13](../../../literature/pdf/AS01.pdf#page=24) states Kadison's representation theorem for order unit spaces (citing `Alf71` Theorem II.1.8): $a\mapsto\hat{a}$ is an order- and norm-preserving isomorphism of an order unit space $A$ onto a dense subspace of $A(K)$, and onto all of $A(K)$ when $A$ is complete.
 - [Proposition 2.2 and Proposition 2.3, p. 64](../../../literature/pdf/AS01.pdf#page=75) specialize this to unital $C^*$-algebras: $A_{\mathrm{sa}}$ is a complete order unit space, and $a\mapsto\hat{a}$ is an order- and norm-preserving linear isomorphism of $A_{\mathrm{sa}}$ onto $A(K)$.
+- [Equation (4.1), p. 176](../../../literature/pdf/AS01.pdf#page=187) and [Theorem 4.4, pp. 179–180](../../../literature/pdf/AS01.pdf#page=190) identify the state space of $M_2(\mathbb{C})$ affinely and homeomorphically with the Bloch ball of $2\times 2$ density matrices (and with the Euclidean $3$-ball $B^3$).
 
 ## Yin
 

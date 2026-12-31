@@ -24,7 +24,7 @@ equipped with the subspace topology inherited from the operator-norm topology on
 We denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$, and for each $x\in K$ we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
 \end{definition}
 
-The map $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ is an affine homeomorphism from $B^3$ onto the state space $S(M_2(\C))$ (identifying each density matrix $\rho\in B^3$ with the state $M\mapsto\Tr_2(\rho M)$).
+The map $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ is an affine homeomorphism from $B^3$ onto the state space $S(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}.
 Set $\rho_0:=\frac{1}{2}I_2\in B^3$, recall the Pauli matrices
 \[
  \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
@@ -32,63 +32,40 @@ Set $\rho_0:=\frac{1}{2}I_2\in B^3$, recall the Pauli matrices
  \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
 \]
 and put $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ for $k\in\{1,2,3\}$; note in particular that $\rho_3^+=\operatorname{diag}(1,0)=e_1 e_1^*$.
-It is standard that every affine scalar function on $B^3$ is uniquely represented as a trace against a $2\times 2$ matrix; we record the explicit Pauli formula and resulting pullback properties for $\Aff(K)$ below.
+We first record the explicit matrix representation of continuous affine functions on $B^3$, and then deduce the pullback properties for $\Aff(K)$.
 
-\begin{lemma}\label{lem:bloch-pullback}
-Every affine function $\alpha\colon B^3\rightarrow\C$ admits a unique representation $\alpha(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) with $M\in M_2(\C)$, given explicitly by
+\begin{lemma}\label{lem:bloch-affine-representation}
+Every continuous affine function $\alpha\colon B^3\rightarrow\C$ admits a unique representation $\alpha(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) with $M\in M_2(\C)$, given explicitly by
 \begin{equation}\label{eq:pauli-pullback}
  M=\alpha(\rho_0)I_2+\frac{1}{2}\sum_{k=1}^3\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)\sigma_k.
 \end{equation}
-In particular, for any compact convex space $K$, every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$ determine a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying
+\end{lemma}
+
+\begin{proof}
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $\alpha(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
+The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
+Expanding $M=c_0 I_2+\sum_{k=1}^3 c_k\sigma_k$ and using $\rho_0=\frac{1}{2}I_2$ and $\rho_k^+-\rho_k^-=\sigma_k$ gives
+\[
+ c_0=\Tr_2(\rho_0 M)=\alpha(\rho_0),\qquad
+ c_k=\frac{1}{2}\Tr_2\bigl((\rho_k^+-\rho_k^-)M\bigr)=\frac{1}{2}\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)
+\]
+for $1\le k\le 3$, which proves \eqref{eq:pauli-pullback}.
+\end{proof}
+
+\begin{lemma}\label{lem:bloch-pullback}
+Let $K$ be a compact convex space.
+Every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$ determine a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying
 \begin{equation}\label{eq:matrix-pullback}
  f\bigl(\Theta(\rho)\bigr)=\Tr_2\bigl(\rho\,\Theta^\#(f)\bigr)
  \qquad(\rho\in B^3).
 \end{equation}
-For each fixed $\Theta\in\Aff(B^3,K)$, the map $f\mapsto\Theta^\#(f)$ is complex-linear with $\Theta^\#(1)=I_2$, $\Theta^\#(f^*)=\Theta^\#(f)^*$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$; moreover, $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$, and for every $U\in U(2)$ the map $\Theta_U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$) belongs to $\Aff(B^3,K)$ and satisfies $\Theta_U^\#(f)=U^*\Theta^\#(f)U$.
+For each fixed $\Theta\in\Aff(B^3,K)$, the map $f\mapsto\Theta^\#(f)$ is complex-linear with $\Theta^\#(1)=I_2$, $\Theta^\#(f^*)=\Theta^\#(f)^*$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$.
+Moreover, $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$, and for every $U\in U(2)$ the map $\Theta_U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$) belongs to $\Aff(B^3,K)$ and satisfies $\Theta_U^\#(f)=U^*\Theta^\#(f)U$.
 \end{lemma}
 
 \begin{proof}
-The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$.
-They satisfy $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
-Consequently, every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as
-\[
- \rho=\frac{1}{2}\biggl(I_2+\sum_{k=1}^3 r_k\sigma_k\biggr),
- \qquad r_k:=\Tr_2(\rho\sigma_k)\in\R.
-\]
-This Hermitian matrix has trace $1$ and determinant $\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$.
-Hence $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
-In particular, $\rho_0,\rho_k^\pm\in B^3$ and $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for $k\in\{1,2,3\}$.
-
-Let $\alpha\colon B^3\rightarrow\C$ be an affine function.
-Set
-\[
- c_k:=\frac{1}{2}\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)
- =\alpha(\rho_k^+)-\alpha(\rho_0)
- \qquad(1\le k\le 3).
-\]
-Suppose first that $\rho=\frac{1}{2}\bigl(I_2+\sum_{k=1}^3 r_k\sigma_k\bigr)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$.
-Choose signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$.
-Then $\rho$ is the convex combination
-\[
- \rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}
-\]
-in $B^3$.
-Since $\alpha$ is affine, we obtain
-\[
- \alpha(\rho)
- =(1-s)\alpha(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\alpha(\rho_0)+\varepsilon_k c_k\bigr)
- =\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k.
-\]
-For an arbitrary $\rho\in B^3$, the Cauchy--Schwarz inequality gives
-\[
- |r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2.
-\]
-Thus the midpoint $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
-Applying the preceding identity to $\tilde{\rho}$ and using $\alpha(\tilde{\rho})=\frac{1}{2}\alpha(\rho_0)+\frac{1}{2}\alpha(\rho)$ yields $\alpha(\rho)=\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k$ for all $\rho\in B^3$.
-
-Defining $M$ by \eqref{eq:pauli-pullback}, we therefore obtain $\Tr_2(\rho M)=\alpha(\rho)$ for all $\rho\in B^3$.
-If $M'\in M_2(\C)$ also satisfies $\Tr_2(\rho M')=\alpha(\rho)$ on $B^3$, then evaluating at $\rho_0$ and $\rho_k^\pm$ determines $\Tr_2(M')$ and $\Tr_2(\sigma_k M')$ for $1\le k\le 3$, so $M'=M$.
-Applying this representation to $\alpha:=f\circ\Theta$ gives \eqref{eq:matrix-pullback}, complex-linearity of $f\mapsto\Theta^\#(f)$, and the identities $\Theta^\#(1)=I_2$, $\Theta^\#(f^*)=\Theta^\#(f)^*$, and $\Theta_x^\#(f)=f(x)I_2$.
+Applying Lemma~\ref{lem:bloch-affine-representation} to the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields the unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
+Uniqueness in \eqref{eq:matrix-pullback} directly gives complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$, $\Theta^\#(f^*)=\Theta^\#(f)^*$, and $\Theta_x^\#(f)=f(x)I_2$.
 
 To verify the norm bounds, let $h\in\Aff_{\R}(K)$.
 Then $\Theta^\#(h)$ is Hermitian.
@@ -352,11 +329,24 @@ We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear
 
 As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$, and $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ denotes point evaluation $\Gamma(a)(\varphi):=\varphi(a)$.
 Let us note in passing that by a theorem of Choi (see \cite[Theorem~6.1]{Pau02}), the set $S_2(\cA)$ of unital $2$-positive maps into $M_2(\C)$ coincides with the set of all unital completely positive maps $\cA\rightarrow M_2(\C)$; however, our arguments below use only $2$-positivity directly.
-We first verify that $(S(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
+We first collect the standard properties of $S(\cA)$ and $S_2(\cA)$, and then verify that $(S(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
+
+\begin{lemma}\label{lem:cstar-state-and-s2}
+Let $\cA$ be a unital $C^*$-algebra.
+Then $S(\cA)$ is a compact convex space.
+Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\Phi_\varphi(a):=\varphi(a)I_2$ belongs to $S_2(\cA)$ for every $\varphi\in S(\cA)$.
+\end{lemma}
+
+\begin{proof}
+By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
+For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi_2$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
+For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
+Finally, every state $\varphi\in S(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\Phi_\varphi\in S_2(\cA)$.
+\end{proof}
 
 \begin{lemma}\label{lem:cstar-probes-basic}
 Let $\cA$ be a unital $C^*$-algebra.
-Then $S(\cA)$ is a compact convex space, every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S(\cA))$ satisfying
+Every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S(\cA))$ satisfying
 \begin{equation}\label{eq:probe-pullback-is-phi}
  \Theta_\Phi^\#(\Gamma(a))=\Phi(a)
  \qquad(a\in\cA),
@@ -365,12 +355,8 @@ and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\v
 \end{lemma}
 
 \begin{proof}
-By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
-
-Let $\Phi\in S_2(\cA)$.
-For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ lies in $M_2(\cA)_+$.
-Since $\Phi$ is $2$-positive, $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, which gives $\Phi(a)\in M_2(\C)_+$.
-For every $\rho\in B^3$, we therefore have
+Let $\Phi\in S_2(\cA)$ and $\rho\in B^3$.
+By Lemma~\ref{lem:cstar-state-and-s2}, we have $\Phi(a)\in M_2(\C)_+$ for every $a\in\cA_+$, and therefore
 \[
  \Theta_\Phi(\rho)(a)=\Tr_2\bigl(\rho^{1/2}\Phi(a)\rho^{1/2}\bigr)\ge 0,
  \qquad
@@ -380,23 +366,8 @@ Thus $\Theta_\Phi(\rho)\in S(\cA)$.
 Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S(\cA))$.
 Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
 
-To verify unitary invariance, let $U\in U(2)$ and define $\Phi_U(a):=U^*\Phi(a)U$ for $a\in\cA$.
-Then $\Phi_U(1)=I_2$.
-For every $A\in M_2(\cA)_+$, we have
-\[
- (\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+.
-\]
-Hence $\Phi_U\in S_2(\cA)$ and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, so $\cG(\cA)$ is unitarily invariant.
-
-Finally, fix a state $\varphi\in S(\cA)$ and define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
-Then $\Phi_\varphi(1)=I_2$.
-For any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$, direct expansion gives
-\[
- \xi^*(\Phi_\varphi)_2(D^*D)\xi
- =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0.
-\]
-Hence $\Phi_\varphi\in S_2(\cA)$.
-Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we obtain $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
+For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_U:=U^*\Phi(\cdot)U\in S_2(\cA)$, and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, so $\cG(\cA)$ is unitarily invariant.
+Similarly, for any $\varphi\in S(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_\varphi\in S_2(\cA)$, and $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
@@ -410,27 +381,9 @@ By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II
 The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S(\cA))=\Aff_{\R}(S(\cA))\oplus\mathrm{i}\Aff_{\R}(S(\cA))$.
 \end{proof}
 
-Finally, we include the short proof of Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.
+Finally, we record Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.
 
-\begin{lemma}[{\cite{Cho74}; see also \cite[Chapter~3, Exercise~3.4]{Pau02}}]\label{lem:choi-schwarz}
+\begin{lemma}[{\cite{Cho74}; \cite[Proposition~3.3]{Pau02}}]\label{lem:choi-schwarz}
 Let $\cA$ be a unital $C^*$-algebra.
 For every $\Phi\in S_2(\cA)$ and every $a\in\cA$, one has $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ in $M_2(\C)$.
 \end{lemma}
-
-\begin{proof}
-In $M_2(\cA)$, we have
-\[
- \begin{pmatrix}1&a\\a^*&a^*a\end{pmatrix}
- =\begin{pmatrix}1&a\\0&0\end{pmatrix}^*\begin{pmatrix}1&a\\0&0\end{pmatrix}\in M_2(\cA)_+.
-\]
-Since $\Phi\in S_2(\cA)$, applying $\Phi_2$ yields
-\[
- \begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\in M_4(\C)_+.
-\]
-Testing this matrix on $\binom{-\Phi(a)u}{u}\in\C^4$ for any $u\in\C^2$ gives
-\[
- 0\le\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}
- =u^*\bigl(\Phi(a^*a)-\Phi(a)^*\Phi(a)\bigr)u.
-\]
-Hence $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$.
-\end{proof}

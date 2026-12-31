@@ -84,7 +84,7 @@ For any $a,b\in\cA$, direct expansion gives
 \[
  \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(b+\mathrm{i}^k a^*\bigr)^*\bigl(b+\mathrm{i}^k a^*\bigr)=ab.
 \]
-Since $\Gamma$ is complex-linear and preserves the involution, combining this with $\cQ_{\cG(\cA)}(\Gamma(w))=\Gamma(w^*w)$ yields
+Since $\Gamma$ is complex-linear and preserves the involution, combining this with $\cQ_{\cG(\cA)}(\Gamma(c))=\Gamma(c^*c)$ yields
 \begin{align*}
  \Gamma(a)\star\Gamma(b)
  &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(\Gamma(b+\mathrm{i}^k a^*)\bigr)\\
@@ -244,36 +244,8 @@ Combining Theorem~\ref{thm:main} with Proposition~\ref{prop:probe-norm-and-envel
 \]
 Hence $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$.
 
-We next show that $X:=\partial_{\mathrm{e}}S(C(\Sigma))$ coincides with $\{\delta_\chi\mid\chi\in\Sigma\}$.
-Fix $\chi\in\Sigma$, and suppose $\delta_\chi=\frac{1}{2}\varphi_1+\frac{1}{2}\varphi_2$ with $\varphi_1,\varphi_2\in S(C(\Sigma))$.
-For any $g\in C(\Sigma)$, set $u:=g-g(\chi)1$.
-Then $0=\delta_\chi(u^*u)=\frac{1}{2}\varphi_1(u^*u)+\frac{1}{2}\varphi_2(u^*u)$, so $\varphi_1(u^*u)=\varphi_2(u^*u)=0$.
-By the Cauchy--Schwarz inequality, $\varphi_1(u)=\varphi_2(u)=0$, and hence $\varphi_1(g)=g(\chi)=\varphi_2(g)$.
-Therefore $\varphi_1=\varphi_2=\delta_\chi$, showing that $\delta_\chi\in X$.
-
-Conversely, let $\varphi\in X$.
-We claim that there exists $\chi_0\in\Sigma$ such that $\varphi(u)>0$ whenever $u\in C_{\R}(\Sigma)$ satisfies $u\ge 0$ and $u(\chi_0)>0$.
-Otherwise, each point of $\Sigma$ lies in an open set $\{u>0\}$ with $u\in C_{\R}(\Sigma)$, $u\ge 0$, and $\varphi(u)=0$.
-By compactness of $\Sigma$, finitely many such sets cover $\Sigma$, and their sum is a strictly positive function $u\in C_{\R}(\Sigma)$ with $\varphi(u)=0$, contradicting $\varphi(1)=1$.
-Moreover, no second point $\chi_1\ne\chi_0$ can share this property.
-Indeed, if it did, normality of $\Sigma$ and Urysohn's lemma \cite[Theorems~32.3 and 33.1]{Mun00} would give $w_0,w_1\in C_{\R}(\Sigma)$ taking values in $[0,1]$ with $w_0(\chi_0)=1$, $w_1(\chi_1)=1$, and $w_0w_1=0$.
-Setting $t:=\varphi(w_0)$, we would have $t>0$ and $1-t=\varphi(1-w_0)\ge\varphi(w_1)>0$.
-Then $\varphi=t\varphi_1+(1-t)\varphi_2$ for the states $\varphi_1(g):=t^{-1}\varphi(w_0g)$ and $\varphi_2(g):=(1-t)^{-1}\varphi((1-w_0)g)$.
-Extremality of $\varphi$ would force $\varphi_1=\varphi$, giving the contradiction $0=t^{-1}\varphi(w_0w_1)=\varphi(w_1)>0$.
-
-Now let $g\in C(\Sigma)$ and $\varepsilon>0$.
-Each point of the compact set $K_\varepsilon:=\{\chi\in\Sigma\mid|g(\chi)-g(\chi_0)|\ge\varepsilon\}$ differs from $\chi_0$, so it lies in an open set $\{v_j>0\}$ with $v_j\in C_{\R}(\Sigma)$, $v_j\ge 0$, and $\varphi(v_j)=0$.
-Cover $K_\varepsilon$ by finitely many such open sets and set $v:=\sum_j v_j$.
-Then $\varphi(v)=0$, and by compactness of $K_\varepsilon$ there exists $\eta>0$ such that $v\ge\eta$ on $K_\varepsilon$.
-It follows that
-\[
- \bigl|g-g(\chi_0)1\bigr|^2\le\varepsilon^2 1+\frac{4\|g\|_\infty^2}{\eta}\,v
-\]
-on $\Sigma$.
-Applying $\varphi$ gives $\varphi(|g-g(\chi_0)1|^2)\le\varepsilon^2$, so the Cauchy--Schwarz inequality yields $|\varphi(g)-g(\chi_0)|\le\varepsilon$.
-Since $\varepsilon>0$ and $g\in C(\Sigma)$ were arbitrary, we conclude that $\varphi=\delta_{\chi_0}$.
-
-Thus $X=\{\delta_\chi\mid\chi\in\Sigma\}$.
+By \cite[Example~VIII.5.13]{Con90}, the state space $S(C(\Sigma))$ identifies affinely and homeomorphically with the space of regular Borel probability measures on $\Sigma$.
+By \cite[Theorem~V.8.4]{Con90} (see also \cite[Corollary~II.4.2]{Alf71}), its extreme boundary is $X:=\partial_{\mathrm{e}}S(C(\Sigma))=\{\delta_\chi\mid\chi\in\Sigma\}$.
 The map $\chi\mapsto\delta_\chi$ is a continuous injection from the compact space $\Sigma$ into the Hausdorff space $S(C(\Sigma))$, so it is a homeomorphism onto $X$ and $X$ is closed in $S(C(\Sigma))$ \cite[Theorem~26.6]{Mun00}.
 In particular, for every $f=\Gamma(a)\in\Aff(S(C(\Sigma)))$ and every $\delta_\chi\in X$,
 \[
