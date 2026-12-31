@@ -2767,6 +2767,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2788](Yin_R_A2788_v1.md) | Independent review of equal weights in the short circuits of C2801 | [v1](Yin_R_A2788_v1.md) |
 | [Yin_R_A2789](Yin_R_A2789_v1.md) | Independent review of the full Laurent action and two-factor example in C2800 v2 | [v1](Yin_R_A2789_v1.md) |
 | [Yin_R_A2790](Yin_R_A2790_v1.md) | Independent review of the cyclic profiles and table counts in C2802 | [v1](Yin_R_A2790_v1.md) |
+| [Yin_R_A2791](Yin_R_A2791_v1.md) | Independent review of the corner comparison for three unitaries in C2803 | [v1](Yin_R_A2791_v1.md) |
+| [Yin_R_A2792](Yin_R_A2792_v1.md) | Independent review of the commensurator identities and rank alternatives in C2804 | [v1](Yin_R_A2792_v1.md) |
+| [Yin_R_A2793](Yin_R_A2793_v1.md) | Independent review of the interval and moment bounds in C2805 | [v1](Yin_R_A2793_v1.md) |
+| [Yin_R_A2794](Yin_R_A2794_v1.md) | Independent review of the arithmetic application of C2804 | [v1](Yin_R_A2794_v1.md) |
+| [Yin_R_A2795](Yin_R_A2795_v1.md) | Independent review of powers and cyclic sections in C2806 | [v1](Yin_R_A2795_v1.md) |
+| [Yin_R_A2796](Yin_R_A2796_v1.md) | Independent review of orbit sums and integral minors in C2807 | [v1](Yin_R_A2796_v1.md) |
+| [Yin_R_A2797](Yin_R_A2797_v1.md) | Independent review of gate lengths and transfers in C2808 | [v1](Yin_R_A2797_v1.md) |
+| [Yin_R_A2798](Yin_R_A2798_v1.md) | Independent review of cyclic row relations and the coordinate bound in C2809 | [v1](Yin_R_A2798_v1.md) |
+| [Yin_R_A2799](Yin_R_A2799_v1.md) | Independent review of simultaneous division of short combinations in C2810 | [v1](Yin_R_A2799_v1.md) |
+| [Yin_R_A2800](Yin_R_A2800_v1.md) | Independent review of the rank and support requirements in C2811 | [v1](Yin_R_A2800_v1.md) |
+| [Yin_R_A2801](Yin_R_A2801_v1.md) | Independent review of sparse relations at torsion characters in C2812 | [v1](Yin_R_A2801_v1.md) |
+| [Yin_R_A2802](Yin_R_A2802_v1.md) | Independent review of the index and commutator test for transfers in C2813 | [v1](Yin_R_A2802_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

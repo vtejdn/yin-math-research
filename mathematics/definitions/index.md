@@ -160,6 +160,11 @@ The [full clock count](../claims/Yin_C_A2793_v1.md#clock-and-traces) includes it
 The [additive space in prime characteristic](../claims/Yin_C_A2797_v1.md#prime-characteristic) uses transfers on actual intersections.
 [Products on a row](../claims/Yin_C_A2800_v2.md#integral-consequence) may use distinct lattices.
 [Projected coefficients](../claims/Yin_C_A2802_v1.md#a-common-cyclic-subgroup) are sums on individual left cosets, separately on each coordinate.
+[Private coordinates](../claims/Yin_C_A2807_v1.md#statement) are tested after summation on each assigned left coset.
+The dimension discarded in that test is the dimension of the projection of the kernel of the divided action onto those coordinates.
+[Internal lengths](../claims/Yin_C_A2808_v1.md#statement) count letters in the data group after removal of the left multiplier of a site.
+For [row relations on cyclic cosets](../claims/Yin_C_A2809_v1.md#statement), the support count includes the coordinate and the right coset.
+In [division at a smaller period](../claims/Yin_C_A2812_v1.md#statement), the bounded support is measured before repetition by the geometric sum.
 
 ### Approximate groups and the trace norm
 

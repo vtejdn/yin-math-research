@@ -975,6 +975,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Kov01 unaudited discovery overview](Kov01/readme.md#unaudited-discovery-overview) | Logvinenko–Sereda sampling on thick sets and local Remez estimates for analytic functions. |
 | [JP25 unaudited discovery overview](JP25/readme.md#unaudited-discovery-overview) | Uniform syndeticity in multiple recurrence, commuting actions and uniform amenability at bounded derived length. |
 | [Pey08 unaudited discovery overview](Pey08/readme.md#unaudited-discovery-overview) | Carne's bound, reversible chains, drift, conditioning and Chebyshev polynomials. |
+| [BJ23 unaudited discovery overview](BJ23/readme.md#unaudited-discovery-overview) | Categorical matrix factorizations, regular central endomorphisms and exact periodic complexes. |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

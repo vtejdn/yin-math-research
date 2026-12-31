@@ -11,3 +11,6 @@ The same page introduces the map from the integral cyclic group ring to the cycl
 
 The locators refer to the [public preprint, arXiv v1](https://arxiv.org/abs/math/9511209v1) of 13 November 1995, titled *On vanishing sums for roots of unity*.
 The [published article](https://doi.org/10.1006/jabr.1999.8089) uses *of* in place of *for*.
+For the prime power specialization in this preprint, see [C2812](../../../claims/Yin_C_A2812_v1.md#source-check-for-the-prime-power-step) and its [independent review](../../reviews/Yin_R_A2801_v1.md#source-correction).
+The last equality on p. 5 drops the translates of the subgroup sum.
+This check concerns the preprint only.

@@ -793,7 +793,14 @@ on the whole original input with the same power saving on signed additions.
 The common weight removes the earlier counting obstruction.
 [C2802](../claims/Yin_C_A2802_v1.md#the-equal-weights) tests how added positions can change the support counts for such a placement.
 The resulting restrictions concern the specified dimension estimate and do not bound the full spectral mass from above.
-A fixed-size integral realization and a universal bound on torsion-free groups both remain open.
+
+For the equal weights, [C2807](../claims/Yin_C_A2807_v1.md#statement) estimates an integral minor on the actual coset space after removing chosen first differences.
+The [original gate values](../claims/Yin_C_A2808_v1.md#group-letters-in-the-circuit) on \(W\) have internal word length at most two.
+Consider a transfer with a common output difference, bounded total coefficient sum, private positions and every output row used.
+When a common left division gives a matrix with finite rational inverse, any such placement by scalar combinations of the gate values uses at least a constant times \(P|J|\) sites for \(|J|\) retained inputs.
+Without that division, [C2811](../claims/Yin_C_A2811_v1.md#transfer-of-the-equal-weights) gives a necessary rank in the quotient by short row relations.
+For the blocks satisfying the bounded-index commutator condition in [C2813](../claims/Yin_C_A2813_v1.md#statement), even the rank drop cannot circumvent the site bound.
+These tests leave open arbitrary transfers, and both the individual and the uniform questions for torsion-free groups.
 
 ## Current decision
 
