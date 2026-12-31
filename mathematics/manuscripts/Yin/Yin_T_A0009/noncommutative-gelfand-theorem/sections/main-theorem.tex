@@ -115,9 +115,14 @@ In particular, $(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)
 \end{proof}
 
 \begin{proposition}\label{prop:single-map-product}
-Let $\cA$ be a unital $C^*$-algebra.
-For every $g\in\Aff(S_1(\cA))$ and every $\varphi\in S_1(\cA)$, the supremum defining $\cQ_{\cG(\cA)}(g)(\varphi)$ is attained by some $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
-Moreover, for every $f\in\Aff(S_1(\cA))$ and every such maximizer $\Theta\in\cG(\cA)$,
+Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, and let $\varphi\in S_1(\cA)$.
+If $\Theta\in\cG(\cA)$ satisfies $\Theta(e_1 e_1^*)=\varphi$ and attains the supremum
+\[
+ \cQ_{\cG(\cA)}(g)(\varphi)
+ =\sup_{\substack{\widetilde{\Theta}\in\cG(\cA)\\ \widetilde{\Theta}(e_1 e_1^*)=\varphi}}
+ \bigl\|\widetilde{\Theta}^\#(g)e_1\bigr\|_2^2,
+\]
+then
 \begin{equation}\label{eq:single-map-product}
  (f\star g)(\varphi)
  =e_1^*\Theta^\#(f)\Theta^\#(g)e_1
@@ -127,8 +132,8 @@ Moreover, for every $f\in\Aff(S_1(\cA))$ and every such maximizer $\Theta\in\cG(
 
 \begin{proof}
 By Lemma~\ref{lem:kadison-surjectivity}, we may write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$.
-By Proposition~\ref{prop:cstar-quadratic-envelope}, the supremum defining $\cQ_{\cG(\cA)}(g)(\varphi)$ is attained by some $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$, and equals $\varphi(b^*b)$.
-Let $\Theta=\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ be any such maximizer, so that
+Write $\Theta=\Theta_\Phi$ with $\Phi\in S_2(\cA)$.
+By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 \[
  \bigl\|\Theta^\#(g)e_1\bigr\|_2^2
  =\cQ_{\cG(\cA)}(g)(\varphi)
