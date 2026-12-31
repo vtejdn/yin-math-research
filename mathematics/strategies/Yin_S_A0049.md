@@ -1049,7 +1049,17 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2674](../claims/Yin_C_A2674_v1.md#statement) thus characterizes exactly the orders \(s\) for integral realizations by a permutation action on \(sL\) points.
    Already for two copies, all the site functions can be rational while no order is possible, even for joint Gaussian integral realizations of the finite list.
    This example obstructs realization of the family, without asserting a bad logarithm for that ring.
-   The next test is whether the separation persists in moment approximation with unbounded orders.
+   [C2675](../claims/Yin_C_A2675_v1.md#statement) reconstructs all the orbit sums starting with approximations to that finite tuple.
+   On each typical component the circle argument of C2426 gives weak convergence along the central coordinate powers.
+   Only after recovering integrality of individual entries in the limit can one round averages and return to integral matrices of the original orders.
+   [C2676](../claims/Yin_C_A2676_v1.md#statement) uses mass transport to replace the finite right rank in C2673 v2, recovering the full partition even for the local limit of matrices of growing orders.
+   [C2677](../claims/Yin_C_A2677_v1.md#statement) converts these approximations to approximate permutations with torsion-free labels on \(Ls_p\) points at original order \(s_p\).
+   The finite tuple is approximable precisely when the entire group is approximable in this sense.
+   Thus the example in C2674 has a positive discrepancy on a single finite set of moments simultaneously at all orders.
+   This uses an involution killed by every sofic image.
+   The example does not give a negative logarithm.
+   Stop the transfer of entire orbit families from groups with such an involution.
+   A transfer of individual spectral laws, or a method controlling large signed sums using the actual convolution labels, is still untested by this obstruction.
    At the same time I requested an independent strategic test of the two automorphisms in the product relation of [C2222](../claims/Yin_C_A2222_v1.md#statement), seeking a direct obstruction or a way of obtaining a nonunit modulus.
    [C2656](../claims/Yin_C_A2656_v1.md#statement) reduces both original questions on the same group to simple bipartite matrices with four signed entries in each row and norm at most \(2\sqrt2\).
    The cyclic unitary gives the exact log integral, including the zero correction.

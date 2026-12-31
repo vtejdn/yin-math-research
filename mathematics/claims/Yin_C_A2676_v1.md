@@ -134,7 +134,7 @@ Translation by any \(g\) gives the same conclusion for its layer.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-rooted-incidence)
 
 ## Assessment history
 
@@ -152,3 +152,19 @@ Translation by any \(g\) gives the same conclusion for its layer.
 | argument | [Argument](#argument) | Weak unit limits, measurability from finite counts and transfer of the two opposite incidence tests at a uniform root. |
 | support | [C2673 v2](Yin_C_A2673_v2.md#decision-reviewed-parts) | Unit-vector argument for weak convergence of scaled projections, given here in the random setting. |
 | support | [L17](../ledger/Yin_L_A0017_v1.md#mass-transport-atoms) | Terminology of mass transport. The counting identity is a hypothesis. |
+
+### Decision reviewed-rooted-incidence
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-31T05:07 |
+| status | proved |
+| reason | The scaled projections force unit weak limits, and the two directions of the incidence count pass from those limits to a partition on the entire rooted set. The late comparison index is allowed to depend on the component and the finite list. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Recovery of a basis and a partition in every layer from a positive integral kernel on a random rooted set. Eventual recovery of every finite collection of support incidences and coefficient ratios. |
+| argument | [Argument](#argument) | Weak unit limits, measurability from finite counts and transfer of the two opposite incidence tests at a uniform root. |
+| support | [C2673 v2](Yin_C_A2673_v2.md#decision-reviewed-parts) | Unit-vector argument for weak convergence of scaled projections, given here in the random setting. |
+| support | [L17](../ledger/Yin_L_A0017_v1.md#mass-transport-atoms) | Terminology of mass transport. The counting identity is a hypothesis. |
+| review | [R2659](../audits/reviews/Yin_R_A2659_v1.md#finding) | Independent review of the basis, partition, measurability and comparison of all incidences on a finite list under the mass transport hypothesis. |

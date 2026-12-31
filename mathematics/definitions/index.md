@@ -62,6 +62,9 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [An integral realization](../claims/Yin_C_A2672_v1.md#statement) preserves the unit, involution and trace, using a normalized matrix trace for this comparison only.
 [The right orbits of basis lines](../claims/Yin_C_A2673_v2.md#statement) are distinguished from the coordinate indices of the original matrices.
 [The finite input list](../claims/Yin_C_A2674_v1.md#statement) counts the terms in an orbit sum with their stabilizer multiplicities.
+[Approximation of the list](../claims/Yin_C_A2675_v1.md#statement) requires convergence of all joint star moments with normalized traces on the matrix factors.
+[The layer at a group element](../claims/Yin_C_A2676_v1.md#statement) consists of the generating vectors with that first input in the positive kernel.
+[The distance of monomial matrices](../claims/Yin_C_A2677_v1.md#statement) counts the fraction of different columns, including changes only to phases or group labels.
 
 ### Approximate groups and the trace norm
 
