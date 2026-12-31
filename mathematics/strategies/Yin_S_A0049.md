@@ -977,6 +977,25 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    The gain over the interval test comes from scaling the forest null lines and their boundary in opposite directions near a rank drop.
    For general matrices the edge counts need not vanish.
    Test whether it suffices to separate the exponents of the scalar determinant by an available height, or whether the deformed inverse can detect a word invisible in that determinant.
+   [C2639](../claims/Yin_C_A2639_v1.md#decision-reviewed-minimum-graph-rank) separates the connected version of [BLT26 Proposition 7.1](../audits/literature/BLT26/Yin_U001.md#connectedness-in-proposition-71) from the version allowing disconnected lifts.
+   For a nonabelian torsion-free voltage group of generator number \(d\) and first Betti number \(b\), the least base rank admitting the stated connected change of atoms is \(\max(d,b+1)\).
+   In the examples at this minimum the full-group adjacency is injective with logarithm zero.
+   On 31 December 2026 UTC I switched to the bipartite case at zero.
+   [C2640](../claims/Yin_C_A2640_v1.md#decision-reviewed-first-betti-bounds) makes a bound by the base rank \(r\) on simple bipartite covers of degree at most three equivalent to the original uniform question.
+   Neither the number of degree-two vertices nor any lower girth requirement needs to enter this bound.
+   Write \(h\) for the difference between \(r\) and the abelian rank retained by the normalized labels in the subgroup they generate.
+   [C2641](../claims/Yin_C_A2641_v1.md#decision-reviewed-static-matching) allows singular coordinate minors in the fixed part and reduces the logarithmic loss to a matrix on the zero cycles of a maximizing choice.
+   [C2642](../claims/Yin_C_A2642_v1.md#decision-reviewed-single-height-relation) disposes of a single relation among the added terms.
+   Persistent ties then permit just two complementary patterns.
+   If their ordered product is trivial one can remove these group elements from the entire relevant diagonal block by a change of basis.
+   [C2643](../claims/Yin_C_A2643_v1.md#decision-reviewed-missing-heights) bounds each Laurent coefficient on the abelianization by \(2^h\).
+   The known arithmetic constructions cannot have bounded \(h\) by adding independent heights while preserving the indicated exact Schur pivots, inverse entries or repeated path products.
+   Stop that route to a refutation unless the realization avoids those identities.
+   [C2644](../claims/Yin_C_A2644_v1.md#decision-reviewed-two-directions) gives integer rank and logarithm at least zero for \(h\le1\) and for \(h=2\) if any simple cycle has identity product.
+   At \(h\le2\), integer rank and a finite lower bound are equivalent to injectivity and that same lower bound for signed trinomials with distinct labels generating a subgroup of finite abelianization after normalization.
+   The remaining issue is concentration at a fixed size in a group without a character.
+   Test whether every nonvanishing leading comparison with more missing directions reduces to a graph of bounded size in \(h\), or whether cancellation can force matrices of unbounded complexity at fixed \(h\).
+   For the trinomials seek an intrinsic estimate on the whole group, since passage to small motion quotients remains curtailed.
    For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
    With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
    In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.

@@ -20,6 +20,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [Magnetic Schrödinger operators](../audits/literature/BLT26/Yin_U001.md#magnetic-schrödinger-operators) use one phase for each edge and its inverse on reversal.
 [C2634](../claims/Yin_C_A2634_v1.md#two-evaluations-of-a-graph) also evaluates the edges at unitaries and gives the signed count condition for the trace of a closed walk.
 [C2635](../claims/Yin_C_A2635_v1.md#statement) bounds the negative logarithm for the continuous part and converts the interval estimate between the two trace conventions.
+[Connectedness and first Betti number](../audits/literature/BLT26/Yin_U001.md#connectedness-in-proposition-71) enter the [minimum rank comparison](../claims/Yin_C_A2639_v1.md#statement).
+[The bipartite graph convention](../claims/Yin_C_A2640_v1.md#graph-convention) uses left multiplication on the fibers, the first Betti number of the base and the summed logarithm of the biadjacency.
+[Feasible matchings with a fixed matrix](../claims/Yin_C_A2641_v1.md#static-minors-and-added-terms) use full square minors after removing the selected endpoints.
+[One relation among added terms](../claims/Yin_C_A2642_v1.md#statement) uses the abelianization of the subgroup of those labels.
+[The number of missing directions](../claims/Yin_C_A2643_v1.md#counting-the-missing-directions) uses the difference between the cycle rank of the presented graph and the abelian rank of its closed walk products, summed over components.
+[C2644](../claims/Yin_C_A2644_v1.md#statement) applies this number on a connected signed bipartite graph.
 
 ### Approximate groups and the trace norm
 

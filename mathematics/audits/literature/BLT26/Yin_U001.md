@@ -57,3 +57,30 @@ The inspection on 30 December 2026 UTC covered these interfaces and selected arg
 I did not check the full matching-theoretic induction, the full proof of Theorem 1.1, the cited proofs from earlier papers or the appendix.
 The atom statement and the spectral gap are comparison points for the local argument.
 No global regularity estimate or determinant sign is being attributed to that source beyond its stated scope.
+
+## Connectedness in Proposition 7.1
+
+On 31 December 2026 UTC I checked the first Betti number convention on [p. 3](../../../literature/pdf/BLT26--arxiv-v1.pdf#page=3), the description of Proposition 7.1 on [p. 4](../../../literature/pdf/BLT26--arxiv-v1.pdf#page=4), Remark 2.2 and the voltage conventions on [pp. 5–6](../../../literature/pdf/BLT26--arxiv-v1.pdf#page=5), and the statement and full construction on [pp. 30–31](../../../literature/pdf/BLT26--arxiv-v1.pdf#page=30).
+The [official history](https://arxiv.org/abs/2609.36341) listed only v1.
+I also searched by title, arXiv number, proposition, generators, abelianization and correction.
+I found no published clarification in that search.
+
+Write \(b\) for the free rank of the abelianization of a finitely generated group \(\Gamma\).
+For a finite connected graph \(G\) use \(b_1(G)=|E|-|V|+1\).
+The proposition concerns a group with an infinite-order element in its commutator subgroup and asks for different point spectra for adjacency with labels in \(\Gamma\) and with their abelianizations, at \(b_1(G)=b+1\).
+Here the cover from the abelianized labels need not be the maximal abelian cover of the base graph.
+
+The statement on p. 30 specifies connectedness of the base.
+Page 4 explicitly describes both lifts as connected.
+That distinction matters, since p. 6 also admits disconnected derived graphs.
+By Remark 2.2, connectedness requires the closed walk products based at one vertex to generate the voltage group.
+A spanning tree leaves only \(b_1(G)\) generators for those products.
+
+The proof on p. 30 uses \(r\) given generators and a further commutator-subgroup label, then subdivides the last loop to length four.
+The equations on the preimages of this loop in the two covers give the stated spectral difference, since they are infinite paths on one side and four-cycles on the other.
+The subdivision preserves the rank of the bouquet, which is \(r+1\).
+This gives the announced numerical value only if \(r=b\).
+The genus-two surface presentation on p. 31 does have four generators and free abelianization of rank four.
+The issue with the general parameter does not affect that calculation or the maximal-rank hypothesis of Theorem 1.1.
+
+[C2639](../../../claims/Yin_C_A2639_v1.md#statement) separates the two readings, gives a torsion-free obstruction to the connected assertion and calculates the sharp minimum in the nonabelian torsion-free case.

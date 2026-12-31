@@ -961,4 +961,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Hes08 unaudited discovery overview](Hes08/readme.md#unaudited-discovery-overview) | Dwork congruences for the image of the big Witt ghost map over truncation sets. |
 | [Bor26/Yin_U001](Bor26/Yin_U001.md#bor26-u001) and [Bor26 unaudited discovery overview](Bor26/readme.md#unaudited-discovery-overview) | Block labelling, two failures of Theorem 3 and the distinction between full interval mass and continuous mass. |
 | [BLT26/Yin_U001](BLT26/Yin_U001.md#blt26-u001) and [BLT26 unaudited discovery overview](BLT26/readme.md#unaudited-discovery-overview) | Normal graph covers, edge phases, voltage assignments and the two spectral trace conventions. |
+| [ABHJ21 unaudited discovery overview](ABHJ21/readme.md#unaudited-discovery-overview) | Rainbow cycles, Rado's theorem on independent representatives and the spanning tree criterion. |
+| [Ayy15 unaudited discovery overview](Ayy15/readme.md#unaudited-discovery-overview) | Loop and dimer partition functions and the complementary minor identity of Jacobi. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
