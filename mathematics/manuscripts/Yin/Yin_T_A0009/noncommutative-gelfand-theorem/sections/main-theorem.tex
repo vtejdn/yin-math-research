@@ -156,10 +156,18 @@ In particular, since $\Phi(b)=\Theta_\Phi^\#(g)$ by \eqref{eq:probe-pullback-is-
  =\varphi(b^*b)-\bigl\|\Theta_\Phi^\#(g)e_1\bigr\|_2^2
  =0.
 \]
-Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, the positivity of $\Delta(b+\lambda a^*)$ gives that for every $\lambda\in\C$,
+For any $\lambda\in\C$, expanding $\Delta(b+\lambda a^*)$ gives
+\[
+ \Delta(b+\lambda a^*)
+ =\Delta(b)+\lambda\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)
+  +\overline{\lambda}\bigl(\Phi(ab)-\Phi(a^*)^*\Phi(b)\bigr)+|\lambda|^2\Delta(a^*).
+\]
+Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, the two middle terms are adjoints of each other.
+Using the positivity of $\Delta(b+\lambda a^*)$ and $e_1^*\Delta(b)e_1=0$, we therefore obtain
 \[
  0\le e_1^*\Delta(b+\lambda a^*)e_1
- =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|\lambda|^2 e_1^*\Delta(a^*)e_1.
+ =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)
+  +|\lambda|^2 e_1^*\Delta(a^*)e_1.
 \]
 Since this inequality holds for all $\lambda\in\C$, the linear term must vanish.
 Hence
