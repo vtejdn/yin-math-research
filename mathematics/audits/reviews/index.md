@@ -2677,6 +2677,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2698](Yin_R_A2698_v1.md) | Independent review of simultaneous elimination on coset sets in C2714 | [v1](Yin_R_A2698_v1.md) |
 | [Yin_R_A2699](Yin_R_A2699_v1.md) | Independent review of observation on measurable arc sets in C2715 | [v1](Yin_R_A2699_v1.md) |
 | [Yin_R_A2700](Yin_R_A2700_v1.md) | Independent review of the first lamp direction in C2716 | [v1](Yin_R_A2700_v1.md) |
+| [Yin_R_A2701](Yin_R_A2701_v1.md) | Independent review of the unshifted subgroup estimates in C2717 | [v1](Yin_R_A2701_v1.md) |
+| [Yin_R_A2702](Yin_R_A2702_v1.md) | Independent review of the integrated branch estimate in C2718 | [v1](Yin_R_A2702_v1.md) |
+| [Yin_R_A2703](Yin_R_A2703_v1.md) | Independent review of the minimum height moment in C2719 | [v1](Yin_R_A2703_v1.md) |
+| [Yin_R_A2704](Yin_R_A2704_v1.md) | Independent review of the height convention and the estimates in C2720 v1 | [v1](Yin_R_A2704_v1.md) |
+| [Yin_R_A2705](Yin_R_A2705_v1.md) | Independent review of integrated observation in C2720 v2 | [v1](Yin_R_A2705_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

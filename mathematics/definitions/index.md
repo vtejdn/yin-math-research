@@ -100,6 +100,10 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [Coset expansion](../claims/Yin_C_A2714_v1.md#statement) counts the two scalar sets on free orbits separately and measures the surplus in the pivot equations.
 [The circle estimate](../claims/Yin_C_A2715_v1.md#statement) uses the endpoint difference for the width and unnormalized restricted Haar measure for the observed norm.
 [Return width and enlargement](../claims/Yin_C_A2716_v1.md#a-condition-on-a-measure-preserving-action) for the first lamp use all inverse translates by the positions in the matrix.
+[The Walsh projection test](../claims/Yin_C_A2717_v1.md#statement) distinguishes the shifted mean from the unshifted expectations over all subgroups.
+[The analytic observation integral](../claims/Yin_C_A2718_v1.md#statement) counts zeros in the negative logarithm and uses one normalized combination of two analytic columns.
+[The minimum height moment](../claims/Yin_C_A2719_v1.md#an-exact-minimum) is taken over isometric columns of bounded rows in a specified invariant space.
+[The graph weight and error](../claims/Yin_C_A2720_v2.md#the-graph-and-the-observation-error) use conditional expectations onto five and six lamps respectively.
 
 ### Approximate groups and the trace norm
 
