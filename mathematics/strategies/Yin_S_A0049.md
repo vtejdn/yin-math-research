@@ -1026,6 +1026,31 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2655](../claims/Yin_C_A2655_v1.md#statement) gives such intervals of unbounded length on the very same group with a fixed invariant ring, all formal determinants integral and a fixed divergent input.
    The length of that input must grow in the new marking.
    In particular the simultaneous bounded tests and the restriction on the orders of torsion elements do not by themselves recover the determinant on the ring.
+   In response to the delegated proposal to count distinct sites of a closed walk, [C2668](../claims/Yin_C_A2668_v1.md#statement) computes the least common exponent giving rational functions at each count.
+   For a torsion-free group every principal determinant enters that product with an integer exponent.
+   Averaging the conditioned moments with a varying retention probability controls the logarithm up to a summable error.
+   Even with a kernel, one can subtract the exact kernel mass and take positive parts as in (2) there.
+   For injective matrices the terms with \(n c^{-m}\ge6\log n\) at \(n\ge2\) are absolutely controlled, leaving signed sums of powers of eigenvalues on larger sets.
+   No estimate at present uses the integer multiplicities to control those sums, so resume this approach to positivity only with an estimate on cancellations across sets.
+   [C2669](../claims/Yin_C_A2669_v1.md#statement) distinguishes the two arithmetic requirements on a ring fixed under regular permutations of \(L\) factors.
+   Taylor integrality requires divisibility of \(L\) by all finite element orders, whereas rationality requires divisibility by all finite subgroup orders.
+   [C2670](../claims/Yin_C_A2670_v1.md#statement) transfers any integral matrix to this ring with a logarithmic cost between zero and \(Lr\log L\) beyond multiplying by \(L\), at original rank \(r\).
+   The cost vanishes on injective matrices.
+   [C2671](../claims/Yin_C_A2671_v1.md#statement) gives all the Taylor tests and all the rationality tests for \(2L\nmid m\), where \(L\) can be any power of two greater than one.
+   A single divergent integral Gram matrix of order \(L\) has order one half at a zero of the function for \(2L\) sites, also for the reflected square used to compute the logarithm.
+   This rules out the simultaneous finite tests without any uniform bound on the matrix order, and does not disprove sufficiency of all the rationality tests.
+   For a transfer to a torsion-free target, [C2672](../claims/Yin_C_A2672_v1.md#statement) gives a sharp obstruction even with no prescribed matrix order.
+   The source group must have a finite-index subgroup embedding into the target.
+   The minimum norm argument for discrete pairings also occurs in the circle calculation of [C2426](../claims/Yin_C_A2426_v1.md#what-positivity-and-integrality-force-on-a-circle).
+   Here the finite right rank and an argument on the centralizers of finitely many kernel elements give the actual embedding.
+   A comparison with [MP12](../audits/literature/MP12/readme.md#yin) during the search for coordinate recovery concerns only finite spaces and starts from a bijection of relations.
+   [C2673 v2](../claims/Yin_C_A2673_v2.md#statement) instead extracts unit vectors by weak limits of translated generators with discrete pairings, and recovers the regular action on every part.
+   The group acts by automorphisms, as made explicit after [R2655](../audits/reviews/Yin_R_A2655_v1.md#finding) showed the danger of a set-action reading.
+   [C2674](../claims/Yin_C_A2674_v1.md#statement) thus characterizes exactly the orders \(s\) for integral realizations by a permutation action on \(sL\) points.
+   Already for two copies, all the site functions can be rational while no order is possible, even for joint Gaussian integral realizations of the finite list.
+   This example obstructs realization of the family, without asserting a bad logarithm for that ring.
+   The next test is whether the separation persists in moment approximation with unbounded orders.
+   At the same time I requested an independent strategic test of the two automorphisms in the product relation of [C2222](../claims/Yin_C_A2222_v1.md#statement), seeking a direct obstruction or a way of obtaining a nonunit modulus.
    [C2656](../claims/Yin_C_A2656_v1.md#statement) reduces both original questions on the same group to simple bipartite matrices with four signed entries in each row and norm at most \(2\sqrt2\).
    The cyclic unitary gives the exact log integral, including the zero correction.
    With three additional cyclic directions [C2657](../claims/Yin_C_A2657_v1.md#statement) obtains the smallest second moment four in the centered selfadjoint problem under integer polynomial ranks and the stated prime congruences in the normalized trace.

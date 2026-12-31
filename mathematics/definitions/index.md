@@ -54,6 +54,15 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The paired rows on a grid](../claims/Yin_C_A2666_v1.md#paths-and-the-finite-quotients) use signed edge flows with equal horizontal coefficients on opposite rows.
 [The computable rank test](../claims/Yin_C_A2667_v1.md#the-tests) takes the ball condition as a promise and uses no membership bits.
 
+### Distinct sites and integral realizations
+
+[The site functions](../claims/Yin_C_A2668_v1.md#trace-polynomials-and-rationality) separate closed walks by the number of different pairs of a group coordinate and a matrix index.
+[The rationality exponent](../claims/Yin_C_A2669_v1.md#statement) is the smallest positive integer power needed simultaneously on the indicated invariant ring.
+[The invariant congruence](../claims/Yin_C_A2670_v1.md#statement) uses independent abelian coordinates and a separate volume correction on each support.
+[An integral realization](../claims/Yin_C_A2672_v1.md#statement) preserves the unit, involution and trace, using a normalized matrix trace for this comparison only.
+[The right orbits of basis lines](../claims/Yin_C_A2673_v2.md#statement) are distinguished from the coordinate indices of the original matrices.
+[The finite input list](../claims/Yin_C_A2674_v1.md#statement) counts the terms in an orbit sum with their stabilizer multiplicities.
+
 ### Approximate groups and the trace norm
 
 [Gupta's approximate group convention](../audits/literature/Gup26/Yin_U001.md#gup26-approximate-group) uses a symmetric covering set containing the identity in the third power.
