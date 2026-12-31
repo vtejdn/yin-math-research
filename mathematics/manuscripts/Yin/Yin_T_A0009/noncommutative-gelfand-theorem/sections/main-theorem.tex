@@ -140,7 +140,6 @@ By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 \]
 
 For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
-By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-pullback}, we have $\Phi(c^*)=\Theta_\Phi^\#(\Gamma(c^*))=\Theta_\Phi^\#(\Gamma(c))^*=\Phi(c)^*$ for every $c\in\cA$.
 By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
 Since $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi^\#(g)=\Phi(b)$ by \eqref{eq:probe-pullback-is-phi}, we have
 \[
@@ -148,7 +147,7 @@ Since $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi^\#(g)=\Phi(b)$ by \eqref
  =\varphi(b^*b)-\bigl\|\Phi(b)e_1\bigr\|_2^2
  =0.
 \]
-Testing $\Delta(b+\lambda a^*)\ge 0$ on $e_1$ for every $\lambda\in\C$ therefore gives
+Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, testing $\Delta(b+\lambda a^*)\ge 0$ on $e_1$ for every $\lambda\in\C$ gives
 \[
  0\le e_1^*\Delta(b+\lambda a^*)e_1
  =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|\lambda|^2 e_1^*\Delta(a^*)e_1.
@@ -161,7 +160,7 @@ Hence
  =e_1^*\Phi(b)^*\Phi(a^*)e_1.
 \]
 
-Taking complex conjugates in this identity and using $\Phi(a^*)=\Phi(a)^*$ gives $\varphi(ab)=e_1^*\Phi(a)\Phi(b)e_1$.
+Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints \cite[pp.~66--67]{AS01} gives $\varphi(ab)=e_1^*\Phi(a)\Phi(b)e_1$.
 Using Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{e_1,e_2\}$ of $\C^2$, we obtain
 \begin{align*}
  (f\star g)(\varphi)
