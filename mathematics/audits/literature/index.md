@@ -963,4 +963,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BLT26/Yin_U001](BLT26/Yin_U001.md#blt26-u001) and [BLT26 unaudited discovery overview](BLT26/readme.md#unaudited-discovery-overview) | Normal graph covers, edge phases, voltage assignments and the two spectral trace conventions. |
 | [ABHJ21 unaudited discovery overview](ABHJ21/readme.md#unaudited-discovery-overview) | Rainbow cycles, Rado's theorem on independent representatives and the spanning tree criterion. |
 | [Ayy15 unaudited discovery overview](Ayy15/readme.md#unaudited-discovery-overview) | Loop and dimer partition functions and the complementary minor identity of Jacobi. |
+| [ER60 unaudited discovery overview](ER60/readme.md#unaudited-discovery-overview) | Sunflowers in finite set systems, common intersections and a recurrence using disjoint subfamilies. |
+| [AlA26 unaudited discovery overview](AlA26/readme.md#unaudited-discovery-overview) | Fibers of the principal minor map, irreducible matrices, simultaneous row and column permutations and determinants with a generic diagonal. |
+| [Vou26 unaudited discovery overview](Vou26/readme.md#unaudited-discovery-overview) | Univariate irreducible nonreciprocal polynomials, trinomial classification below a cutoff and the first limit point of Mahler measures. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |

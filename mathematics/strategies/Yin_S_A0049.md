@@ -993,9 +993,28 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    Stop that route to a refutation unless the realization avoids those identities.
    [C2644](../claims/Yin_C_A2644_v1.md#decision-reviewed-two-directions) gives integer rank and logarithm at least zero for \(h\le1\) and for \(h=2\) if any simple cycle has identity product.
    At \(h\le2\), integer rank and a finite lower bound are equivalent to injectivity and that same lower bound for signed trinomials with distinct labels generating a subgroup of finite abelianization after normalization.
-   The remaining issue is concentration at a fixed size in a group without a character.
-   Test whether every nonvanishing leading comparison with more missing directions reduces to a graph of bounded size in \(h\), or whether cancellation can force matrices of unbounded complexity at fixed \(h\).
-   For the trinomials seek an intrinsic estimate on the whole group, since passage to small motion quotients remains curtailed.
+   On 31 December 2026 UTC I tested the leading comparison for an integer matrix plus rank-one terms, including the case of one variable for each signed non-tree edge.
+   [C2645](../claims/Yin_C_A2645_v1.md#decision-reviewed-cycle-dimension) restricts the rows to coordinates of the affine span of the principal determinant support.
+   [C2646](../claims/Yin_C_A2646_v1.md#decision-reviewed-exposed-dimension) gives dimension at most \(h\) after choosing a height separating the distinct abelian images.
+   All the new labels are trivial in the free abelian quotient of the original label subgroup.
+   With one occurrence per non-tree edge, the individual coefficients before collection are bounded by one, since the complementary tree minor has at most one matching.
+   Thus the comparison needs only bounded order and coefficient sum in \(h\) when the exposed matrix is injective.
+   A singular exposed matrix can occur even for an invertible original, as in [R2628](../audits/reviews/Yin_R_A2628_v1.md#finding).
+   At height zero there is an exact comparison with no such exception.
+   [C2647](../claims/Yin_C_A2647_v1.md#decision-reviewed-multiaffine-support) bounds the number of terms after removal of unit binomials at bounded logarithmic Mahler measure, even with arbitrarily many independent variables.
+   [C2648](../claims/Yin_C_A2648_v1.md#decision-reviewed-exact-mahler-reduction) uses the common denominator of all minors once to reduce the uniform question on the entire torsion-free class to injective inputs at bounded independent measure.
+   The change of measure on deleting cycles is zero, while a positive logarithm \(\log 2\) must be retained for each injective cycle with identity product.
+   [C2650](../claims/Yin_C_A2650_v1.md#decision-reviewed-triangular-encoding) encodes every omitted logarithm with an explicit kernel correction in a singular triangular matrix of independent measure zero.
+   Stop the use of just this full determinant for singular inputs.
+   [C2649](../claims/Yin_C_A2649_v1.md#decision-reviewed-minimum-and-equality) gives the first positive logarithmic measure \(m(1+x+y)\) and its two equality forms.
+   [C2651](../claims/Yin_C_A2651_v1.md#decision-reviewed-minimal-trinomial-test) excludes the six-term form over the reals after compression.
+   Imposing that cutoff on every nonzero scalar minor leaves exactly the signed trinomial assertion above.
+   A strict cutoff gives the integer rank and logarithm sign without any further hypothesis.
+   These reductions still require control at fixed size when the group has no character.
+   On reviewing the current strategy choices I found no untested root with a missing first probe.
+   I retained S49 for a direct test of the group relations in the smallest positive case and asked for an independent comparison of mechanisms.
+   For trinomials use the full compatible word distribution, since passage to small motion quotients remains curtailed.
+   Test whether arithmetic identities for the logarithmic determinant with several variable coefficients can force control near a zero beyond the scalar cycle obstruction of [L16](../ledger/Yin_L_A0016_v1.md#even-cyclic-root-closure-and-positive-moments-do-not-suffice).
    For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
    With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
    In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.

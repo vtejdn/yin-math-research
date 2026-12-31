@@ -27,6 +27,14 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [The number of missing directions](../claims/Yin_C_A2643_v1.md#counting-the-missing-directions) uses the difference between the cycle rank of the presented graph and the abelian rank of its closed walk products, summed over components.
 [C2644](../claims/Yin_C_A2644_v1.md#statement) applies this number on a connected signed bipartite graph.
 
+### Determinants with independent variables and logarithmic Mahler measure
+
+[Principal-minor generating polynomials](../claims/Yin_C_A2645_v1.md#removing-labelled-rows) have constant term one, with a separate variable multiplying each row of the numerical matrix added to the identity.
+[Exposed coefficients](../claims/Yin_C_A2646_v1.md#scalar-variables-and-group-labels) are selected before collecting coincident images in the group abelianization.
+[Width, reciprocity and logarithmic Mahler measure](../claims/Yin_C_A2647_v1.md#statement) use the extreme exponents in each coordinate, simultaneous inversion up to a signed monomial and normalized Haar measure on the torus.
+[The independent scalar determinant](../claims/Yin_C_A2648_v1.md#statement) has one variable per rank-one summand even when group labels coincide.
+[The first positive logarithmic measure](../claims/Yin_C_A2649_v1.md#statement) at width at most one has two equality forms after the indicated removals.
+
 ### Approximate groups and the trace norm
 
 [Gupta's approximate group convention](../audits/literature/Gup26/Yin_U001.md#gup26-approximate-group) uses a symmetric covering set containing the identity in the third power.

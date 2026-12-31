@@ -2603,6 +2603,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2624](Yin_R_A2624_v1.md) | Independent check of the integer rank and logarithmic sign with one abelian relation in C2642 | [v1](Yin_R_A2624_v1.md) |
 | [Yin_R_A2625](Yin_R_A2625_v1.md) | Independent check of equal heights and the arithmetic pivot constraints in C2643 | [v1](Yin_R_A2625_v1.md) |
 | [Yin_R_A2626](Yin_R_A2626_v1.md) | Independent check of graph ranks with two missing abelian directions and the trinomial equivalence in C2644 | [v1](Yin_R_A2626_v1.md) |
+| [Yin_R_A2627](Yin_R_A2627_v1.md) | Independent check of cycle spans and effective compression of labelled rows in C2645 | [v1](Yin_R_A2627_v1.md) |
+| [Yin_R_A2628](Yin_R_A2628_v1.md) | Independent review of the exposed determinant reduction, coefficient bounds and one-relation criterion in C2646 | [v1](Yin_R_A2628_v1.md) |
+| [Yin_R_A2629](Yin_R_A2629_v1.md) | Independent review of the reduced support bound and finiteness of logarithmic measures in C2647 | [v1](Yin_R_A2629_v1.md) |
+| [Yin_R_A2630](Yin_R_A2630_v1.md) | Independent review of the exact integral reduction and bounded Mahler measure test in C2648 | [v1](Yin_R_A2630_v1.md) |
+| [Yin_R_A2631](Yin_R_A2631_v1.md) | Independent review of the first logarithmic measure and both equality forms in C2649 | [v1](Yin_R_A2631_v1.md) |
+| [Yin_R_A2632](Yin_R_A2632_v1.md) | Independent review of the singular triangular realization and its exact kernel correction in C2650 | [v1](Yin_R_A2632_v1.md) |
+| [Yin_R_A2633](Yin_R_A2633_v1.md) | Independent review of the first positive determinant measure, signed trinomials and the strict cutoff in C2651 | [v1](Yin_R_A2633_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
