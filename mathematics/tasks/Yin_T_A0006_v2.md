@@ -686,6 +686,23 @@ At three the remaining test consists of positive injective scalars with identity
 The independent findings are [R2528](../audits/reviews/Yin_R_A2528_v1.md#finding), [R2529](../audits/reviews/Yin_R_A2529_v1.md#finding) and [R2530](../audits/reviews/Yin_R_A2530_v1.md#finding) for the trace norm, the positive matrices and the stable reduction respectively.
 Neither general torsion-free bound follows from these reductions.
 
+## Fixed groups, subgroup expectations and a circle derivative
+
+For every integral word matrix the infimum over all torsion-free substitutions is already its infimum on the fixed two-generator finitely presented torsion-free group of [C2590 (2)](../claims/Yin_C_A2590_v1.md#decision-reviewed-two-letters).
+This transfers the uniform question.
+It does not realize an individual divergent input from an infimum.
+
+[C2711](../claims/Yin_C_A2711_v1.md#decision-reviewed-amalgam-support) gives two further equivalent questions on the torsion-free class.
+Take integral rectangular matrices \(A,J\) with the same input size and a subgroup \(H\) of the ambient group.
+For the individual question ask for finiteness of the negative logarithmic integral of \(E_H(J\pi_{\ker A}J^*)\), omitting zero.
+For uniformity ask for a bound in terms only of dimensions and the total absolute coefficient sum of \(A,J\).
+On the graph of [C2210 (2)](../claims/Yin_C_A2210_v1.md#the-integral-questions), [C2725 (3)](../claims/Yin_C_A2725_v1.md#decision-reviewed-all-nodes) recovers four times the original negative logarithmic integral from the positive logarithmic integral of twice the first divided difference of the continuous projection at \((-1,-1)\).
+[The orbit formula](../claims/Yin_C_A2729_v1.md#decision-reviewed-orbit-formula) identifies a limitation of using different cuts of that same graph.
+
+[C2622](../claims/Yin_C_A2622_v1.md#decision-reviewed-single-dyadic-coefficient) gives divergence on a torsion-free group after adding a single rapidly decreasing coefficient with infinite support to the diagonal of an integral matrix.
+That coefficient is outside the contract.
+Both bounds on torsion-free groups remain open.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

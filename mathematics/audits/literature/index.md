@@ -974,7 +974,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GR16 unaudited discovery overview](GR16/readme.md#unaudited-discovery-overview) | Double cosets of finitely generated subgroups of a free group, profinite closedness and completion of labelled graphs. |
 | [Kov01 unaudited discovery overview](Kov01/readme.md#unaudited-discovery-overview) | Logvinenko–Sereda sampling on thick sets and local Remez estimates for analytic functions. |
 | [JP25 unaudited discovery overview](JP25/readme.md#unaudited-discovery-overview) | Uniform syndeticity in multiple recurrence, commuting actions and uniform amenability at bounded derived length. |
+| [Pey08 unaudited discovery overview](Pey08/readme.md#unaudited-discovery-overview) | Carne's bound, reversible chains, drift, conditioning and Chebyshev polynomials. |
+| [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
+| [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |
 | [Alf71 unaudited discovery overview](Alf71/readme.md#unaudited-discovery-overview) | Compact convex sets, continuous affine functions, Choquet and Bauer simplexes, and Kadison's representation theorem (Theorem II.1.8). |
 | [AS01 unaudited discovery overview](AS01/readme.md#unaudited-discovery-overview) | State spaces of $C^*$- and von Neumann algebras, order-unit/base-norm duality, Kadison representation (Theorem 1.20, Proposition 2.3), and orientations. |
 | [Kad51 unaudited discovery overview](Kad51/readme.md#unaudited-discovery-overview) | Functional representation of Archimedean order-unit spaces over state spaces and extreme ideals (Lemma 2.5, Theorem 2.1). |

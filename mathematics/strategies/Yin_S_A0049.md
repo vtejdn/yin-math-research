@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2529–C2531, test fixed-size Gram identities at the last two levels with a fixed nonscalar negative factor and track the cost of expanding the width. Use C2527 and C2528 on proposed cancellations for products and circuits. Following C2710–C2720 v2, retain the unrestricted projection criteria, set aside the indicated Walsh and single-direction realizations, and test the commutator on the graph of C2210 (2) at all accuracies. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2529–C2531, test fixed-size Gram identities at the last two levels with a fixed nonscalar negative factor and track the cost of expanding the width. Use C2527 and C2528 on proposed cancellations for products and circuits. After C2710–C2729, retain the unrestricted projection tests and set aside further changes of cut on C2210 (2) alone. Test how one scalar projection coordinate can see a rank drop or a large loss from vanishing trace. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -651,9 +651,23 @@ The remaining direct transfer would need a group without controlled separation o
    Test whether the fixed integral equations bound one admissible sequence of differences, using their simultaneous constraints at different heights.
    On 31 December 2026 UTC I switched to a single projection on the extra circle in the graph of C2210 (2).
    Pair small arcs at distances \(e^{-n}\) and \(e^{-2n}\) on opposite sides of the same endpoint.
-   Test whether one fixed commutator with exponentially small singular numbers on the shift can measure the whole loss by a trace above a fixed positive threshold on the graph.
-   The input here again ranges over all integral matrices.
-   If this succeeds, test whether the same control holds for kernels of arbitrary integral pencils of fixed width.
+   [C2721](../claims/Yin_C_A2721_v1.md#statement) recovers the loss up to an additive multiple of the rank by one fixed threshold in the commutator with this projection.
+   [C2723](../claims/Yin_C_A2723_v1.md#a-distributional-estimate) treats any projection with the indicated exponential decay of the singular numbers of its commutator with the shift.
+   For all integral pencils the resulting uniform and individual tests are equivalent to the original ones.
+   By [C2722](../claims/Yin_C_A2722_v1.md#a-projection-on-the-whole-plane) and [C2724](../claims/Yin_C_A2724_v1.md#statement), even at a rank jump the projection defined by polynomial solutions has all real derivatives in measure.
+   [C2725 (3)](../claims/Yin_C_A2725_v1.md#the-graph-and-the-original-questions) recovers four times the entire loss from its first divided difference at the repeated point \(-1\).
+   Thus smoothness in measure alone leaves the positive logarithm of the derivative to bound.
+   [C2726](../claims/Yin_C_A2726_v1.md#trees) gives an alternative through relative entropy at a cut in a tree.
+   [C2727](../claims/Yin_C_A2727_v1.md#two-displacements) extends the logarithmic estimate to every commensurated set, even with a separate Hilbert space displacement inside the logarithm.
+   For the graph of C2210, [C2728](../claims/Yin_C_A2728_v1.md#weighted-propagation) bounds the horizontal second moment by a constant times the rank.
+   [C2729](../claims/Yin_C_A2729_v1.md#arbitrarily-spaced-positions) shows why a new cut on the same graph need not lower the cost.
+   We can preserve the original determinant on a base with no nontrivial finite quotients.
+   Then any cut giving a large sum has an orbit whose stabilizer block already pays the half-line cost.
+   Set aside a change of action alone on this graph.
+   A return needs a different integral realization or a bound on the boundary columns that does not pay their entire logarithm.
+   I next compared the scalar trace gaps of [C1604](../claims/Yin_C_A1604_v1.md#trace-of-a-kernel-and-trace-of-a-coordinate) with the tests in [C1702](../claims/Yin_C_A1702_v1.md#statement).
+   A rank drop need not give a closed range at the limiting marking.
+   Test whether one extra column with a common lower bound on the row Gram matrix suffices to detect a drop, and whether products of commuting weights along a shift can magnify the smaller tails invisible to fixed rank tests.
    On the scalar examples of C2211 keep the distinction from the graph of C2210 (2).
    [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) resolves the comparison of [L175](../ledger/Yin_L_A0175_v1.md#two-quantities-on-the-same-contraction) by adding one coordinate at a time on the original group, with linear cost in each system.
    The entropies of the resulting decreasing probability distributions test both lower bounds.

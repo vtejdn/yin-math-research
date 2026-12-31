@@ -104,6 +104,14 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The analytic observation integral](../claims/Yin_C_A2718_v1.md#statement) counts zeros in the negative logarithm and uses one normalized combination of two analytic columns.
 [The minimum height moment](../claims/Yin_C_A2719_v1.md#an-exact-minimum) is taken over isometric columns of bounded rows in a specified invariant space.
 [The graph weight and error](../claims/Yin_C_A2720_v2.md#the-graph-and-the-observation-error) use conditional expectations onto five and six lamps respectively.
+[The projection on paired arcs](../claims/Yin_C_A2721_v1.md#statement) averages two normalized indicators and uses the ordinary singular numbers on the circle.
+[The continuous projection from polynomial solutions](../claims/Yin_C_A2722_v1.md#a-projection-on-the-whole-plane) has the minimum kernel dimension even at a jump.
+Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [divided differences on the circle](../claims/Yin_C_A2725_v1.md#upper-bounds-without-rank-assumptions) use different parameters.
+[The distribution of a commutator](../claims/Yin_C_A2723_v1.md#a-distributional-estimate) uses the product of the summed group trace and the ordinary trace on the circle factor.
+[The two masses at a cut and the boundary matrix](../claims/Yin_C_A2726_v1.md#two-lists-of-masses) use positions outside the commensurated subset and the stabilizers of the selected inside positions.
+[The mixed weight](../claims/Yin_C_A2727_v1.md#two-displacements) uses the cardinality of a symmetric difference and the displacement of an affine isometric action.
+[Horizontal length for the graph](../claims/Yin_C_A2728_v1.md#weighted-propagation) uses the original support with inverses.
+[The orbit formula](../claims/Yin_C_A2729_v1.md#arbitrarily-spaced-positions) counts runs and following gaps, including the final infinite gap on a line.
 
 ### Approximate groups and the trace norm
 

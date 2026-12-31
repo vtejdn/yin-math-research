@@ -2682,6 +2682,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2703](Yin_R_A2703_v1.md) | Independent review of the minimum height moment in C2719 | [v1](Yin_R_A2703_v1.md) |
 | [Yin_R_A2704](Yin_R_A2704_v1.md) | Independent review of the height convention and the estimates in C2720 v1 | [v1](Yin_R_A2704_v1.md) |
 | [Yin_R_A2705](Yin_R_A2705_v1.md) | Independent review of integrated observation in C2720 v2 | [v1](Yin_R_A2705_v1.md) |
+| [Yin_R_A2706](Yin_R_A2706_v1.md) | Independent review of the fixed commutator on the graph of C2210 in C2721 | [v1](Yin_R_A2706_v1.md) |
+| [Yin_R_A2707](Yin_R_A2707_v1.md) | Independent review of the continuous projection and the simultaneous estimate in C2722 | [v1](Yin_R_A2707_v1.md) |
+| [Yin_R_A2708](Yin_R_A2708_v1.md) | Independent review of commutator transfer through the kernel in C2723 | [v1](Yin_R_A2708_v1.md) |
+| [Yin_R_A2709](Yin_R_A2709_v1.md) | Independent review of differentiation in measure in C2724 | [v1](Yin_R_A2709_v1.md) |
+| [Yin_R_A2710](Yin_R_A2710_v1.md) | Independent review of all node lists and the endpoint identities in C2725 | [v1](Yin_R_A2710_v1.md) |
+| [Yin_R_A2711](Yin_R_A2711_v1.md) | Independent review of the boundary entropy and tree test in C2726 | [v1](Yin_R_A2711_v1.md) |
+| [Yin_R_A2712](Yin_R_A2712_v1.md) | Independent review of the mixed displacement estimates in C2727 | [v1](Yin_R_A2712_v1.md) |
+| [Yin_R_A2713](Yin_R_A2713_v1.md) | Independent review of horizontal propagation in C2728 | [v1](Yin_R_A2713_v1.md) |
+| [Yin_R_A2714](Yin_R_A2714_v1.md) | Independent review of the orbit formula and stabilizer costs in C2729 | [v1](Yin_R_A2714_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
