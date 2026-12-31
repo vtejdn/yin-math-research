@@ -3,8 +3,21 @@ author: Yin
 ---
 # AS01
 
+## Unaudited discovery overview
+
+Inspected edition and scope: Erik M. Alfsen and Frederic W. Shultz, *State Spaces of Operator Algebras: Basic Theory, Orientations, and $C^*$-Products*, Mathematics: Theory & Applications, Birkhäuser Boston, Boston, MA, 2001, retained at [AS01.pdf](../../../literature/pdf/AS01.pdf) with its full table of contents in [AS01.md](../../../literature/contents/AS01.md).
+The discovery inspection on 31 December 2026 UTC covered the title and copyright pages (PDF pp. 2–4), preface (printed pp. v–ix, PDF pp. 5–9), contents (printed pp. xi–xii, PDF pp. 10–11), Chapter 1 order-unit and base-norm spaces (printed pp. 9–15, PDF pp. 20–26), and Chapter 2 basics on $C^*$-algebras (printed pp. 63–71, PDF pp. 74–82); no full proof audit of the monograph was performed.
+
+Key objects and searchable terms: state space $S(A)$ and pure states of a unital $C^*$-algebra or von Neumann algebra, order unit space and base norm space duality, continuous affine functions $A(K)$ and bounded affine functions $A_b(K)$, Bauer simplexes, antipodal and orthogonal elements, ideals and split faces, compressions ($P$-projections), normal state space of $B(H)$, facial $3$-balls, global orientations, dynamical correspondences, and Jordan-compatible $C^*$-products.
+
+Selected results verified at statement and locator level:
+- [Theorem 1.19, pp. 12–13](../../../literature/pdf/AS01.pdf#page=23) establishes the duality between order unit spaces and base norm spaces.
+- [Theorem 1.20, p. 13](../../../literature/pdf/AS01.pdf#page=24) states Kadison's representation theorem for order unit spaces (citing `Alf71` Theorem II.1.8): $a\mapsto\hat{a}$ is an order- and norm-preserving isomorphism of an order unit space $A$ onto a dense subspace of $A(K)$, and onto all of $A(K)$ when $A$ is complete.
+- [Proposition 2.2 and Proposition 2.3, p. 64](../../../literature/pdf/AS01.pdf#page=75) specialize this to unital $C^*$-algebras: $A_{\mathrm{sa}}$ is a complete order unit space, and $a\mapsto\hat{a}$ is an order- and norm-preserving linear isomorphism of $A_{\mathrm{sa}}$ onto $A(K)$.
+
 ## Yin
 
-The bibliographic identity (Erik M. Alfsen and Frederic W. Shultz, *State Spaces of Operator Algebras: Basic Theory, Orientations, and $C^*$-Products*, Mathematics: Theory \& Applications, Birkhäuser Boston, 2001, ISBN `978-0-8176-3890-0`, DOI `10.1007/978-1-4612-0147-2`) was verified via Crossref on 22 December 2026 UTC and registered in [references.bib](../../../literature/references.bib).
-No public open-access PDF is available through OpenAlex or Springer/Birkhäuser; no local original has been obtained or inspected yet.
-Pinpoint chapter, section, or theorem citations require inspecting an authorized copy.
+The inspected source is the user-supplied 361-page OCR-layered PDF of the 2001 Birkhäuser Boston edition (ISBN `0-8176-3890-3` / `978-0-8176-3890-0`, `3-7643-3890-3`, DOI `10.1007/978-1-4612-0147-2`), retained at [AS01.pdf](../../../literature/pdf/AS01.pdf) and indexed in [AS01.md](../../../literature/contents/AS01.md).
+Bibliographic metadata was verified via Crossref on 22 December 2026 UTC and registered under `AS01` in [references.bib](../../../literature/references.bib).
+Throughout the body (printed pp. 1–350), printed page $p$ corresponds to PDF page $p + 11$.
+On 31 December 2026 UTC I verified Theorem 1.19 and Theorem 1.20 (pp. 12–13) and Propositions 2.2–2.3 (p. 64) for use as standard foundational citations in the Gelfand duality manuscript; this does not constitute an audit of the book.

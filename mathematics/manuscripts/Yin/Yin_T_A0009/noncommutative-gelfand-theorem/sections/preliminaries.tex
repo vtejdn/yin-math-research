@@ -400,47 +400,14 @@ Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
-To keep the manuscript self-contained, we include a short direct proof via Hahn--Banach separation.
 
 \begin{lemma}\label{lem:kadison-surjectivity}
 For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S(\cA))$ and satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
 \end{lemma}
 
 \begin{proof}
-Let $h\in\cA_{\mathrm{sa}}$.
-Consider the commutative unital $C^*$-subalgebra $C^*(1,h)\subseteq\cA$.
-By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we have $\|h\|=\sup_\chi|\chi(h)|$, where $\chi$ ranges over the multiplicative linear functionals on $C^*(1,h)$.
-Every such functional is a state on $C^*(1,h)$, and therefore extends to a state $\varphi\in S(\cA)$ \cite[Proposition~VIII.5.16]{Con90}.
-Conversely, let $\varphi\in S(\cA)$.
-By \cite[Theorem~VIII.3.6]{Con90}, we have $\|h\|1\pm h\in\cA_+$, so $\varphi(h)\in\R$.
-By \cite[Corollary~VIII.5.12]{Con90}, we also have $|\varphi(h)|\le\|h\|$.
-It follows that $\|\Gamma(h)\|_\infty=\|h\|$, so $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ is a real-linear isometry onto a closed subspace of $\Aff_{\R}(S(\cA))$.
-Complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ shows that $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is injective and preserves the involution.
-
-We next show that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$.
-Let $f\in\Aff_{\R}(S(\cA))$ and $0<\varepsilon\le 1$.
-Restricting states to $\cA_{\mathrm{sa}}$ identifies $S(\cA)$ with a compact convex subset of the real dual $E:=(\cA_{\mathrm{sa}}^*,\mathrm{wk}^*)$, whose continuous dual is $E^*=\cA_{\mathrm{sa}}$ \cite[Theorem~V.1.3]{Con90}.
-In $E\times\R$, define
-\begin{align*}
- H_-&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;-\|f\|_\infty-1\le t\le f(\varphi)-\varepsilon\bigr\}, \\
- H_+&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;f(\varphi)\le t\le\|f\|_\infty+1\bigr\}.
-\end{align*}
-Since $f$ is continuous and affine, $H_-$ and $H_+$ are disjoint, non-empty, convex, and closed in the compact space $S(\cA)\times[-\|f\|_\infty-1,\|f\|_\infty+1]$.
-Hence $H_-$ and $H_+$ are compact.
-By Hahn--Banach separation \cite[Theorem~IV.3.9]{Con90}, there exist $h_0\in\cA_{\mathrm{sa}}$ and $r,s_0\in\R$ such that
-\[
- \varphi(h_0)+rt_-<s_0<\psi(h_0)+rt_+
- \qquad\text{for all }(\varphi,t_-)\in H_-\text{ and }(\psi,t_+)\in H_+.
-\]
-Taking $\psi=\varphi\in S(\cA)$, $t_-=f(\varphi)-\varepsilon$, and $t_+=f(\varphi)$ gives
-\[
- \varphi(h_0)+r\bigl(f(\varphi)-\varepsilon\bigr)<s_0<\varphi(h_0)+rf(\varphi)
- \qquad\bigl(\varphi\in S(\cA)\bigr).
-\]
-This forces $r>0$.
-Setting $a_\varepsilon:=r^{-1}(s_0 1-h_0)\in\cA_{\mathrm{sa}}$ then yields $\|f-\Gamma(a_\varepsilon)\|_\infty\le\varepsilon$.
-Since $\varepsilon\in(0,1]$ was arbitrary and $\Gamma(\cA_{\mathrm{sa}})$ is closed in $\Aff_{\R}(S(\cA))$, we conclude that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$.
-Complexifying gives $\Gamma(\cA)=\Aff(S(\cA))$.
+By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II.1.8]{Alf71}, and \cite[Theorem~1.20 and Proposition~2.3]{AS01}), the restriction of $\Gamma$ to $\cA_{\mathrm{sa}}$ is a real-linear isometric bijection onto $\Aff_{\R}(S(\cA))$.
+The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S(\cA))=\Aff_{\R}(S(\cA))\oplus\mathrm{i}\Aff_{\R}(S(\cA))$.
 \end{proof}
 
 Finally, we include the short proof of Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.

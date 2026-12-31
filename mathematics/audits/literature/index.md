@@ -967,3 +967,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AlA26 unaudited discovery overview](AlA26/readme.md#unaudited-discovery-overview) | Fibers of the principal minor map, irreducible matrices, simultaneous row and column permutations and determinants with a generic diagonal. |
 | [Vou26 unaudited discovery overview](Vou26/readme.md#unaudited-discovery-overview) | Univariate irreducible nonreciprocal polynomials, trinomial classification below a cutoff and the first limit point of Mahler measures. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
+| [Alf71 unaudited discovery overview](Alf71/readme.md#unaudited-discovery-overview) | Compact convex sets, continuous affine functions, Choquet and Bauer simplexes, and Kadison's representation theorem (Theorem II.1.8). |
+| [AS01 unaudited discovery overview](AS01/readme.md#unaudited-discovery-overview) | State spaces of $C^*$- and von Neumann algebras, order-unit/base-norm duality, Kadison representation (Theorem 1.20, Proposition 2.3), and orientations. |
+| [Kad51 unaudited discovery overview](Kad51/readme.md#unaudited-discovery-overview) | Functional representation of Archimedean order-unit spaces over state spaces and extreme ideals (Lemma 2.5, Theorem 2.1). |
