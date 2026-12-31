@@ -2610,6 +2610,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2631](Yin_R_A2631_v1.md) | Independent review of the first logarithmic measure and both equality forms in C2649 | [v1](Yin_R_A2631_v1.md) |
 | [Yin_R_A2632](Yin_R_A2632_v1.md) | Independent review of the singular triangular realization and its exact kernel correction in C2650 | [v1](Yin_R_A2632_v1.md) |
 | [Yin_R_A2633](Yin_R_A2633_v1.md) | Independent review of the first positive determinant measure, signed trinomials and the strict cutoff in C2651 | [v1](Yin_R_A2633_v1.md) |
+| [Yin_R_A2634](Yin_R_A2634_v1.md) | Independent review of finite orders detected by Gram determinant coefficients in C2652 | [v1](Yin_R_A2634_v1.md) |
+| [Yin_R_A2635](Yin_R_A2635_v1.md) | Independent review of the component quotient, detour length and conditional spectral estimate in C2653 | [v1](Yin_R_A2635_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

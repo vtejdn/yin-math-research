@@ -1014,7 +1014,19 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    On reviewing the current strategy choices I found no untested root with a missing first probe.
    I retained S49 for a direct test of the group relations in the smallest positive case and asked for an independent comparison of mechanisms.
    For trinomials use the full compatible word distribution, since passage to small motion quotients remains curtailed.
-   Test whether arithmetic identities for the logarithmic determinant with several variable coefficients can force control near a zero beyond the scalar cycle obstruction of [L16](../ledger/Yin_L_A0016_v1.md#even-cyclic-root-closure-and-positive-moments-do-not-suffice).
+   [C2652](../claims/Yin_C_A2652_v1.md#decision-reviewed-hermitian-criterion) identifies what integer coefficients of the formal determinant recover beyond the scalar cycle obstruction of [L16](../ledger/Yin_L_A0016_v1.md#even-cyclic-root-closure-and-positive-moments-do-not-suffice).
+   Even on a genuine group, integrality for every Gaussian Gram matrix with independent variables is compatible with the divergent logarithm of C1114.
+   Reversal pairs all primitive contributions of order two and retains integrality.
+   A primitive third root of unity detects that order already at the quadratic coefficient, and the tests over the Eisenstein integers are equivalent to torsion-freeness.
+   Stop the Gaussian test alone and ask whether excluding short torsion at the same time permits a fixed matrix to retain the loss in a marked limit.
+   For a counterexample test whether the small endpoint spaces of C2179 can be obtained with only order-two torsion escaping every fixed word ball.
+   A fixed projection to a locally indicable quotient separating all fixed words of a solvable limit would instead face [C1580](../claims/Yin_C_A1580_v1.md#moving-extensions).
+   [C2653](../claims/Yin_C_A2653_v1.md#decision-reviewed-abelian-coset-deletion) tests the new proposal to isolate a turn by deleting a whole abelian coset of one column type.
+   If the group is perfect there are bypasses of uniformly bounded length for a given marking and base graph under the stated connectivity hypothesis.
+   Thus the component character test gives nothing here, even with no charge for the number of deleted columns.
+   In the finite abelianization case (4) there still needs a lower bound for overlap after the indicated rotation.
+   Stop the one-sided unweighted cut in the perfect case.
+   Retain simultaneous cuts and the actual directions and capacities of [C1965](../claims/Yin_C_A1965_v1.md#simultaneous-prescriptions) for testing the trinomial itself.
    For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
    With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
    In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.
