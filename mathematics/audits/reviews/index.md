@@ -2650,6 +2650,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2671](Yin_R_A2671_v1.md) | Independent review of the finite cone and column tests in C2687 | [v1](Yin_R_A2671_v1.md) |
 | [Yin_R_A2672](Yin_R_A2672_v1.md) | Independent review of weighted couplings on finite lists in C2688 | [v1](Yin_R_A2672_v1.md) |
 | [Yin_R_A2673](Yin_R_A2673_v1.md) | Independent review of the delay threshold and moment examples in C2689 | [v1](Yin_R_A2673_v1.md) |
+| [Yin_R_A2674](Yin_R_A2674_v1.md) | Independent review of partial graphs with abelian loop groups and the metabelian rate in C2690 | [v1](Yin_R_A2674_v1.md) |
+| [Yin_R_A2675](Yin_R_A2675_v1.md) | Independent review of regular embeddings and a single unitary for wreath products in C2691 | [v1](Yin_R_A2675_v1.md) |
+| [Yin_R_A2676](Yin_R_A2676_v1.md) | Independent review of the property T obstruction and comparison by ranks in C2692 | [v1](Yin_R_A2676_v1.md) |
+| [Yin_R_A2677](Yin_R_A2677_v1.md) | Independent review of the costs of paired probability preserving actions in C2693 | [v1](Yin_R_A2677_v1.md) |
+| [Yin_R_A2678](Yin_R_A2678_v1.md) | Independent review of the finite word criterion and permuted graph products in C2694 | [v1](Yin_R_A2678_v1.md) |
+| [Yin_R_A2679](Yin_R_A2679_v1.md) | Independent review of product actions and amenable edge groups in C2695 | [v1](Yin_R_A2679_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

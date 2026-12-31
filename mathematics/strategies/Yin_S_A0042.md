@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Decide the determinant bound on free products of hyperlinear groups with the bound, and test amalgamation when an edge is invisible in all sofic quotients. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Compare a height on one group with a height after free extension, using cyclic wreath products or direct powers when necessary. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Track the size of a possible logarithmic loss on free sums at fixed integral complexity, including the contribution from the kernel. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Track the size of a possible logarithmic loss on free sums at fixed integral complexity, including the contribution from the kernel, and test the zero bound for graph constructions with nonsofic factors. |
 
 ## Route
 
@@ -100,6 +100,11 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    Set aside these instances.
    For an arbitrary vertex with only the group ring sign, the cost of the extra measurable coefficients remains open.
    Test whether the two endpoints can be treated together without the retractions or the measured hypothesis.
+   [C2694](../claims/Yin_C_A2694_v1.md#decision-reviewed-graph-wreath) replaces finite permutation models by transformations in the full group of a relation.
+   For the product of the separate Bernoulli actions in C2586 this gives the zero bound through graph products with moving sites, including regular restricted wreath products with both inputs nonsofic.
+   [C2695](../claims/Yin_C_A2695_v1.md#decision-reviewed-amalgam-actions) keeps that same product hypothesis across amenable edges, even after alternating the two operations.
+   Test nonamenable edges that have no nontrivial homomorphisms to sofic groups, first by identifying whole site groups in the permuted products.
+   Check whether the edge can fail to be a retract even of its incident group.
 
 ## Evidence Pointers
 

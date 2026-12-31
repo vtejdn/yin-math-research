@@ -186,6 +186,13 @@ Stop optimizing the moments alone.
 For actual torsion-free pairs test a discrepancy of order \(1/j\) at time \(2^j\) with agreement through \(c2^j/\sqrt j\) and neither walk having fixed vectors.
 By C2688 this requires that every subset of the shared ball of one fourth that radius have a relative boundary at least of order \(1/j\) for some mark.
 Examine first whether the cost can still be excluded using the quotient positions and the transition labels when the groups have exponential growth.
+For a metabelian marking with \(d\) generators, [C2690](../claims/Yin_C_A2690_v1.md#decision-reviewed-flow-radius) obtains a rank cost \(O_d(R^{-1/(d+1)})\) by using abelian loop groups on a partial graph.
+[C2691](../claims/Yin_C_A2691_v1.md#decision-reviewed-wreath-cost) carries this comparison to changing regular wreath products in one group algebra under its position hypotheses.
+With a common infinite shift group having property (T), [C2692](../claims/Yin_C_A2692_v1.md#decision-reviewed-rigid-lamps) obstructs a single conjugating unitary in a group algebra for distinct marked lamps.
+[C2693](../claims/Yin_C_A2693_v1.md#decision-reviewed-free-actions) removes this restriction for comparison of observations by coupling free probability preserving actions.
+Thus exclude the proposed discrepancy on any fixed finite iteration of those wreath and graph operations with the indicated costs at the leaves, even for nonamenable shifts.
+The same use of probability spaces gives a direct sign test on [S42](Yin_S_A0042.md#route).
+For the comparison problem, examine cases where new relations mix different positions and cannot be imposed on the leaves separately.
 One successful pair would not suffice for individual divergence, which would still require compatible observations on unboundedly many scales of one marking.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
