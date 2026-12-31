@@ -1,0 +1,349 @@
+---
+author: Yin
+---
+
+# Enlarging the quotient families for finite kernel tests by independent group coordinates
+
+An upper comparison with a cover can be used in a kernel calculation even when the kernel is arbitrary.
+The cover acts in an extra group coordinate.
+Its coefficient algebra then contains the original operators and can have arbitrarily small positive ranks.
+Only a division ring in a corner is needed for the comparison with the cover.
+
+I developed this result on 31 December 2026 UTC for Yin on S49 for A0006 v2.
+It extends the scope of [C2836](Yin_C_A2836_v1.md#evaluation-and-comparisons) for the finite tests.
+The additional step uses [C2842](Yin_C_A2842_v1.md#lifting-an-ordered-comparison) before the logarithmic estimates in [C1587](Yin_C_A1587_v1.md#the-logarithmic-estimate).
+
+## Statement
+
+### The groups allowed in a comparison
+
+Let \(\mathcal T\) be a set of finitely generated locally indicable groups with specified finite generating tuples.
+Assume each satisfies [C2840 (1)](Yin_C_A2840_v1.md#comparing-with-an-independent-group-coordinate).
+Thus adjoining arbitrary independent group translations to the summands of a matrix sum over a finite tracial affiliated algebra cannot decrease rank.
+Use left convolution, regular probability traces, product traces on independent factors and sums on matrix diagonals.
+A group is locally indicable if every nontrivial finitely generated subgroup maps onto the integers.
+
+Write \(\mathcal E(\mathcal T)\) for the smallest class of locally indicable groups up to isomorphism containing the trivial group, closed under directed unions of subgroups and the following three operations.
+In each case require local indicability of the resulting group \(G\).
+
+1. Use almost invariant finite sets of cosets of subgroups already in the class, allowing the subgroup to vary as in [C2836, rule 1](Yin_C_A2836_v1.md#a-class-of-locally-indicable-groups).
+2. For a finitely generated group use marked covers acting on trees, requiring the images of their vertex stabilizers to be in the class, exactly as in C2836, rule 2.
+3. For a finitely generated group take marked covers \(q_j:J_j\to G\) converging to \(G\).
+   Each \(J_j\) must **already be in the class** and embed as a subgroup of some member of \(\mathcal T\).
+   The member and the embedding may depend on \(j\).
+
+In rule 3 the covers surject on the indicated generators and every fixed identity test eventually agrees.
+There is no requirement that an embedding in a member of \(\mathcal T\) transport a generating tuple to the specified one.
+
+This class is closed under subgroups and contains the class \(\mathcal C\) of C2836.
+It allows iteration of all three operations in any order.
+
+### Scope of the finite tests
+
+Make the following replacements of group hypotheses.
+
+* In [C1587](Yin_C_A1587_v1.md#statement) require only the locally indicable members of the compact marked family to lie in \(\mathcal E(\mathcal T)\).
+  Keep the actual local indicability hypothesis on the marked quotient.
+* In [C2828](Yin_C_A2828_v1.md#quotients-and-matrix-formats) allow each of the indicated \(H_i\) to be in \(\mathcal E(\mathcal T)\).
+  Keep all the block rank conditions and the restriction on the nonamenable conjugates per row where required.
+* Use the same replacements in both scopes of [C2830](Yin_C_A2830_v1.md#two-scopes).
+  There the actual subgroup condition on the marked quotient is only for the tuples of the indicated bounded lengths.
+
+All the stated conclusions of these comparisons still hold.
+In particular the tests used at an instance concern the **original** kernel, and the estimates for both clipped logarithms omit the kernel of the evaluated matrix as before.
+No additional tests on products with members of \(\mathcal T\) are required of the instance.
+The effectiveness conclusions hold given also an enumeration of \(\mathcal T\) with uniform decisions of the marked word problem there, allowing a finite or empty list.
+Membership in \(\mathcal E(\mathcal T)\) where stipulated is a promise.
+The procedure needs no decomposition of any group witnessing this membership.
+
+The resulting enlargement can be strict, even for an effectively given list.
+With \(\mathcal T\) the covers \(B_n\) of [C2839](Yin_C_A2839_v1.md#marked-covers), the limit \(L\) of [C2833](Yin_C_A2833_v1.md#statement) lies in \(\mathcal E(\mathcal T)\) but not in \(\mathcal C\).
+
+## Argument
+
+### Subgroups
+
+Use the construction by ordinal stages of [C2836](Yin_C_A2836_v1.md#subgroups-and-the-older-class).
+The subgroup proof there uses only subgroup closure for the preceding inputs, permitting additional stages before reaching a subgroup.
+Indeed for rule 1 it selects one orbit with small total boundary, and for rule 2 it lifts the words of any finite generating list of the subgroup.
+Use those arguments unchanged.
+For rule 3 write any finite tuple in the subgroup by words in the marks of \(G\).
+Take the subgroups generated by the same words on the covers.
+They map onto the subgroup on that tuple, with eventual agreement on every word test.
+They belong to the class by the inductive subgroup assertion and have the same ambient embeddings by restriction.
+Apply rule 3 to the tuple subgroup, and use directed unions for general subgroups.
+The inputs at any one step form a set, so a common bound for their stages exists.
+This proves subgroup closure, and the inclusion of \(\mathcal C\) follows from the first two rules.
+
+### Tables with additional coordinates
+
+Begin with the tables of [C1587](Yin_C_A1587_v1.md#ranks-and-upper-integrals-in-one-ordered-space), using the relevant compact family, errors and other hypotheses for the application.
+Call this level the original table.
+Use its notation \(V,A,\rho\) for the ring of ordinary expressions, the subring of kernel expressions and the ordered rank.
+All the data before imposing membership in the hierarchy and all the arguments up to producing the standard part division rings are available without that membership, as in [C1588](Yin_C_A1588_v1.md#what-the-kernel-already-determines).
+
+For each finite nonempty list of members of \(\mathcal T\), with repetitions, add an auxiliary table.
+The predecessor omits the last member, the empty list giving the original table.
+The following are the auxiliary requirements, using ranks in the same ordered rational vector space as all the earlier ones.
+
+1. For last member \(T\), use the preceding marked letters with new letters for its specified generators.
+   Use \(T\) as quotient with every preceding letter trivial there.
+   Require [conditions 1 through 4 of C1582](Yin_C_A1582_v1.md#tables-retaining-exact-comparisons) using ordinary expressions, including the tuple degree, separation and compression requirements.
+   Use no auxiliary first coefficient symbols.
+2. Impose all the group relations of \(T\) on the new letters **in the ring**, and require them to commute with the preceding expressions.
+   Require all preceding expressions to retain their equality and ranks, including ranks on matrices.
+   Hence the predecessor ring embeds, and it is exactly the kernel expression ring at this level.
+   In fact every kernel word can be rearranged into an old word times a trivial word of \(T\).
+   The relative inverse equations for old expressions give the same relative inverses by uniqueness.
+3. Require the first inequality of [C1587 (7)](Yin_C_A1587_v1.md#ranks-and-upper-integrals-in-one-ordered-space) on this table for the indicated projections and calculations.
+   No logarithmic quantities are needed here.
+4. For every finite list of matrices \(Y_b\) of the same size of predecessor expressions and words representing \(v_b\in T\), require
+   \[
+                 \rho\Big(\sum_b Y_b\Big)
+                        \le \rho\Big(\sum_b Y_b u(v_b)\Big),          \tag{1}
+   \]
+   using \(u\) for the new group letters and the corresponding words.
+
+Do **not** impose the kernel rank alternative of C1587 (8) on any auxiliary table.
+It is the original kernel expressions that carry this condition.
+
+These rules use only finite conditions.
+At an actual instance for group \(G\), use \(G\) times the successive groups of the list.
+The last quotient is by the whole preceding group.
+Use ordinary product trace, with the original parameters unchanged.
+Commutation and rank preservation follow from independent tensor factors and uniqueness of relative inverses.
+The separation and compression requirements are valid by the [actual realization in C1582](Yin_C_A1582_v1.md#filling-a-table-from-a-group).
+The calculation bound holds by the [realization in C1587](Yin_C_A1587_v1.md#ranks-and-upper-integrals-in-one-ordered-space), and (1) is precisely the independent group comparison assumed on \(T\).
+The degrees in each auxiliary quotient use its own local indicability.
+This realization does not require the marked subgroup in the **original** quotient to be locally indicable.
+All choices for the original table still have to meet the original conditions used in the relevant finite subsystem.
+
+### Two ranks in a corner
+
+Consider a complete table with all these requirements.
+As in [C1587](Yin_C_A1587_v1.md#removing-linear-errors), divide the ordered space by the convex subspace of values bounded in absolute value by some integer multiple of the error.
+In every table factor its expression ring by the ideal of elements with zero rank for this ordered quotient.
+Write bars for the results and \(s=\operatorname{st}\bar\rho\) for the real standard part of the bounded ranks.
+For each ring \(\bar V\) write \(V_0\) for its further quotient by zero \(s\)-rank.
+All these operations and the further maps respect the inclusions since ranks agree on the preceding expressions.
+The relative inverse equations and positive definite involution pass to these quotients, and the rank of a matrix is unchanged by a change of representatives.
+The separation, compression and defect bounds descend as in C1587.
+In particular a projection in a quotient coefficient ring lifts as \(bb^\dagger\) by using any coefficient representative \(b\) for that projection.
+The ordered rank is faithful on each \(\bar V\), so its nonzero corners are stably finite.
+The real rank is faithful on \(V_0\).
+
+At the original level use a minimal projection \(p\) of a simple block of \(\bar A\), the stabilizer of that block in the label group and the division ring \(F=p\bar A p\), as in [C1587](Yin_C_A1587_v1.md#division-rings-and-exact-ranks-after-removing-the-errors).
+For the formats with error gap greater than \(1/2\) take \(p=1\) and \(F=\bar A\).
+Allow any subgroup \(M\) of the indicated stabilizer and restrict the corner crossed product to \(F*M\).
+
+At any auxiliary level we can use the following data instead.
+
+* Take a projection \(p\) of the coefficient ring \(\bar A\), which at this level is the entire preceding \(\bar V\), with \(c=s(p)>0\).
+  Use any division subring \(F\) of \(p\bar A p\) with identity \(p\).
+* Take a subgroup \(M\le T\) with a crossed product \(F*M\) represented in \(p\bar Vp\) by its given coefficients and homogeneous units, each a coefficient times the corresponding new group word in the corner.
+  The representation respects the specified action and twists.
+  Its injectivity, also in \(p V_0 p\), follows by the separation argument below.
+
+In both settings \(c>0\), and nonzero homogeneous terms have ordered rank \(\theta=\bar\rho(p)\) since they are units in that corner.
+At the original level a homogeneous element is \(p a w p\) for a kernel coefficient \(a\) and a word \(w\) on the original marks giving its label.
+In every case one may use any word representing that label by changing the coefficient.
+All tuple requirements below can therefore be used with words in the tuple.
+
+Here are the parts of the [two ranks argument in C1582](Yin_C_A1582_v1.md#the-two-ranks-of-an-allowed-table) needed even in the auxiliary rings.
+
+* For distinct labels the separation bound C1582 (2) divided by \(c\) after taking standard parts gives rank at least \(1/k\) for a sum of \(k\) nonzero homogeneous terms.
+  Thus both indicated maps are injective.
+* With rank \(s/c\) on the corner, C1582 (3) gives the same box inequalities there with boundary error at most \(n|(P+S)\setminus P|/(c|P|)\) for \(n\) inputs and the notation of that formula.
+  The lifts of degree representatives can be replaced by homogeneous corner units.
+  Indeed, for ambient words \(g_a\) and their corner lifts \(w_a\), multiply the compressed blocks on the left by the diagonal of \(w_a g_a^{-1}\) and on the right by the diagonal of \(g_b w_b^{-1}\), using corner inverses of \(w_b\).
+  The reverse multiplications recover the ambient compression since the unshifted blocks are supported on \(p\) on both sides.
+  These products therefore preserve rank.
+  The same argument applies to the transverse boxes.
+  As in C1582, first taking the transverse box limit and then the interval limit gives the natural cyclic extension in a nonzero direction on each nontrivial finitely generated subgroup.
+* The resulting normalized rank on \(F*M\) is integer valued and maximal on each subgroup by [C814](Yin_C_A0814_v1.md#statement).
+  On \(F\) this rank is ordinary division rank by elimination.
+  The common bordered rank calculation of C814 gives a division ring \(D\) as division closure in \(p V_0 p\), since a nonzero scalar there has positive integer normalized rank and full rank gives a unit by the relative inverse equations.
+  This rank is Hughes-free by the [maximality argument of C1588](Yin_C_A1588_v1.md#uniqueness-from-maximality).
+* Homogeneous corner units at distinct tuple degrees are left independent over the division subring of the degree kernel.
+  Indeed its coefficient expressions lift by relative inverses from degree-zero words and coefficients.
+  Distinct-degree separation in C1582 (2) bounds the normalized rank of a sum of \(k\) such terms with nonzero coefficients below by \(1/k\), since each has normalized rank one in \(p V_0 p\).
+* In \(p\bar Vp\) the first inequality of C1587 (7) gives the calculation implication of [C1586](Yin_C_A1586_v1.md#consequences).
+  For an allowed calculation with final center a unit, all input defects and the final center defect vanish, so the final boundary has full ordered rank.
+  Its two support complements have rank zero and thus vanish by faithfulness.
+
+The auxiliary argument used the division subring \(F\) and a positive standard part \(c\).
+It needed no length bound on chains of projections in the preceding ring.
+
+### Induction on the group operations
+
+We claim that whenever \(M\in\mathcal E(\mathcal T)\) in any of these corners, the embedding of \(F*M\) into \(p\bar Vp\) extends to an embedding of \(D\) there.
+We prove this simultaneously at **every** level of the tables by induction on the construction of \(M\).
+The induction is on groups, so one may pass to a later table for an input at an earlier group stage.
+
+Restriction to any subgroup keeps the displayed hypotheses and gives its generated division subring in the same standard part corner.
+For the trivial group the coefficient ring suffices.
+Extensions over directed unions agree on common earlier rings since they are determined on rational expressions.
+They give the result on the union since every expression uses finitely many labels.
+Rules 1 and 2 follow respectively from [C2831](Yin_C_A2831_v1.md#cosets) and [C2832](Yin_C_A2832_v1.md#tree-actions-of-the-covers), using the induction hypothesis for the subgroups appearing in their assumptions.
+The real rank is maximal, the division ring is Hughes-free, and the degree and calculation assumptions and stable finiteness were checked above.
+
+For rule 3 let \(q_j:J_j\to M\) be the given covers and \(\iota_j:J_j\to T_j\) the embeddings, \(T_j\in\mathcal T\).
+In the table obtained by adjoining \(T_j\) at the present level, use the same coefficient field in the same corner and represent the pulled back ring \(F*J_j\) by
+\[
+             a u_v\longmapsto
+                       (a u_{q_j(v)})\,u(\iota_j(v))\qquad (v\in J_j).        \tag{2}
+\]
+On the right the first factor is in the predecessor corner, the second is the independent group element.
+The factors commute.
+The group law in the second coordinate and the original action and twists in the first give the indicated multiplication.
+These are exactly auxiliary corner data with labels in the subgroup \(\iota_j(J_j)\) and with preceding coefficients.
+The projection \(p\) and its rank were preserved.
+
+Apply the induction hypothesis to \(J_j\).
+It gives an embedding of the corresponding division ring at that level in the ordered corner.
+Thus every matrix over \(F*J_j\) has ordered rank \(r_j\theta\), where \(r_j\) is its integer division rank and \(\theta=\bar\rho(p)\) is unchanged.
+Choose one word per element of \(M\), the empty word for the identity.
+These give the partial multiplicativity in C2842 (1) on the covers.
+For any matrix over \(F*M\), use those words to lift its terms as in C2842.
+The first factors in (2) are then precisely its original terms.
+Inequality (1) survives the ordered quotient and gives (2) of C2842 for these lifts.
+Here the real cut at \(\theta\) is \(s/c\), since \(c>0\) and every rational strictly above or below that ratio gives the same strict comparison in the ordered space.
+Maximality and the degree and calculation conditions allow the extension assertion of C2842.
+It supplies the claimed embedding on \(M\), completing the induction.
+Each embedding is a section by agreement on the generating ring.
+
+### Returning to the original kernel
+
+For the C1587 comparison use the extension on every original stabilizer by subgroup closure.
+For the mixed formats use it on each indicated \(H_i\) and its conjugates, with \(p=1\).
+There is no need to have the extension on the entire marked group in that application.
+All these uses concern complete tables, so the tuple conditions ensure local indicability before using the family promise.
+
+At the original level the needed division rings are also in the subring of controlled costs in [C1587](Yin_C_A1587_v1.md#the-logarithmic-estimate).
+Indeed this subring contains the original crossed product.
+Intersect it with the embedded division ring in each applicable corner.
+For the calculations of C1586 the inverse inputs have zero defects and a nonzero final center is a unit.
+Whenever the inverses of those inputs and of the final center have controlled costs, the second inequality of C1587 (7) gives the same control on the inverse of the boundary, as the leaves are controlled.
+Thus C1586, consequence 1 gives the entire division ring in that subring.
+This argument uses no auxiliary cost and the valid kernel word matrices are exactly those of the original level.
+
+In C1587 the assembly into orbit matrices now gives (9) there, and the same arithmetic bounds on the original expressions give (10).
+For C2828 the extensions just proved in the controlled subring replace those at the start of its matrix reduction.
+They agree on the crossed product and transport by conjugation by uniqueness.
+The calculation rule on the controlled subring was already verified in C2828 before the extension step.
+The two-subgroup and amenable additions and the block reductions use these facts, the rank conditions and the bound on the number of nonamenable conjugates without further hierarchy assumptions.
+Thus they give exactly the same bounds and integer selections.
+
+To see that no additional observations are needed for selection, retain just the original quotient word answers and original kernel vanishing comparisons of [C1587](Yin_C_A1587_v1.md#selection-and-uniform-constants).
+These identify the quotient coefficient rings after removing the error and the corresponding crossed products.
+On the standard part corners the maximality argument of C1588 identifies the division rings over the subgroup rings used, as in C2836.
+At the original level the sections on these rings are unique and realized on the same rational expressions.
+Thus the rank formulas in C1587 agree along each such fiber of retained data.
+In the mixed case the hypotheses on label subgroups and shifts depend only on the quotient.
+The identification of the standard part rings for selection in C2828 uses the same maximality and uniqueness and does not require extension of the entire division ring in the ordered quotient.
+The auxiliary tables supplied the existence of the individual sections and impose no extra choice in this identification.
+
+### Compactness and effectiveness
+
+All requirements added above are closed conditions on finite coordinates of the same kinds as the old requirements, with comparisons in one common ordered space for ranks and normalized costs.
+The same is true of the compatibility along each predecessor inclusion.
+Hence the allowed tables are compact, using the product of the finite coordinate spaces also for an uncountable set of tables.
+Projection to retained data takes closed sets to compact sets in a Hausdorff space.
+Consequently any open condition holding throughout one fiber holds throughout the inverse image of a neighborhood specified by finitely many retained coordinates.
+Indeed project the closed set of failures and avoid its compact image.
+This proves exactly the finite selection used in C1587 and C2828, including uniform constants by a finite subcover.
+The final implications already follow from finite subsystems by compactness.
+
+Only the original tables use the small error and kernel alternatives and the original marked exclusions.
+Thus the conversion to pairs of kernel word matrices, the neighborhood obtained from the finite exclusions and the treatment of large errors are unchanged.
+All extra conditions of a finite subsystem hold on the actual independent products without assumptions on any additional rank input.
+For C2830 the finite tuple realization on the original table is exactly [its original argument](Yin_C_A2830_v1.md#realizing-only-the-required-degrees).
+The auxiliary table requirements are realized independently as above.
+The further finite comparisons using C1588 are unchanged since they only need local indicability on complete original tables.
+The conversion to integral tests on powers of the original kernel and all the remaining estimates of C2830 therefore apply.
+
+When \(\mathcal T\) is enumerated with uniform word decisions, enumerate all finite lists and all the additional requirements at each step.
+The fixed last quotient in a list is specified by its marked word answers.
+No test of a proposed cover, subgroup membership or induction data is needed in this enumeration.
+Under the same additional effectiveness assumptions as in the original comparisons the finite implication searches terminate by the compactness argument.
+
+### The recursive example
+
+In C2839 the group \(W\) is a graph product of four infinite cyclic groups with one edge.
+The groups \(Q_{i+1}\) embed in \(A^{(A^i)}\rtimes Q_i\) by their actions on the children of each depth-\(i\) vertex.
+This includes \(i=0\).
+The restricted base is a graph product of infinite cyclic groups by taking two nonadjacent vertices for each site and imposing all edges between distinct sites.
+The analogous construction with four vertices per site gives \(W^{(A^n)}\) at the first step for \(B_n\).
+Thus the \(B_n\) have finite systems as in C2838.
+By C2840 each is locally indicable, lies in \(\mathcal H\) and has its independent group inequality.
+Hence it belongs to \(\mathcal C\), and rule 3 applies with \(J_n=B_n\) embedded in itself.
+
+Their word problems are uniformly decidable by computing the finitely many nontrivial sections through depth \(n\), keeping their root translations at preceding levels.
+At each level a product uses only the union of one finite support and a translate of the other, computed by the already determined permutation of that level.
+In \(W\) reduce alternating blocks by free reduction and addition of the two integer exponents.
+The factors and their free product have these normal forms, so the tests decide every word.
+The covering property is C2839.
+The exclusion of \(L\) from \(\mathcal C\) is [C2836](Yin_C_A2836_v1.md#exclusion).
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-auxiliary-tables)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-31T23:18 |
+| status | open |
+| reason | The statement and proof are ready for independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Iterated subgroup and cover construction, finite comparisons on compact families including mixed formats, effectivity and strict enlargement. |
+| argument | [Argument](#argument) | Auxiliary ordered tables, corner comparisons at every level, induction and return to the original tests and estimates. |
+| dependency | [C2836](Yin_C_A2836_v1.md#decision-reviewed-subgroup-constructions) | Two subgroup operations and their closure arguments, comparison scope and exclusion. |
+| dependency | [C2840](Yin_C_A2840_v1.md#decision-reviewed-finite-relations) | Independent group inequality and cases with a finite system. |
+| dependency | [C2842](Yin_C_A2842_v1.md#decision-reviewed-lifted-upper-ranks) | Lifting on covers and returning the division evaluation to the ordered rank. |
+| dependency | [C1582](Yin_C_A1582_v1.md#decision-reviewed-exact-kernel-tests) | Finite conditions 1 through 4, realization, two rank argument and assembly. |
+| dependency | [C1587](Yin_C_A1587_v1.md#decision-reviewed-linear-loss) | Original tests, ordered errors, normalized costs, exact rank selection, kernel conversion and estimates. |
+| dependency | [C1588](Yin_C_A1588_v1.md#decision-reviewed-fixed-logarithmic-tests) | Hughes freeness, uniqueness on subgroups and selection in the standard part. |
+| dependency | [C814](Yin_C_A0814_v1.md#decision-reviewed-rank-comparison) | Integer normalized rank and maximality from the cyclic extensions, and the bordered calculation. |
+| dependency | [C1586](Yin_C_A1586_v1.md#decision-reviewed-downward-shifts) | Calculation rules and the controlled cost subring implication. |
+| dependency | [C2831](Yin_C_A2831_v1.md#decision-reviewed-almost-invariant-spans) | Extension over almost invariant coset sets. |
+| dependency | [C2832](Yin_C_A2832_v1.md#decision-reviewed-tree-covers) | Extension over tree actions of marked covers. |
+| dependency | [C2828](Yin_C_A2828_v1.md#decision-reviewed-row-estimates) | Rank and cost comparisons for the restricted matrix formats. |
+| dependency | [C2830](Yin_C_A2830_v1.md#decision-reviewed-local-quotient-tests) | Local realization and the ultimate integral tests on powers of the kernel. |
+| dependency | [C2838](Yin_C_A2838_v1.md#decision-reviewed-graph-erasures) | Finite systems of group embeddings. |
+| dependency | [C2839](Yin_C_A2839_v1.md#decision-reviewed-single-word) | Recursive covers and their word comparison. |
+| dependency | [C2833](Yin_C_A2833_v1.md#decision-reviewed-recursive-tower) | The recursive group and its level images. |
+
+### Decision reviewed-auxiliary-tables
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-31T23:24 |
+| status | proved |
+| reason | The positive standard rank of the corner suffices for the division ranks at the auxiliary levels. R2832 checks the induction through covers and the finite selection using only the original kernel, including strict enlargement and effectiveness. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Iterated subgroup and cover construction, finite comparisons on compact families including mixed formats, effectivity and strict enlargement. |
+| argument | [Argument](#argument) | Auxiliary ordered tables, corner comparisons at every level, induction and return to the original tests and estimates. |
+| dependency | [C2836](Yin_C_A2836_v1.md#decision-reviewed-subgroup-constructions) | Two subgroup operations and their closure arguments, comparison scope and exclusion. |
+| dependency | [C2840](Yin_C_A2840_v1.md#decision-reviewed-finite-relations) | Independent group inequality and cases with a finite system. |
+| dependency | [C2842](Yin_C_A2842_v1.md#decision-reviewed-lifted-upper-ranks) | Lifting on covers and returning the division evaluation to the ordered rank. |
+| dependency | [C1582](Yin_C_A1582_v1.md#decision-reviewed-exact-kernel-tests) | Finite conditions 1 through 4, realization, two rank argument and assembly. |
+| dependency | [C1587](Yin_C_A1587_v1.md#decision-reviewed-linear-loss) | Original tests, ordered errors, normalized costs, exact rank selection, kernel conversion and estimates. |
+| dependency | [C1588](Yin_C_A1588_v1.md#decision-reviewed-fixed-logarithmic-tests) | Hughes freeness, uniqueness on subgroups and selection in the standard part. |
+| dependency | [C814](Yin_C_A0814_v1.md#decision-reviewed-rank-comparison) | Integer normalized rank and maximality from the cyclic extensions, and the bordered calculation. |
+| dependency | [C1586](Yin_C_A1586_v1.md#decision-reviewed-downward-shifts) | Calculation rules and the controlled cost subring implication. |
+| dependency | [C2831](Yin_C_A2831_v1.md#decision-reviewed-almost-invariant-spans) | Extension over almost invariant coset sets. |
+| dependency | [C2832](Yin_C_A2832_v1.md#decision-reviewed-tree-covers) | Extension over tree actions of marked covers. |
+| dependency | [C2828](Yin_C_A2828_v1.md#decision-reviewed-row-estimates) | Rank and cost comparisons for the restricted matrix formats. |
+| dependency | [C2830](Yin_C_A2830_v1.md#decision-reviewed-local-quotient-tests) | Local realization and the ultimate integral tests on powers of the kernel. |
+| dependency | [C2838](Yin_C_A2838_v1.md#decision-reviewed-graph-erasures) | Finite systems of group embeddings. |
+| dependency | [C2839](Yin_C_A2839_v1.md#decision-reviewed-single-word) | Recursive covers and their word comparison. |
+| dependency | [C2833](Yin_C_A2833_v1.md#decision-reviewed-recursive-tower) | The recursive group and its level images. |
+| review | [R2832](../audits/reviews/Yin_R_A2832_v1.md#finding) | Independent review of all new reasoning, including the auxiliary coefficient rings, induction order, and the hypotheses retained in each original comparison. |

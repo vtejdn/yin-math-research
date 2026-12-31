@@ -26,3 +26,12 @@ The graph of lifts and tree generators are in [Lemma 1A.3](../../../literature/p
 Each attaching disk lifts once for each lift of the marked boundary point, giving a relator for each such lift by [Proposition 1.26(a)](../../../literature/pdf/Hat02--author-electronic.pdf#page=59).
 These are statement and construction checks, without a new proof audit.
 C996 gives its own word argument for this use.
+
+### Subgroups of free groups
+
+On 31 December 2026 UTC I checked the statement and the graph argument of [Theorem 1A.4, p. 85](../../../literature/pdf/Hat02--author-electronic.pdf#page=94) in this copy.
+It gives freeness of every subgroup of a free group without finite index or finite generation restrictions.
+The proof takes the connected cover of a graph corresponding to the subgroup and applies the graph basis result of Proposition 1A.2 to the cover.
+In [C2838](../../../claims/Yin_C_A2838_v1.md#closure-and-the-comparison-at-a-limit) the quotient of the Cayley tree by the subgroup gives this graph, with the basis described locally.
+This supplies attribution for the step identified in [R2827](../../reviews/Yin_R_A2827_v1.md#finding).
+I did not recheck all preceding covering space results.

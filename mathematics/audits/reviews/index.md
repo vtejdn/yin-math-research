@@ -2803,6 +2803,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2824](Yin_R_A2824_v1.md) | Independent review of the effective rank tests in C2835 | [v1](Yin_R_A2824_v1.md) |
 | [Yin_R_A2825](Yin_R_A2825_v1.md) | Independent review of the two subgroup constructions in C2836 | [v1](Yin_R_A2825_v1.md) |
 | [Yin_R_A2826](Yin_R_A2826_v1.md) | Independent review of substitutions at the last level in C2837 | [v1](Yin_R_A2826_v1.md) |
+| [Yin_R_A2827](Yin_R_A2827_v1.md) | Independent review of removing graph products in C2838 | [v1](Yin_R_A2827_v1.md) |
+| [Yin_R_A2828](Yin_R_A2828_v1.md) | Independent review of the single word and marked covers in C2839 | [v1](Yin_R_A2828_v1.md) |
+| [Yin_R_A2829](Yin_R_A2829_v1.md) | Independent review of upper rank bounds from finite relations in C2840 | [v1](Yin_R_A2829_v1.md) |
+| [Yin_R_A2830](Yin_R_A2830_v1.md) | Independent review of support restrictions on finite relations in C2841 | [v1](Yin_R_A2830_v1.md) |
+| [Yin_R_A2831](Yin_R_A2831_v1.md) | Independent review of lifted ranks and moving groups in C2842 | [v1](Yin_R_A2831_v1.md) |
+| [Yin_R_A2832](Yin_R_A2832_v1.md) | Independent review of the auxiliary tables and enlarged comparisons in C2843 | [v1](Yin_R_A2832_v1.md) |
+| [Yin_R_A2833](Yin_R_A2833_v1.md) | Independent review of finite column volumes in C2844 | [v1](Yin_R_A2833_v1.md) |
+| [Yin_R_A2834](Yin_R_A2834_v1.md) | Independent review of the amenable group comparison in C2845 | [v1](Yin_R_A2834_v1.md) |
+| [Yin_R_A2835](Yin_R_A2835_v1.md) | Independent review of graph products and the logarithmic range in C2846 | [v1](Yin_R_A2835_v1.md) |
+| [Yin_R_A2836](Yin_R_A2836_v1.md) | Independent review of rank comparisons on tracial images in C2847 | [v1](Yin_R_A2836_v1.md) |
+| [Yin_R_A2837](Yin_R_A2837_v1.md) | Independent review of unitary tuples with relator errors in C2848 | [v1](Yin_R_A2837_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

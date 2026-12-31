@@ -648,6 +648,25 @@ Its finite levels can hide an arbitrary two-generator perfect group below a ball
 Nevertheless [C2837](../claims/Yin_C_A2837_v1.md#changes-in-the-recursive-groups) proves the upper rank bounds by keeping a free group at the last level.
 For each fixed expression the exact ranks and the logarithmic estimates hold for words of length at most \(2^{n-2}/l\), even in arbitrary products with the depth and substitution chosen separately in each factor.
 
+[C2838](../claims/Yin_C_A2838_v1.md#projection-through-a-graph-product) allows identifications between sites and arbitrary permutation actions.
+The key is to retain the proposed image in the coefficient algebra while eliminating each layer of graph letters.
+In the recursive construction [C2839](../claims/Yin_C_A2839_v1.md#a-single-test) gives a word of length at most \(16(2^{n+1}-1)\) whose survival in a quotient of the indicated cover forces projection onto the full level group.
+For an arbitrary marked group [C2840](../claims/Yin_C_A2840_v1.md#the-logarithm-bound-near-the-limit) needs only a finite list of relations of the limit in addition to the short word and subgroup tests.
+[C2842](../claims/Yin_C_A2842_v1.md#moving-groups) gives exact ranks in the corresponding moving corners.
+[C2843](../claims/Yin_C_A2843_v1.md#the-recursive-example) puts this limit in a strictly larger class where the estimates with tests on the original kernel hold, with no restriction on the size of the kernel.
+
+There are restrictions on strict rank increase even outside that class.
+In [C2841](../claims/Yin_C_A2841_v1.md#statement) a finite kernel column that vanishes on projection can be replaced on its projected support under the indicated local subgroup hypothesis.
+A persistent increase on quotients of locally indicable groups with \(P_l=1\) at growing radii therefore requires a limiting submatrix such that both it and its adjoint have a nonzero regular kernel and neither has a nonzero finite kernel column.
+[C2847](../claims/Yin_C_A2847_v1.md#statement) compares with tracial evaluations under an approximation of the quotient on finite sets.
+The [unitary version](../claims/Yin_C_A2848_v1.md#statement) tolerates small rank errors on the tested relators.
+The two-sided estimates apply after adjoining the model, with just an upper rank bound for polynomial matrices before that step.
+
+For arbitrary finite sets of inputs per column, [C2844](../claims/Yin_C_A2844_v1.md#statement) gives a uniform lower bound for the full logarithmic volume in terms of column volumes at augmentation.
+For a fixed label list on an amenable locally indicable group, [C2845](../claims/Yin_C_A2845_v1.md#two-comparisons) bounds the drop in \(\tfrac12\tau\log(X^*X+sI)\) from augmentation by \(C_\eta+\eta\log(1/s)\) for every \(\eta>0\), \(0<s\le1\), uniformly over independent operator coefficients with norm sum at most one.
+[C2846](../claims/Yin_C_A2846_v1.md#statement) propagates the estimate through graph products with permutation actions.
+The possible dependence of \(C_\eta\) on \(\eta\) still prevents passing to the required lower bound at zero.
+
 ## Subgroup expectations and Fourier coefficients
 
 For a locally indicable quotient and a subgroup containing its kernel, [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) computes the support of an expected range projection by a finite join.

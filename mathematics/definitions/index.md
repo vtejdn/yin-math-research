@@ -175,6 +175,10 @@ The [minimum combination rank](../claims/Yin_C_A2825_v1.md#statement) uses every
 In the [three radius conditions](../claims/Yin_C_A2829_v1.md#three-radius-conditions) the radius can depend on the expression, with the coefficient values and marking chosen afterwards.
 For the [comparison with a model](../claims/Yin_C_A2835_v1.md#tests-against-a-model) the marked groups must give the same identity tests through the specified length.
 The [two subgroup constructions](../claims/Yin_C_A2836_v1.md#a-class-of-locally-indicable-groups) allow the subgroup or the cover to vary with the finite requirements.
+The [independent group comparison](../claims/Yin_C_A2840_v1.md#comparing-with-an-independent-group-coordinate) uses arbitrary affiliated coefficients in the first factor and the regular trace on the second.
+The [enlarged class](../claims/Yin_C_A2843_v1.md#the-groups-allowed-in-a-comparison) permits covers from earlier stages embedded in the indicated test groups.
+The [finite expansion](../claims/Yin_C_A2844_v1.md#statement) keeps every output position reached by the retained inputs.
+In the [unitary tuple tests](../claims/Yin_C_A2848_v1.md#adding-the-model), the error of a relator is the rank of \(w(a)-I\).
 
 ### Approximate groups and the trace norm
 
