@@ -30,29 +30,29 @@ By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:choi-schwarz}, we have
 Taking the supremum over all such $\Theta_\Phi$ gives $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)\le\varphi(a^*a)$.
 
 We next show that this upper bound is attained.
-Consider the positive semidefinite sesquilinear form $[w_1,w_2]_\varphi:=\varphi(w_1^*w_2)$ on $\cA$ \cite[Proposition~VIII.5.11]{Con90}.
-It satisfies $[1,1]_\varphi=1$.
-Set $\mu:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\mu 1$.
-Then $[1,y_0]_\varphi=0$, and
+Consider the positive semidefinite sesquilinear form $\langle b,c\rangle_\varphi:=\varphi(b^*c)$ ($b,c\in\cA$) \cite[Proposition~VIII.5.11]{Con90}.
+It satisfies $\langle 1,1\rangle_\varphi=1$.
+Set $a^\circ:=a-\varphi(a)$.
+Then $\langle 1,a^\circ\rangle_\varphi=0$, and
 \[
- \beta:=[y_0,y_0]_\varphi^{1/2}=\bigl(\varphi(a^*a)-|\mu|^2\bigr)^{1/2}\ge 0.
+ \beta:=\langle a^\circ,a^\circ\rangle_\varphi^{1/2}=\bigl(\varphi(a^*a)-|\varphi(a)|^2\bigr)^{1/2}\ge 0.
 \]
-If $\beta=0$, then $\varphi(a^*a)=|\mu|^2$.
+If $\beta=0$, then $\varphi(a^*a)=|\varphi(a)|^2$.
 By Lemma~\ref{lem:cstar-probes-basic}, the constant map $\Theta_\varphi$ belongs to $\cG(\cA)$ and satisfies $\Theta_\varphi(e_1 e_1^*)=\varphi$.
-By Lemma~\ref{lem:bloch-pullback}, we have $\Theta_\varphi^\#(\Gamma(a))=\mu I_2$, and hence
+By Lemma~\ref{lem:bloch-pullback}, we have $\Theta_\varphi^\#(\Gamma(a))=\varphi(a)I_2$, and hence
 \[
- \bigl\|\Theta_\varphi^\#(\Gamma(a))e_1\bigr\|_2^2=|\mu|^2=\varphi(a^*a).
+ \bigl\|\Theta_\varphi^\#(\Gamma(a))e_1\bigr\|_2^2=|\varphi(a)|^2=\varphi(a^*a).
 \]
 
 Suppose now that $\beta>0$.
-Set $v_1:=1$ and $v_2:=\beta^{-1}y_0$.
-Then $[v_i,v_j]_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$, and $a=\mu v_1+\beta v_2$.
+Set $v_1:=1$ and $v_2:=\beta^{-1}a^\circ$.
+Then $\langle v_i,v_j\rangle_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$, and $a=\varphi(a)v_1+\beta v_2$.
 Define a linear map $\Phi\colon\cA\rightarrow M_2(\C)$ by
 \[
  \Phi(b):=\bigl(\varphi(v_i^*bv_j)\bigr)_{i,j=1}^2
  \qquad(b\in\cA).
 \]
-We have $\Phi(1)=([v_i,v_j]_\varphi)_{i,j=1}^2=I_2$.
+We have $\Phi(1)=(\langle v_i,v_j\rangle_\varphi)_{i,j=1}^2=I_2$.
 For any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$, direct expansion gives
 \[
  \xi^*\Phi_2(D^*D)\xi
@@ -64,17 +64,17 @@ For every $b\in\cA$, we have
  \Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(v_1^*bv_1)=\varphi(b),
 \]
 so $\Theta_\Phi(e_1 e_1^*)=\varphi$.
-Moreover, using \eqref{eq:probe-pullback-is-phi} and $a=\mu v_1+\beta v_2$, we compute
+Moreover, using \eqref{eq:probe-pullback-is-phi} and $a=\varphi(a)v_1+\beta v_2$, we compute
 \[
  \Theta_\Phi^\#(\Gamma(a))e_1
  =\Phi(a)e_1
- =\begin{pmatrix}[v_1,a]_\varphi\\ [v_2,a]_\varphi\end{pmatrix}
- =\begin{pmatrix}\mu\\ \beta\end{pmatrix}.
+ =\begin{pmatrix}\langle v_1,a\rangle_\varphi\\ \langle v_2,a\rangle_\varphi\end{pmatrix}
+ =\begin{pmatrix}\varphi(a)\\ \beta\end{pmatrix}.
 \]
 Consequently,
 \[
  \bigl\|\Theta_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2
- =|\mu|^2+\beta^2
+ =|\varphi(a)|^2+\beta^2
  =\varphi(a^*a).
 \]
 In both cases, the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained and equals $\varphi(a^*a)=\Gamma(a^*a)(\varphi)$.
