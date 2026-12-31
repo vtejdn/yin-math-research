@@ -135,6 +135,13 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 [The height test](../claims/Yin_C_A2757_v2.md#hypotheses) uses summable widths under successive lifts of the characters.
 [Tests on different levels](../claims/Yin_C_A2758_v1.md#tests-at-the-levels) allow prescribed cosets and changes of coordinates, while [the position test](../claims/Yin_C_A2759_v1.md#the-action-on-positions) keeps track of the entire inverse orbit.
 [Phase specialization](../claims/Yin_C_A2760_v1.md#statement) uses the trace logarithm cut below at a finite level, with the regular probability trace summed over the matrix diagonals.
+[Depth in the coset tree](../claims/Yin_C_A2761_v1.md#a-matrix-of-free-translations) counts passages through cosets, with [integral gains](../claims/Yin_C_A2762_v1.md#integral-tests) allowing an auxiliary column to remove the kernel.
+[The scalar recursion](../claims/Yin_C_A2763_v1.md#one-scalar-on-the-base-group) prescribes a root value, while [the coefficient space inverses](../claims/Yin_C_A2764_v1.md#left-inverses) use the ordinary site norms.
+[Occupied heights](../claims/Yin_C_A2765_v1.md#a-fixed-integral-comparison) use just one new free generator.
+[The matrix path](../claims/Yin_C_A2766_v1.md#a-path-of-positive-numerical-matrices) uses the fraction of linear constraints and a numerical matrix of minimum costs.
+[Regular and finite dyadic losses](../claims/Yin_C_A2767_v1.md#two-measurements-of-a-single-pencil) use the same integer pencil with different orders of restriction and inversion.
+[The two densities](../claims/Yin_C_A2768_v1.md#two-densities-of-small-values) count small eigenvalues per group site.
+[The shift test](../claims/Yin_C_A2769_v1.md#a-condition-on-the-action-seen-by-quotients) uses the relative automorphism and its positive conjugates.
 
 ### Approximate groups and the trace norm
 

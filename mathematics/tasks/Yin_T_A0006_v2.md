@@ -736,6 +736,21 @@ Setting all central labels to the identity would retain divergence on the other 
 [C2758](../claims/Yin_C_A2758_v1.md#decision-reviewed-repeated-restriction) imposes a simultaneous condition on finite intersections of conjugates, which [C2759](../claims/Yin_C_A2759_v1.md#decision-reviewed-orbit-cycles) uses to exclude the stated noncentral translation examples.
 Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
 
+## Integral comparisons without a support bound
+
+For a fixed \(A\in M_k(\mathbb ZH)\) take an integer \(c\ge\max(1,\|A\|_{\ell^1})\).
+[C2765](../claims/Yin_C_A2765_v1.md#bounds) tests \(\operatorname{rk}(A)\log c-\mathcal P_H(A)\) by the possible gains using the difference \(1-u\) in \(H*\langle u\rangle\), where \(u\) is a new free generator.
+A gain at least \(\epsilon m\) for a fixed positive \(\epsilon\) at arbitrarily large height counts \(m\) would give individual divergence.
+[C2766](../claims/Yin_C_A2766_v1.md#integer-witnesses) recovers the exact loss as an increasing limit with one prescribed group site.
+For size \(k\) the exact formula uses the ordinary Gram determinant of \(k\) columns.
+The single-column bounds test finiteness but can lose a factor \(k\).
+The tests apply to singular inputs by including a second column in the error to account for the zero spectral space.
+
+[C2767](../claims/Yin_C_A2767_v1.md#an-obstruction-on-a-torsion-free-group) and [C2768](../claims/Yin_C_A2768_v1.md#exponential-support-per-column) restrict efforts to pay for these logarithms by finite determinants with controlled support.
+The example separating the regular and finite losses has finite logarithmic integral.
+[C2769](../claims/Yin_C_A2769_v1.md#two-integral-factors) gives the necessary height gains from a proposed product identity, but the Gram version with coordinate swaps is impossible for injective inputs.
+Neither the required sequence of gains nor a bound on the full dyadic sum is known in the unrestricted torsion-free case.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

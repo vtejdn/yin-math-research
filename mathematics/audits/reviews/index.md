@@ -2723,6 +2723,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2744](Yin_R_A2744_v1.md) | Finite inverse along expanding abelian quotients in C2757 v2 | [v1](Yin_R_A2744_v1.md) |
 | [Yin_R_A2745](Yin_R_A2745_v1.md) | Independent review of the orbit reduction in C2759 | [v1](Yin_R_A2745_v1.md) |
 | [Yin_R_A2746](Yin_R_A2746_v1.md) | Uniform logarithmic asymptotics over all central phases in C2760 | [v1](Yin_R_A2746_v1.md) |
+| [Yin_R_A2747](Yin_R_A2747_v1.md) | The coset tree, minimum depth and dimension on a finite support in C2761 | [v1](Yin_R_A2747_v1.md) |
+| [Yin_R_A2748](Yin_R_A2748_v1.md) | Gains of finite integer columns with a kernel correction in C2762 | [v1](Yin_R_A2748_v1.md) |
+| [Yin_R_A2749](Yin_R_A2749_v1.md) | The prescribed root value and determinant test in C2763 | [v1](Yin_R_A2749_v1.md) |
+| [Yin_R_A2750](Yin_R_A2750_v1.md) | Left inverses on coefficient spaces and inverse moments of finite sections in C2764 | [v1](Yin_R_A2750_v1.md) |
+| [Yin_R_A2751](Yin_R_A2751_v1.md) | The height count with one free difference in C2765 | [v1](Yin_R_A2751_v1.md) |
+| [Yin_R_A2752](Yin_R_A2752_v1.md) | The single-site determinant formula and dyadic comparisons in C2766 | [v1](Yin_R_A2752_v1.md) |
+| [Yin_R_A2753](Yin_R_A2753_v1.md) | Regular and finite losses of a single integer Gram pencil in C2767 | [v1](Yin_R_A2753_v1.md) |
+| [Yin_R_A2754](Yin_R_A2754_v1.md) | Densities on finite supports and the subgroup criterion in C2768 | [v1](Yin_R_A2754_v1.md) |
+| [Yin_R_A2755](Yin_R_A2755_v1.md) | Scaled Gram identities and two factors under changes of coordinates in C2769 | [v1](Yin_R_A2755_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
