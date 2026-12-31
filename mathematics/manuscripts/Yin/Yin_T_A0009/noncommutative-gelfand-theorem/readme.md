@@ -13,7 +13,7 @@ No figures or external network inputs are required.
 ## Writing Choices
 
 The note follows Yin's [author-wide writing policy](../../../../../profiles/Yin/writing/readme.md) and [terminology and notation](../../../../../profiles/Yin/terminology.md), with `MSY23` ([MSY23 presentation observations](../../../../audits/literature/MSY23/readme.md#presentation-observations)) as the primary style model and Yin's `Yin_T_F0001` manuscript ([Rationality criteria of affiliated operators](../../Yin_T_F0001/paper/readme.md)) as an additional style model for article organization and subsectioned preliminaries, together with `Con90`, `Pau02`, and `Mun00` as primary foundational terminology sources.
-It uses `amsart` (`11pt,reqno`), `\date{\today}`, omitted TeX author byline by default, defining equality `:=`, unboxed displayed equations, definition environments without bracketed titles, modular `Definition -> Lemma/Proposition -> Theorem -> Corollary` statement hierarchy, and complete self-contained proofs in the state-space Bloch-ball setting $(S(\mathcal{A}),\mathcal{G}(\mathcal{A}))$.
+It uses `amsart` (`11pt,reqno`), `\date{\today}`, omitted TeX author byline by default, defining equality `:=`, unboxed displayed equations, definition environments without bracketed titles, modular `Definition -> Lemma/Proposition -> Theorem -> Corollary` statement hierarchy, and complete self-contained proofs in the state-space Bloch-ball setting $(S_1(\mathcal{A}),\mathcal{G}(\mathcal{A}))$.
 
 ## Build
 

@@ -24,7 +24,7 @@ equipped with the subspace topology inherited from the operator-norm topology on
 We denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$, and for each $x\in K$ we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
 \end{definition}
 
-The map $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ is an affine homeomorphism from $B^3$ onto the state space $S(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}.
+The map $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ is an affine homeomorphism from $B^3$ onto the state space $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}.
 Set $\rho_0:=\frac{1}{2}I_2\in B^3$, recall the Pauli matrices
 \[
  \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
@@ -42,7 +42,7 @@ Every continuous affine function $\alpha\colon B^3\rightarrow\C$ admits a unique
 \end{lemma}
 
 \begin{proof}
-Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $\alpha(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $\alpha(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
 The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
 Expanding $M=c_0 I_2+\sum_{k=1}^3 c_k\sigma_k$ and using $\rho_0=\frac{1}{2}I_2$ and $\rho_k^+-\rho_k^-=\sigma_k$ gives
 \[
@@ -319,7 +319,7 @@ We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, i
 
 \begin{definition}\label{def:cstar-probes}
 Let $\cA$ be a unital $C^*$-algebra.
-The \emph{state space} of $\cA$ is the set $S(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
+The \emph{state space} of $\cA$ is the set $S_1(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
 We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
 \[
  \Phi_2(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
@@ -327,31 +327,31 @@ We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear
 \]
 \end{definition}
 
-As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$, and $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ denotes point evaluation $\Gamma(a)(\varphi):=\varphi(a)$.
+As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$, and $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ denotes point evaluation $\Gamma(a)(\varphi):=\varphi(a)$.
 Let us note in passing that by a theorem of Choi (see \cite[Theorem~6.1]{Pau02}), the set $S_2(\cA)$ of unital $2$-positive maps into $M_2(\C)$ coincides with the set of all unital completely positive maps $\cA\rightarrow M_2(\C)$; however, our arguments below use only $2$-positivity directly.
-We first collect the standard properties of $S(\cA)$ and $S_2(\cA)$, and then verify that $(S(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
+We first collect the standard properties of $S_1(\cA)$ and $S_2(\cA)$, and then verify that $(S_1(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
 
 \begin{lemma}\label{lem:cstar-state-and-s2}
 Let $\cA$ be a unital $C^*$-algebra.
-Then $S(\cA)$ is a compact convex space.
-Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\Phi_\varphi(a):=\varphi(a)I_2$ belongs to $S_2(\cA)$ for every $\varphi\in S(\cA)$.
+Then $S_1(\cA)$ is a compact convex space.
+Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\Phi_\varphi(a):=\varphi(a)I_2$ belongs to $S_2(\cA)$ for every $\varphi\in S_1(\cA)$.
 \end{lemma}
 
 \begin{proof}
-By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
+By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S_1(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
 For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi_2$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
 For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
-Finally, every state $\varphi\in S(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\Phi_\varphi\in S_2(\cA)$.
+Finally, every state $\varphi\in S_1(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\Phi_\varphi\in S_2(\cA)$.
 \end{proof}
 
 \begin{lemma}\label{lem:cstar-probes-basic}
 Let $\cA$ be a unital $C^*$-algebra.
-Every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S(\cA))$ satisfying
+Every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S_1(\cA))$ satisfying
 \begin{equation}\label{eq:probe-pullback-is-phi}
  \Theta_\Phi^\#(\Gamma(a))=\Phi(a)
  \qquad(a\in\cA),
 \end{equation}
-and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\varphi$ ($\varphi\in S(\cA)$).
+and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\varphi$ ($\varphi\in S_1(\cA)$).
 \end{lemma}
 
 \begin{proof}
@@ -362,23 +362,23 @@ By Lemma~\ref{lem:cstar-state-and-s2}, we have $\Phi(a)\in M_2(\C)_+$ for every 
  \qquad
  \Theta_\Phi(\rho)(1)=\Tr_2(\rho)=1.
 \]
-Thus $\Theta_\Phi(\rho)\in S(\cA)$.
-Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S(\cA))$.
+Thus $\Theta_\Phi(\rho)\in S_1(\cA)$.
+Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S_1(\cA))$.
 Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
 
 For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_U:=U^*\Phi(\cdot)U\in S_2(\cA)$, and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, so $\cG(\cA)$ is unitarily invariant.
-Similarly, for any $\varphi\in S(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_\varphi\in S_2(\cA)$, and $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
+Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_\varphi\in S_2(\cA)$, and $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
 
 \begin{lemma}\label{lem:kadison-surjectivity}
-For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S(\cA))$ and satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
+For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S_1(\cA))$ and satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
 \end{lemma}
 
 \begin{proof}
-By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II.1.8]{Alf71}, and \cite[Theorem~1.20 and Proposition~2.3]{AS01}), the restriction of $\Gamma$ to $\cA_{\mathrm{sa}}$ is a real-linear isometric bijection onto $\Aff_{\R}(S(\cA))$.
-The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S(\cA))=\Aff_{\R}(S(\cA))\oplus\mathrm{i}\Aff_{\R}(S(\cA))$.
+By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II.1.8]{Alf71}, and \cite[Theorem~1.20 and Proposition~2.3]{AS01}), the restriction of $\Gamma$ to $\cA_{\mathrm{sa}}$ is a real-linear isometric bijection onto $\Aff_{\R}(S_1(\cA))$.
+The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S_1(\cA))=\Aff_{\R}(S_1(\cA))\oplus\mathrm{i}\Aff_{\R}(S_1(\cA))$.
 \end{proof}
 
 Finally, we record Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.

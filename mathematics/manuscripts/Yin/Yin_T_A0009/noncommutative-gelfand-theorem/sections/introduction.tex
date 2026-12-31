@@ -10,31 +10,32 @@ In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also 
 Elements of $\cA$ then become compatible families of matrix-valued affine maps, capturing the matrix-ordered linear structure rather than multiplication.
 In the noncommutative Choquet theory of Davidson and Kennedy \cite{DK25} and Kennedy and Shamovich \cite{KS22}, extending matrix convex sets to include infinite Hilbert-space levels characterizes unital $C^*$-algebras through noncommutative Bauer simplices.
 This framework again relies on the hierarchy of matrix and operator levels rather than a single compact convex space.
-Kadison's representation \cite{Kad51} identifies $\cA$ linearly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on the state space $S(\cA)$, preserving the involution, but recovers the $C^*$-norm only on the self-adjoint part $\cA_{\mathrm{sa}}$ and does not recover the product.
-Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$ by augmenting the state space with orientations and Jordan-algebraic structure.
+Kadison's representation \cite{Kad51} identifies $\cA$ linearly with the space $\Aff(S_1(\cA))$ of continuous complex-valued affine functions on the state space $S_1(\cA)$, preserving the involution, but recovers the $C^*$-norm only on the self-adjoint part $\cA_{\mathrm{sa}}$ and does not recover the product.
+Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S_1(\cA)$ by augmenting the state space with orientations and Jordan-algebraic structure.
 
-Point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly with $\Aff(S(\cA))$, preserving the involution.
-In this manuscript, we recover both the $C^*$-norm and the multiplication on $\Aff(S(\cA))$ by equipping $S(\cA)$ with a family $\cG(\cA)$ of continuous affine maps from the Bloch ball $B^3$ into $S(\cA)$, thereby realizing $\cA$ as an algebra of continuous affine functions on $S(\cA)$.
+Point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly with $\Aff(S_1(\cA))$, preserving the involution.
+In this manuscript, we recover both the $C^*$-norm and the multiplication on $\Aff(S_1(\cA))$ by equipping $S_1(\cA)$ with a family $\cG(\cA)$ of continuous affine maps from the Bloch ball $B^3$ into $S_1(\cA)$, thereby realizing $\cA$ as an algebra of continuous affine functions on $S_1(\cA)$.
 
-Concretely, we model the Bloch ball as the set of $2\times 2$ density matrices $B^3:=\{\rho\in M_2(\C)_+\mid\Tr_2(\rho)=1\}\cong S(M_2(\C))$, where $\Tr_2$ denotes the unnormalized trace on $M_2(\C)$ ($\Tr_2(I_2)=2$).
-Any continuous affine map $\Theta\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\Theta^\#(f)\in M_2(\C)$ determined by $f(\Theta(\rho))=\Tr_2(\rho\,\Theta^\#(f))$ for all $\rho\in B^3$.
+Concretely, we model the Bloch ball as the set of $2\times 2$ density matrices $B^3:=\{\rho\in M_2(\C)_+\mid\Tr_2(\rho)=1\}\cong S_1(M_2(\C))$, where $\Tr_2$ denotes the unnormalized trace on $M_2(\C)$ ($\Tr_2(I_2)=2$).
+Any continuous affine map $\Theta\colon B^3\rightarrow S_1(\cA)$ pulls each scalar function $f\in\Aff(S_1(\cA))$ back to a unique $2\times 2$ matrix $\Theta^\#(f)\in M_2(\C)$ determined by $f(\Theta(\rho))=\Tr_2(\rho\,\Theta^\#(f))$ for all $\rho\in B^3$.
+In parallel with the state space $S_1(\cA)$, we write $S_2(\cA)$ for the set of all unital $2$-positive linear maps $\Phi\colon\cA\rightarrow M_2(\C)$.
 
 \begin{notation}\label{not:bloch-probes}
-Let $\cA$ be a unital $C^*$-algebra with compact convex state space $S(\cA)$.
-Each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces a continuous affine map $\Theta_\Phi\colon B^3\rightarrow S(\cA)$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
+Let $\cA$ be a unital $C^*$-algebra with compact convex state space $S_1(\cA)$.
+Each $\Phi\in S_2(\cA)$ induces a continuous affine map $\Theta_\Phi\colon B^3\rightarrow S_1(\cA)$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
 \[
- \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\colon\cA\rightarrow M_2(\C)\text{ is unital and }2\text{-positive}\bigr\}\subseteq\Aff(B^3,S(\cA)).
+ \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\}\subseteq\Aff(B^3,S_1(\cA)).
 \]
 Write $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ for the standard basis of $\C^2$, so that the rank-one projection $e_1 e_1^*$ belongs to $B^3$.
-For each $f\in\Aff(S(\cA))$, we set
+For each $f\in\Aff(S_1(\cA))$, we set
 \[
  \|f\|_{\cG(\cA)}:=\sup_{\Theta\in\cG(\cA)}\|\Theta^\#(f)\|
 \]
-and define $\cQ_{\cG(\cA)}(f)\colon S(\cA)\rightarrow[0,\infty)$ by
+and define $\cQ_{\cG(\cA)}(f)\colon S_1(\cA)\rightarrow[0,\infty)$ by
 \[
  \cQ_{\cG(\cA)}(f)(\varphi)
  :=\sup_{\substack{\Theta\in\cG(\cA)\\\Theta(e_1 e_1^*)=\varphi}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2
- \qquad\bigl(\varphi\in S(\cA)\bigr).
+ \qquad\bigl(\varphi\in S_1(\cA)\bigr).
 \]
 \end{notation}
 
@@ -42,27 +43,27 @@ Here is our main theorem.
 The precise definitions of all objects appearing in its statement are collected in Section~\ref{sec:preliminaries}.
 
 \begin{theorem}\label{thm:main}
-Let $\cA$ be a unital $C^*$-algebra with state space $S(\cA)$, and let $\cG(\cA)$, $\|\cdot\|_{\cG(\cA)}$, and $\cQ_{\cG(\cA)}$ be as in Notation~\ref{not:bloch-probes}.
-Then $\Aff(S(\cA))$, equipped with the product
+Let $\cA$ be a unital $C^*$-algebra with state space $S_1(\cA)$, and let $\cG(\cA)$, $\|\cdot\|_{\cG(\cA)}$, and $\cQ_{\cG(\cA)}$ be as in Notation~\ref{not:bloch-probes}.
+Then $\Aff(S_1(\cA))$, equipped with the product
 \begin{equation}\label{eq:intro-polarized-product}
  f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k\overline{f}\bigr)
- \qquad\bigl(f,g\in\Aff(S(\cA))\bigr),
+ \qquad\bigl(f,g\in\Aff(S_1(\cA))\bigr),
 \end{equation}
 pointwise complex conjugation $f\mapsto\overline{f}$, and the norm $\|\cdot\|_{\cG(\cA)}$, is a unital $C^*$-algebra, and the evaluation map
 \[
- \Gamma\colon\cA\rightarrow\Aff(S(\cA)),\qquad
- \Gamma(a)(\varphi):=\varphi(a)\quad\bigl(a\in\cA,\ \varphi\in S(\cA)\bigr),
+ \Gamma\colon\cA\rightarrow\Aff(S_1(\cA)),\qquad
+ \Gamma(a)(\varphi):=\varphi(a)\quad\bigl(a\in\cA,\ \varphi\in S_1(\cA)\bigr),
 \]
 is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$.
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
-The key identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: by Proposition~\ref{prop:probe-norm-and-envelope}, at every state $\varphi\in S(\cA)$ the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
+The key identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: by Proposition~\ref{prop:probe-norm-and-envelope}, at every state $\varphi\in S_1(\cA)$ the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
 From this identity, formula~\eqref{eq:intro-polarized-product} yields $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
-Combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ shows that $\Gamma$ is an isometry.
+Combining $\sup_{\varphi\in S_1(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ shows that $\Gamma$ is an isometry.
 
-As shown in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to having, for all $f\in\Aff(S(\cA))$, the equality $\cQ_{\cG(\cA)}(f)=|f|^2$ on the set $\partial_{\mathrm{e}}S(\cA)$ of extreme points of $S(\cA)$, which reduces formula~\eqref{eq:intro-polarized-product} to pointwise multiplication on $\partial_{\mathrm{e}}S(\cA)$.
-In that case, $\|f\|_{\cG(\cA)}=\|f\|_\infty$, $\partial_{\mathrm{e}}S(\cA)$ is closed in $S(\cA)$, and restriction to $\partial_{\mathrm{e}}S(\cA)$ recovers the classical Gelfand--Naimark isomorphism onto $C(\partial_{\mathrm{e}}S(\cA))$.
+As shown in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to having, for all $f\in\Aff(S_1(\cA))$, the equality $\cQ_{\cG(\cA)}(f)=|f|^2$ on the set $\partial_{\mathrm{e}}S_1(\cA)$ of extreme points of $S_1(\cA)$, which reduces formula~\eqref{eq:intro-polarized-product} to pointwise multiplication on $\partial_{\mathrm{e}}S_1(\cA)$.
+In that case, $\|f\|_{\cG(\cA)}=\|f\|_\infty$, $\partial_{\mathrm{e}}S_1(\cA)$ is closed in $S_1(\cA)$, and restriction to $\partial_{\mathrm{e}}S_1(\cA)$ recovers the classical Gelfand--Naimark isomorphism onto $C(\partial_{\mathrm{e}}S_1(\cA))$.
 
 This manuscript is organized as follows.
 In Section~\ref{sec:preliminaries}, we collect the required preliminaries on compact convex spaces, Bloch-ball matrix pullbacks, the induced norms and maps $\cQ_{\cG}$, unital $2$-positive maps, Kadison's affine function representation, and Choi's $2$-positive operator Schwarz inequality.
