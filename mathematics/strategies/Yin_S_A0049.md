@@ -213,14 +213,21 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2629](../claims/Yin_C_A2629_v1.md#decision-reviewed-cyclic-window) uses just one cyclic orbit in a conjugate of the original subgroup.
    With integral polynomials of degree growing linearly in the resolution parameter, both questions reduce to the weighted sum of the circle maxima in (2).
    A fixed torsion-free example of zero logarithm rules out both a uniform bound on the individual ratios and a bound on the sum of the squared maxima.
-   Test whether concentration at the maximizing angles can be charged across intervals using the common integer recurrence for the coefficients.
+   [C2637](../claims/Yin_C_A2637_v1.md#decision-reviewed-primitive-orbit-peaks) permits deleting all the primitive integer entries up to an exponential threshold.
+   It suffices to keep the entries repeated often at the same size and signed phase on the same orbit and use a grid near angle zero.
    [C2636](../claims/Yin_C_A2636_v1.md#decision-reviewed-prime-scalars) now realizes the loss with one positive scalar integral polynomial in two letters independent of the prime.
    The auxiliary column sends two translates of a space of dimension \(1/p\) to the same output on different axes.
    Tensoring keeps at least \(p^{-d}\) of the matrix mass on \(2^d\) addresses.
    An alternative selfadjoint polynomial has just infinite-order elements in its support, while products still have torsion.
    The images disappear at the ordered solvable limit.
    In a torsion-free substitution, two positive axis dimensions for an injective scalar column would already give fractional nullity and the conditional counterexample of C1114.
-   Test whether the right-translation comparison can detect this loss when inverse pairs agree on every coefficient list and the original labels agree on increasing marked balls.
+   On 31 December 2026 UTC I tested the missing multiplication of the original labels using these odd-prime scalar inputs.
+   [C2638](../claims/Yin_C_A2638_v1.md#decision-reviewed-orbit-transport) transports the divergence to a fixed torsion-free set of labels while preserving inverse pairs, the two auxiliary actions and all the coefficient lists of C2637 up to the same permutation of orbits.
+   Even on an entire subgroup the norm error for every spectral cut is uniformly small, with a power rate.
+   Polynomials through a linear degree in the prime agree there exactly.
+   Yet the transported operator cannot commute with all the right translations.
+   Stop the tests using just those symmetries, the individual coefficient lists and a positive tolerance on the indicated subgroup inputs.
+   Further use requires an exact relation involving the original multiplication at distant sites, for example combining two translated orbit columns at a junction with a long original syllable.
    [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
    The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
    [C2561](../claims/Yin_C_A2561_v1.md#decision-reviewed-rounding) forces the trace square rounding cost in C2559 (3) arbitrarily high with a scalar on the two-dimensional torus, even allowing every right coisometry and every real dilation at least one.

@@ -2595,6 +2595,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2616](Yin_R_A2616_v1.md) | Independent check of graph ranks, polynomial inverses and extreme magnetic coefficients in C2634 | [v1](Yin_R_A2616_v1.md) |
 | [Yin_R_A2617](Yin_R_A2617_v1.md) | Independent check of uniform graph potentials at every energy and their computable bounds in C2635 | [v1](Yin_R_A2617_v1.md) |
 | [Yin_R_A2618](Yin_R_A2618_v1.md) | Independent check of two scalar word polynomials and the prime-order examples in C2636 | [v1](Yin_R_A2618_v1.md) |
+| [Yin_R_A2619](Yin_R_A2619_v1.md) | Independent check of the integer content and restricted angle test of C2637 | [v1](Yin_R_A2619_v1.md) |
+| [Yin_R_A2620](Yin_R_A2620_v1.md) | Independent check of inverse pairs, subgroup inputs and all spectral cuts in C2638 | [v1](Yin_R_A2620_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
