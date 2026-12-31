@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2529–C2531, test fixed-size Gram identities at the last two levels with a fixed nonscalar negative factor and track the cost of expanding the width. Use C2527 and C2528 on proposed cancellations for products and circuits. After C2710–C2734, retain the subgroup and single-coordinate tests, setting aside changes of cut on C2210 (2) alone and the two indicated lists of independent weights. C2735–C2738 control changes of commutations between two lamp families under the stated rank conditions. C2739–C2741 test subgroup support and rank loss in varying amalgams. C2742–C2749 exclude the stated cancellations and sums of fractions. Test the support of an actual kernel vector beyond the amenable cosets of C2750 while searching separately for individual divergence. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2529–C2531, test fixed-size Gram identities at the last two levels with a fixed nonscalar negative factor and track the cost of expanding the width. Use C2527 and C2528 on proposed cancellations for products and circuits. After C2710–C2734, retain the subgroup and single-coordinate tests, setting aside changes of cut on C2210 (2) alone and the two indicated lists of independent weights. C2735–C2738 control changes of commutations between two lamp families under the stated rank conditions. C2739–C2741 test subgroup support and rank loss in varying amalgams. C2742–C2755 exclude the stated cancellations and transfer kernels on cosets. Defer more subgroup cases until the unsupported kernels can be treated or the intermediate affiliated terms can be controlled. After C2756–C2760, return to restriction examples only with compatible finite changes of basis or a new general obstruction. Test total loss across scales for one finite integral system with S110. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -716,15 +716,46 @@ The remaining direct transfer would need a group without controlled separation o
    [C2749](../claims/Yin_C_A2749_v1.md#the-loss-at-the-limit) then excludes nonzero kernel columns made from sums of translates of fractions in the indicated subgroups at a limit of injective matrices, under integer ranks.
    The groups carrying those fractions need only occur at the limit.
    The proof treats any finite number of amenable and locally free subgroups together with two locally indicable ones and a subgroup where ranks already converge.
-   Further arbitrary subgroup directions would require simultaneous control of the projection in [C2748 (7)](../claims/Yin_C_A2748_v1.md#contracting-the-derivative), or another way to split the relations.
+   The obstruction at that point was to choose one contraction respecting all the other subgroup directions.
    This obstruction concerns a loss of rank.
    Even the individual question still requires finiteness of the logarithmic loss for each fixed injective matrix.
    I assigned a separate search for a counterexample with one fixed integral system.
    [C2750](../claims/Yin_C_A2750_v1.md#trace-and-relation-hypotheses) passes directly from the supports of square summable kernel vectors to a bound on the loss of dimension.
    At a limit of injective matrices not even one nonzero kernel vector can be supported on a finite union of cosets of amenable subgroups.
    This step also works for tracial approximations satisfying (1) there, without integer ranks on any group.
-   Test whether partial elimination of the cosets allows a remaining subgroup with convergent ranks, even when it is nonamenable.
-   The issue is to lift the reduced equations with small rank error without multiplying that error by the number of auxiliary rows.
+   [C2751](../claims/Yin_C_A2751_v1.md#subgroup-lists) charges the dimension missed by polynomial kernel columns on an amenable group only once for the full system.
+   This allows later groups with rank convergence and the stated intersection and expectation conditions.
+   [C2752](../claims/Yin_C_A2752_v1.md#restricting-the-unknowns) removes the restriction on the number of subgroup directions in C2748 for linear equations over the division ring of a locally indicable group.
+   Use the equations themselves on a smaller list to obtain the common contraction, and separate a point with a number of terms independent of the number of rows.
+   [C2753](../claims/Yin_C_A2753_v1.md#transfer-and-dimension) thus retains kernel dimension at a tracial limit for sums of translated regular expressions from any finite number of amenable or locally indicable groups.
+   Each column may also use arbitrary affiliated coefficients on one group with rank convergence.
+   This removes the ambient integer rank assumption in that test.
+   For a given solution with two groups of arbitrary affiliated entries, [C2754](../claims/Yin_C_A2754_v1.md#recovering-a-solution) separates the parts that must come from the intersection.
+   [C2755](../claims/Yin_C_A2755_v1.md#lists-and-estimate) now excludes square summable kernel vectors supported on cosets of any finite number of amenable groups together with two locally indicable groups and one group with rank convergence at a limit of injective matrices.
+   For more arbitrary affiliated terms one must control the intermediate entries over enlarged intersections, where the derivation used in C2754 need not be defined.
+   For coefficients realized in a larger torsion-free group, a derivation on a chosen realization would also have to preserve the two opposite translates at every cut of a coefficient supported in a subgroup.
+   Return to this extension with a way to control the two tensor factors, or with a mechanism treating a kernel without the subgroup cover.
+   For individual divergence, [C2756](../claims/Yin_C_A2756_v1.md#the-restriction-identity) replaces the sign symmetry of C2074 by restriction to a copy of index \(d\).
+   The transformed restriction must include an alternating product of \(q\) factors formed from the original matrix and its adjoint.
+   At \(q=d\), failure of a bounded inverse is equivalent to strict negativity of the logarithm on the eliminated invertible block.
+   For \(q>d\) a gap at zero is necessary for determinant class regardless of the sign.
+   In either divergent case the small spectral mass through \(e^{-T}\) is of order \(T^{-\log d/\log q}\).
+   [C2757 v2](../claims/Yin_C_A2757_v2.md#finite-support-over-the-kernel) forces the affiliated inverse to involve just finitely many cosets of the kernel of an expanding free abelian quotient.
+   A finite compression on the kernel then retains divergence without any integer rank assumption.
+   The cut in its product calculation must pay for the width of the left factor as well, as shown by [R2742](../audits/reviews/Yin_R_A2742_v1.md#finding) on v1.
+   [C2758](../claims/Yin_C_A2758_v1.md#simultaneous-representatives) instead puts a divergent integral matrix on each finite intersection of the chosen conjugates, with all prescribed cosets at each level.
+   It gives no uniform size bound over all levels.
+   [C2759](../claims/Yin_C_A2759_v1.md#reduction-to-cycles) leaves only cycles of position orbits having no additional predecessors.
+   Thus the noncentral shift by one on \(\mathbb Z[1/d]\) cannot realize a divergent identity even with the group of C1222 at every position.
+   When the expanding free abelian factor is central as in [C2760](../claims/Yin_C_A2760_v1.md#statement), even the cutoff asymptotics are the same at every phase up to the order of the small spectral mass.
+   Setting every central label to the identity would retain divergence with no increase of size or total absolute coefficient sum.
+   No construction so far gives the required finite changes of coordinates at the same time as the divergent spectral law.
+   Defer further restriction examples until there is such a change beyond the subgroup and orbit obstructions or a direct way to rule out the identity on the remaining groups.
+   The rank results C2751–C2755 also leave a loss on a fixed injective matrix untouched.
+   Return to the single-coordinate test of [C2731](../claims/Yin_C_A2731_v1.md#statement) with [S110](Yin_S_A0110.md#next-discriminating-step-and-decision-conditions).
+   Test the total cost over dyadic scales in one finite integral system, keeping the group diagonal and the finite coefficients throughout.
+   The independent search tests whether distinct scales can be charged to disjoint contributions.
+   I will test whether one finite integral matrix can generate enough small spectral mass on successive scales to force divergence.
    On the scalar examples of C2211 keep the distinction from the graph of C2210 (2).
    [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) resolves the comparison of [L175](../ledger/Yin_L_A0175_v1.md#two-quantities-on-the-same-contraction) by adding one coordinate at a time on the original group, with linear cost in each system.
    The entropies of the resulting decreasing probability distributions test both lower bounds.

@@ -128,6 +128,13 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 [Algebraic sums on cosets](../claims/Yin_C_A2746_v1.md#intersection-with-a-sum) use affiliated coefficients, with [right translates for the linear systems](../claims/Yin_C_A2747_v1.md#equations) and [left translates for two subgroup directions](../claims/Yin_C_A2748_v1.md#statement).
 [The test by sums of fractions](../claims/Yin_C_A2749_v1.md#marked-limits) chooses subgroups of the limiting marking.
 [The dimension retained by supports on amenable cosets](../claims/Yin_C_A2750_v1.md#trace-and-relation-hypotheses) takes the closed right invariant span of the indicated kernel vectors.
+[Ordered lists of subgroups](../claims/Yin_C_A2751_v1.md#subgroup-lists) use rank convergence at a tracial limit and can allow [a split between two later groups](../claims/Yin_C_A2755_v1.md#lists-and-estimate).
+[Linear systems in a subgroup division ring](../claims/Yin_C_A2752_v1.md#restricting-the-unknowns) use one unknown per column.
+[The spaces of translated coefficients](../claims/Yin_C_A2753_v1.md#tracial-limit-and-coefficients) distinguish the last affiliated summand from regular expressions, and [the spaces with rational multipliers](../claims/Yin_C_A2754_v1.md#statement) use algebraic sums.
+[Restriction to a finite index copy](../claims/Yin_C_A2756_v1.md#the-restriction-identity) uses an alternating product with the original matrix as its rightmost factor.
+[The height test](../claims/Yin_C_A2757_v2.md#hypotheses) uses summable widths under successive lifts of the characters.
+[Tests on different levels](../claims/Yin_C_A2758_v1.md#tests-at-the-levels) allow prescribed cosets and changes of coordinates, while [the position test](../claims/Yin_C_A2759_v1.md#the-action-on-positions) keeps track of the entire inverse orbit.
+[Phase specialization](../claims/Yin_C_A2760_v1.md#statement) uses the trace logarithm cut below at a finite level, with the regular probability trace summed over the matrix diagonals.
 
 ### Approximate groups and the trace norm
 

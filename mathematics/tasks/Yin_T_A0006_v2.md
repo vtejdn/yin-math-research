@@ -722,6 +722,18 @@ The construction leaves individual finiteness undecided.
 By [C2749](../claims/Yin_C_A2749_v1.md#decision-reviewed-fractions-at-the-limit), at any limit of injective integral squares of a fixed template, a nonzero limiting kernel column cannot be a sum of the indicated translates of fractions, even with unbounded inverses.
 [C2750](../claims/Yin_C_A2750_v1.md#decision-reviewed-coset-kernels) gives a support restriction without either the integer rank or rationality hypothesis.
 For a convergent sequence of marked groups and a fixed complex word matrix injective at every finite index, no nonzero vector in the limiting kernel is supported on a finite union of left cosets of amenable subgroups.
+Under these same limit hypotheses [C2753](../claims/Yin_C_A2753_v1.md#decision-reviewed-affiliated-part) excludes nonzero affiliated kernel columns made from translated regular expressions on any finite number of amenable and locally indicable subgroups, together with arbitrary affiliated coefficients on one subgroup with rank convergence.
+[C2755](../claims/Yin_C_A2755_v1.md#decision-reviewed-split-overlap) excludes nonzero square summable kernel vectors supported on finite unions of left cosets of any finite number of amenable subgroups, two locally indicable subgroups and one subgroup with rank convergence.
+These are restrictions on a loss of rank and leave open the logarithm of a fixed injective matrix.
+
+## Restriction to a finite index copy
+
+[C2756](../claims/Yin_C_A2756_v1.md#decision-reviewed-restriction-law) would give a single divergent example if the restriction of one integral matrix to a copy of index \(d\) could be transformed as there into an alternating product of \(d\) copies of the matrix and its adjoint, together with a boundedly invertible block of negative logarithm.
+A negative block alone does not give the identity.
+[C2757 v2](../claims/Yin_C_A2757_v2.md#decision-reviewed-height-tails) shows that in this construction an expanding free abelian quotient would already force divergence on the kernel of the quotient map.
+For the direct products in [C2760](../claims/Yin_C_A2760_v1.md#decision-reviewed-phase-asymptotics) every central phase retains the cutoff asymptotics up to the order of the small spectral mass.
+Setting all central labels to the identity would retain divergence on the other factor, with no change in matrix size and no increase in total absolute coefficient sum.
+[C2758](../claims/Yin_C_A2758_v1.md#decision-reviewed-repeated-restriction) imposes a simultaneous condition on finite intersections of conjugates, which [C2759](../claims/Yin_C_A2759_v1.md#decision-reviewed-orbit-cycles) uses to exclude the stated noncentral translation examples.
 Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
 
 ## Current decision
