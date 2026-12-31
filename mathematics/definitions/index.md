@@ -169,6 +169,10 @@ In [division at a smaller period](../claims/Yin_C_A2812_v1.md#statement), the bo
 The [excess for a triangular matrix](../claims/Yin_C_A2815_v1.md#triangular-transformations) compares rational ranks before and after removing the off-diagonal blocks.
 A [smooth right module](../claims/Yin_C_A2817_v1.md#statement) for a commensurated cyclic subgroup has a power of its generator fixing each individual vector.
 In the [lift test](../claims/Yin_C_A2821_v1.md#two-modular-dimensions), first take the kernel on finite vectors over the modular group algebra and then apply augmentation.
+An [admitted cover](../claims/Yin_C_A2822_v1.md#statement) presents the element in the indicated finite sum of coset spaces.
+The [coefficient functional](../claims/Yin_C_A2826_v1.md#reading-coefficients) is right linear over the coefficient division ring.
+The [minimum combination rank](../claims/Yin_C_A2825_v1.md#statement) uses every nonzero scalar coefficient vector.
+In the [three radius conditions](../claims/Yin_C_A2829_v1.md#three-radius-conditions) the radius can depend on the expression, with the coefficient values and marking chosen afterwards.
 
 ### Approximate groups and the trace norm
 
