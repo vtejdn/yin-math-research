@@ -1,0 +1,82 @@
+---
+author: Yin
+---
+
+# Gluing whole site groups across a graph
+
+For A0006 v2 on S42, C2587 passes over arbitrary twists of residually finite retracts in a base graph product.
+Here the product of actions hypothesis in C2694 and C2695 suggests using whole site groups instead.
+We aim to allow edge groups with no homomorphisms detecting any element in a sofic target.
+C2588 supplies such groups in a common class satisfying C2586 (1).
+All groups and graphs are countable.
+
+Use a left regular set of sites for each of any number of types at each vertex \(v\), position group \(P_v\).
+Each type comes with a group.
+Impose commutation for an arbitrary \(P_v\)-invariant simple graph on these sites, and use the split extension by \(P_v\) moving the sites only.
+Along each oriented edge take two induced graph products of sites, identified by an isomorphism of their graphs and an arbitrary group isomorphism at each matched pair.
+The special case of a single group at each end should include the *same* marked subgroup for a double.
+Allow multiple types and several matched pairs of the same type.
+For now look for a forest condition on the graph of types, with one edge for each matched pair of sites.
+
+Fix a maximal tree of the underlying graph, and form \(P\) as the free product of the position groups and a free group on the residual edges.
+Use the relation \(t_e i_e(a)t_e^{-1}=j_e(a)\) for an edge from \(v\) to \(w\), with \(t_e=1\) on the maximal tree.
+At the level of site types the sites now have indices \(g\in P\).
+If the matched sites have positions \(x\in P_v\) and \(y\in P_w\), identify
+\[
+          (v,h,g t_e x) \sim (w,h',g y) \quad (g\in P).
+\]
+The graph on these triples projects to the type graph as a covering.
+If that graph is a forest, there is no monodromy and the quotient is free under \(P\).
+Transfer commutations from all translated vertex graphs.
+No original commutation can collapse to one site.
+Indeed on a path of identifications there is a corresponding walk on the tree with vertices \(gP_v\) and edges \(g\) for each base edge from \(v\) to \(w\), joining \(g t_e P_v\) and \(g P_w\).
+A backtrack returns to the preceding site, since each lift of an incidence uses an injective site map.
+Thus an identification class meets a given vertex copy at most once.
+The two presentations now give inverse homomorphisms.
+C2694 will apply if all position and site groups belong to a common class for C2586 (1).
+
+In particular, use one type per incidence and one matched pair per edge.
+Use the same vertex group everywhere by including a type for every incidence of the whole graph.
+Choose a connected invariant site graph with finitely many edge orbits for finite data.
+For any prescribed family in a class including a nonhalting group of C2588 one can then take the envelope C2589 of this vertex.
+Those extra edges are cyclic and can be added after the original gluing.
+Consequently none of the vertex groups have any nontrivial homomorphism to a sofic group.
+In the special case of a double, take a single common site and its same overgroup, with arbitrary twist.
+One can prevent even a retraction of the final vertex onto the edge by attaching a square root at an element of infinite order with no square root on the edge.
+For a nonhalting group \(H\) of C2588 take edge \(H*H\) and a product of two nontrivial syllables from different factors.
+
+## The cycles of the graph of types
+
+With one edge of the type graph per matched pair the label on a forward step is \(x^{-1}t_e^{-1}y\), acting on the right of the index \(p=g t_e x\).
+The lifted graph is a forest.
+In fact each vertex \((c,p)\), where \(c=(v,h)\), lies in the copy of the old graph at \(p P_v\).
+Each forward step of the lift maps to the tree edge from \(g t_e P_v\) to \(g P_w\).
+At a given lifted site, at most one step incident to a given tree edge is possible.
+This is by the injectivity at that end of the edge, so a nonbacktracking path in the lift has nonbacktracking tree image.
+This proves the assertion, including for loop edges.
+Thus for any loop of types based at \(c\), the product of its labels, read in order, determines the loop after removal of backtracks.
+The stabilizer of the class of \((c,1)\) consists of all these products and is isomorphic to the fundamental group of that component.
+Its action on \(A_c\) is the inverse composite of the isomorphisms along the loop.
+Now D275 permits any transports whenever every component has at most one independent cycle.
+This includes simultaneous twists of arbitrary orders.
+
+If all matched sites at each incidence have common position, change the oriented path generator \(e\) to \(y^{-1} e x\) before taking the maximal tree presentation.
+This conjugates the relation between the groups at positions \(x,y\) into one between the groups at the identity positions.
+All stabilizer products now lie in the free factor on the residual edges of the base graph.
+D276 therefore applies to finite cycle ranks if the automorphisms generated by loops have amenable image or the representative groups are finitely generated residually finite.
+For countably many site pairs one can also exhaust the edge relations by finite subsets and take a marked limit on every fixed finite generating list.
+A direct limit of group quotients need not be an increasing union of subgroups, so use the precise finite word test in this step.
+
+## Edges with a position subgroup
+
+Allow an edge position group \(B_e\) with injective maps \(i_e,j_e\) into \(P_v,P_w\).
+Use induced site graphs invariant under these two images, equating sites by a \(B_e\)-equivariant graph isomorphism with group maps constant on the paired orbits.
+Include \(B_e\) in the edge group by the semidirect product.
+Let \(P\) now be the fundamental group of the position groups along the \(B_e\).
+Use one type edge per \(B_e\)-orbit of matched sites.
+The label \(x^{-1}t_e^{-1}y\) is unchanged when \(x,y\) are multiplied on the left by \(i_e(b),j_e(b)\) because \(t_e i_e(b)=j_e(b)t_e\).
+The projected tree edge is indexed by \(g j_e(B_e)\).
+Changing the representative of this coset only changes the representative matched pair in its \(B_e\)-orbit.
+Thus there is still at most one possible lift at a given incident site and tree edge.
+The presentation and stabilizer descriptions remain valid, and one needs the product condition just on \(P\) and the site groups.
+When \(B_e\) is amenable this follows for \(P\) from C2695 on the position groups.
