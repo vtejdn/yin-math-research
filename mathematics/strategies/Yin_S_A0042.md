@@ -103,8 +103,20 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    [C2694](../claims/Yin_C_A2694_v1.md#decision-reviewed-graph-wreath) replaces finite permutation models by transformations in the full group of a relation.
    For the product of the separate Bernoulli actions in C2586 this gives the zero bound through graph products with moving sites, including regular restricted wreath products with both inputs nonsofic.
    [C2695](../claims/Yin_C_A2695_v1.md#decision-reviewed-amalgam-actions) keeps that same product hypothesis across amenable edges, even after alternating the two operations.
-   Test nonamenable edges that have no nontrivial homomorphisms to sofic groups, first by identifying whole site groups in the permuted products.
-   Check whether the edge can fail to be a retract even of its incident group.
+   [C2696](../claims/Yin_C_A2696_v1.md#decision-reviewed-orbit-transports) retains site automorphisms by testing pairs of orbits in common quotients, supplied for stabilizers in a free factor by [C2697](../claims/Yin_C_A2697_v1.md#decision-reviewed-free-factor) under its finite generation and transport assumptions.
+   Matching whole site groups across a graph of groups gives the stabilizers and their transports in [C2698](../claims/Yin_C_A2698_v1.md#decision-reviewed-site-assembly).
+   [C2699](../claims/Yin_C_A2699_v1.md#decision-reviewed-cycle-matches) allows arbitrarily many cycles at common positions with the indicated loop images or finitely generated residually finite site groups.
+   [C2700](../claims/Yin_C_A2700_v1.md#decision-reviewed-wreath-incidences) preserves prescribed incidences in unrestricted powers shifted by amenable groups.
+   Consequently [C2701](../claims/Yin_C_A2701_v1.md#decision-reviewed-common-vertices) can put a countable list of edge groups from the joint class in the same two-generator vertex for the coordinate identifications there.
+   A second method uses [C2702](../claims/Yin_C_A2702_v1.md#decision-reviewed-extra-labels) to keep extra labels on the cosets of a subgroup, in addition to the regular Bernoulli labels.
+   [C2705](../claims/Yin_C_A2705_v1.md#decision-reviewed-amalgam-retract) uses them for amalgams over common retracts, including enlargement of a free retract within a free group.
+   [C2703](../claims/Yin_C_A2703_v1.md#decision-reviewed-uniform-metric) and [C2704](../claims/Yin_C_A2704_v1.md#decision-reviewed-two-generator-metric) give two-generator groups with no nontrivial sofic images while retaining the joint determinant test with the fixed seed.
+   [C2706](../claims/Yin_C_A2706_v1.md#decision-reviewed-log-lengths) reduces the cost of representing \(n\) marks to the optimal order \(\log(n+1)\), and also permits changing vertices to three-generator groups while keeping old edge maps.
+   [C2707](../claims/Yin_C_A2707_v1.md#decision-reviewed-nonretract-edges) gives the zero bound on torsion-free finitely presented doubles and HNN extensions where both the nonamenable edge and the vertex have only trivial images in sofic groups.
+   Even a virtual retraction onto the edge can be excluded.
+   Set aside these instances.
+   These constructions use products of actions throughout and do not imply an enlargement theorem for the ordinary sign alone.
+   Return to this route for A0006 with an argument controlling that difference, or an example separating the two assumptions at the level of regular logarithms.
 
 ## Evidence Pointers
 

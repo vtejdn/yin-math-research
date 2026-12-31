@@ -2656,6 +2656,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2677](Yin_R_A2677_v1.md) | Independent review of the costs of paired probability preserving actions in C2693 | [v1](Yin_R_A2677_v1.md) |
 | [Yin_R_A2678](Yin_R_A2678_v1.md) | Independent review of the finite word criterion and permuted graph products in C2694 | [v1](Yin_R_A2678_v1.md) |
 | [Yin_R_A2679](Yin_R_A2679_v1.md) | Independent review of product actions and amenable edge groups in C2695 | [v1](Yin_R_A2679_v1.md) |
+| [Yin_R_A2680](Yin_R_A2680_v1.md) | Independent review of quotient tests and twisted site transports in C2696 | [v1](Yin_R_A2680_v1.md) |
+| [Yin_R_A2681](Yin_R_A2681_v1.md) | Independent review of finite permutation completions and the free factor quotient in C2697 | [v1](Yin_R_A2681_v1.md) |
+| [Yin_R_A2682](Yin_R_A2682_v1.md) | Independent review of the lifted sites, stabilizers and graph of groups in C2698 | [v1](Yin_R_A2682_v1.md) |
+| [Yin_R_A2683](Yin_R_A2683_v1.md) | Independent review of arbitrary cycle counts and coordinate identifications in C2699 | [v1](Yin_R_A2683_v1.md) |
+| [Yin_R_A2684](Yin_R_A2684_v1.md) | Independent review of prescribed injections after unrestricted wreath products in C2700 | [v1](Yin_R_A2684_v1.md) |
+| [Yin_R_A2685](Yin_R_A2685_v1.md) | Independent review of common vertices for a countable list of edge groups in C2701 | [v1](Yin_R_A2685_v1.md) |
+| [Yin_R_A2686](Yin_R_A2686_v1.md) | Independent review of the extra labels on group sets and products of actions in C2702 | [v1](Yin_R_A2686_v1.md) |
+| [Yin_R_A2687](Yin_R_A2687_v1.md) | Independent review of fixed normal generators and uniform length control in C2703 | [v1](Yin_R_A2687_v1.md) |
+| [Yin_R_A2688](Yin_R_A2688_v1.md) | Independent review of the two-generator construction and both length bounds in C2704 | [v1](Yin_R_A2688_v1.md) |
+| [Yin_R_A2689](Yin_R_A2689_v1.md) | Independent review of products over a common retract and enlargement inside a free group in C2705 | [v1](Yin_R_A2689_v1.md) |
+| [Yin_R_A2690](Yin_R_A2690_v1.md) | Independent review of prescribed lengths, binary codes and enlargement of graphs in C2706 | [v1](Yin_R_A2690_v1.md) |
+| [Yin_R_A2691](Yin_R_A2691_v1.md) | Independent review of the common vertices, twists and obstructions to virtual retractions in C2707 | [v1](Yin_R_A2691_v1.md) |
+| [Yin_R_A2692](Yin_R_A2692_v1.md) | Independent review of the derivative and small-value estimates for moving characters in C2708 | [v1](Yin_R_A2692_v1.md) |
+| [Yin_R_A2693](Yin_R_A2693_v1.md) | Independent review of the smooth coefficient and scales from the formal minors in C2709 | [v1](Yin_R_A2693_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -80,6 +80,19 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The unitary comparison](../claims/Yin_C_A2691_v1.md#comparisons-with-a-subgroup) imposes a subgroup condition on the unitary, absent in [the obstruction](../claims/Yin_C_A2692_v1.md#a-condition-on-the-shifts).
 [The action costs](../claims/Yin_C_A2693_v1.md#comparing-paired-actions) count disagreement on a common probability space.
 [The joint determinant test](../claims/Yin_C_A2694_v1.md#a-test-on-probability-spaces) takes the product of the separate Bernoulli orbit relations, with [finite full relations](../claims/Yin_C_A2695_v1.md#models-for-a-graph-of-groups) allowed in its models.
+[Twisted shifts](../claims/Yin_C_A2696_v1.md#graph-and-transport-data) transport site elements by specified isomorphisms.
+[The quotient test](../claims/Yin_C_A2697_v1.md#statement) treats finitely generated stabilizers in a free factor.
+[The graph of types](../claims/Yin_C_A2698_v1.md#graphs-at-the-vertices-and-edges) uses one edge per orbit of matches, with [a common position at each incidence](../claims/Yin_C_A2699_v1.md#statement) in the result for unbounded cycle counts.
+[The unrestricted powers](../claims/Yin_C_A2700_v1.md#enlarging-the-vertices) allow functions of infinite support, keeping specified injections at one site.
+[The common vertex](../claims/Yin_C_A2701_v1.md#statement) uses a separate coordinate per incidence when all twists are independent.
+[The extra labels](../claims/Yin_C_A2702_v1.md#statement) are independent of the regular field.
+[The central length](../claims/Yin_C_A2703_v1.md#an-exact-central-length-on-each-edge) counts both types of marked letters at unit cost.
+[The two shifts](../claims/Yin_C_A2704_v1.md#the-two-cyclic-arrays) have infinite order and act through finite cycles.
+[The pair test](../claims/Yin_C_A2705_v1.md#the-product-assumption) uses left cosets, and every entry has its own regular field.
+[The code length](../claims/Yin_C_A2706_v1.md#words-coding-the-generators) counts one plus the binary word length, including for the inverse mark.
+[The obstruction to a virtual retraction](../claims/Yin_C_A2707_v1.md#finite-index-subgroups) applies to all finite index subgroups and all conjugates of the edge image.
+[The small-value estimate](../claims/Yin_C_A2708_v1.md#statement) bounds the number of characters and tests nonflatness against real frequencies with polynomial factors.
+[The scales for singular values](../claims/Yin_C_A2709_v1.md#matrix-tests) use collected coefficients in the formal minors before evaluating the smooth function.
 
 ### Approximate groups and the trace norm
 

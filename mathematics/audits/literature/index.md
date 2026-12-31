@@ -971,6 +971,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [JW07 unaudited discovery overview](JW07/readme.md#unaudited-discovery-overview) | Powers of sparse symmetric matrices, a cyclic shift with gates and a construction with signed entries. |
 | [Gra20b unaudited discovery overview](Gra20b/readme.md#unaudited-discovery-overview) | Wasserstein distance on the circle and interval, discrepancy of arcs and the Erdős–Turán bound. |
 | [MP12 unaudited discovery overview](MP12/readme.md#unaudited-discovery-overview) | Finite quasi-thin association schemes, separability, Kleinian exceptions and one-point extensions. |
+| [GR16 unaudited discovery overview](GR16/readme.md#unaudited-discovery-overview) | Double cosets of finitely generated subgroups of a free group, profinite closedness and completion of labelled graphs. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Alf71 unaudited discovery overview](Alf71/readme.md#unaudited-discovery-overview) | Compact convex sets, continuous affine functions, Choquet and Bauer simplexes, and Kadison's representation theorem (Theorem II.1.8). |
 | [AS01 unaudited discovery overview](AS01/readme.md#unaudited-discovery-overview) | State spaces of $C^*$- and von Neumann algebras, order-unit/base-norm duality, Kadison representation (Theorem 1.20, Proposition 2.3), and orientations. |
