@@ -165,6 +165,10 @@ The dimension discarded in that test is the dimension of the projection of the k
 [Internal lengths](../claims/Yin_C_A2808_v1.md#statement) count letters in the data group after removal of the left multiplier of a site.
 For [row relations on cyclic cosets](../claims/Yin_C_A2809_v1.md#statement), the support count includes the coordinate and the right coset.
 In [division at a smaller period](../claims/Yin_C_A2812_v1.md#statement), the bounded support is measured before repetition by the geometric sum.
+[Augmented rank drop](../claims/Yin_C_A2815_v1.md#arithmetic-inputs) compares rational and modular ranks of the same augmentation.
+The [excess for a triangular matrix](../claims/Yin_C_A2815_v1.md#triangular-transformations) compares rational ranks before and after removing the off-diagonal blocks.
+A [smooth right module](../claims/Yin_C_A2817_v1.md#statement) for a commensurated cyclic subgroup has a power of its generator fixing each individual vector.
+In the [lift test](../claims/Yin_C_A2821_v1.md#two-modular-dimensions), first take the kernel on finite vectors over the modular group algebra and then apply augmentation.
 
 ### Approximate groups and the trace norm
 

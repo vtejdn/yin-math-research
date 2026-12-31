@@ -2779,6 +2779,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2800](Yin_R_A2800_v1.md) | Independent review of the rank and support requirements in C2811 | [v1](Yin_R_A2800_v1.md) |
 | [Yin_R_A2801](Yin_R_A2801_v1.md) | Independent review of sparse relations at torsion characters in C2812 | [v1](Yin_R_A2801_v1.md) |
 | [Yin_R_A2802](Yin_R_A2802_v1.md) | Independent review of the index and commutator test for transfers in C2813 | [v1](Yin_R_A2802_v1.md) |
+| [Yin_R_A2803](Yin_R_A2803_v1.md) | Independent review of all table primes and the inverse columns in C2814 | [v1](Yin_R_A2803_v1.md) |
+| [Yin_R_A2804](Yin_R_A2804_v1.md) | Independent review of the rank drop and triangular estimates in C2815 | [v1](Yin_R_A2804_v1.md) |
+| [Yin_R_A2805](Yin_R_A2805_v1.md) | Independent review of the splitting of the diagonal filtration in C2816 | [v1](Yin_R_A2805_v1.md) |
+| [Yin_R_A2806](Yin_R_A2806_v1.md) | Independent review of signed transfer and smooth projectivity in C2817 | [v1](Yin_R_A2806_v1.md) |
+| [Yin_R_A2807](Yin_R_A2807_v1.md) | Independent review of the centralizer criterion in C2818 | [v1](Yin_R_A2807_v1.md) |
+| [Yin_R_A2808](Yin_R_A2808_v1.md) | Independent review of the triangular obstruction in products in C2819 | [v1](Yin_R_A2808_v1.md) |
+| [Yin_R_A2809](Yin_R_A2809_v1.md) | Independent review of the stationary coordinate in C2820 | [v1](Yin_R_A2809_v1.md) |
+| [Yin_R_A2810](Yin_R_A2810_v1.md) | Independent review of augmented kernel lifts and auxiliary end blocks in C2821 | [v1](Yin_R_A2810_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -800,7 +800,14 @@ Consider a transfer with a common output difference, bounded total coefficient s
 When a common left division gives a matrix with finite rational inverse, any such placement by scalar combinations of the gate values uses at least a constant times \(P|J|\) sites for \(|J|\) retained inputs.
 Without that division, [C2811](../claims/Yin_C_A2811_v1.md#transfer-of-the-equal-weights) gives a necessary rank in the quotient by short row relations.
 For the blocks satisfying the bounded-index commutator condition in [C2813](../claims/Yin_C_A2813_v1.md#statement), even the rank drop cannot circumvent the site bound.
-These tests leave open arbitrary transfers, and both the individual and the uniform questions for torsion-free groups.
+
+There is a separate obstruction to changing the basis of the whole matrix after adjoining identities.
+For copies of one bounded-order matrix together with a rationally invertible auxiliary block, [C2814](../claims/Yin_C_A2814_v1.md#stable-changes-of-basis) forces the common denominator of the changes and their inverses to be divisible by the prime product \(Q\).
+[C2815](../claims/Yin_C_A2815_v1.md#triangular-transformations) compares the rank drops at augmentation to the additional rank of triangular couplings.
+[C2818](../claims/Yin_C_A2818_v1.md#statement) and [C2819](../claims/Yin_C_A2819_v1.md#statement) rule out this additional rank in the indicated groups, including the original data groups.
+For a [choice preserving one spatial coordinate](../claims/Yin_C_A2820_v1.md#statement), [C2821](../claims/Yin_C_A2821_v1.md#bounds) also treats different bounded blocks with a rationally invertible auxiliary block at either end.
+The denominator condition alone does not control the net regular logarithm of rational changes.
+Both torsion-free questions remain open.
 
 ## Current decision
 
