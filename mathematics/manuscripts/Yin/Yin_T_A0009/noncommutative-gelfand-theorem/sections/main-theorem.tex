@@ -39,7 +39,7 @@ Then
 \]
 If $\beta=0$, then $\varphi(a^*a)=|\varphi(a)|^2$.
 By Lemma~\ref{lem:cstar-probes-basic}, the constant map $\Theta_\varphi$ belongs to $\cG(\cA)$ and satisfies $\Theta_\varphi(e_1 e_1^*)=\varphi$.
-By Lemma~\ref{lem:bloch-pullback}, we have $\Theta_\varphi^\#(\Gamma(a))=\varphi(a)I_2$, and hence
+By Lemma~\ref{lem:bloch-pullback}\textup{(iv)}, we have $\Theta_\varphi^\#(\Gamma(a))=\varphi(a)I_2$, and hence
 \[
  \bigl\|\Theta_\varphi^\#(\Gamma(a))e_1\bigr\|_2^2=|\varphi(a)|^2=\varphi(a^*a).
 \]
@@ -147,7 +147,7 @@ Since $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi^\#(g)=\Phi(b)$ by \eqref
  =\varphi(b^*b)-\bigl\|\Phi(b)e_1\bigr\|_2^2
  =0.
 \]
-Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, testing $\Delta(b+\lambda a^*)\ge 0$ on $e_1$ for every $\lambda\in\C$ gives
+Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, the positivity of $\Delta(b+\lambda a^*)$ gives that for every $\lambda\in\C$,
 \[
  0\le e_1^*\Delta(b+\lambda a^*)e_1
  =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|\lambda|^2 e_1^*\Delta(a^*)e_1.
@@ -170,7 +170,7 @@ Using Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and the orthonor
  &=\bigl(e_1^*\Theta_\Phi^\#(f)e_1\bigr)\bigl(e_1^*\Theta_\Phi^\#(g)e_1\bigr)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr)\\
  &=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr).
 \end{align*}
-The last equality uses $e_1^*\Theta_\Phi^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta_\Phi^\#(g)e_1=g(\varphi)$.
+The last equality uses $e_1^*\Theta_\Phi^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta_\Phi^\#(g)e_1=g(\varphi)$ from \eqref{eq:rank-one-pullback}.
 This proves \eqref{eq:single-map-product}.
 \end{proof}
 

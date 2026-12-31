@@ -59,24 +59,36 @@ Every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$ determine a unique matrix $
  f\bigl(\Theta(\rho)\bigr)=\Tr_2\bigl(\rho\,\Theta^\#(f)\bigr)
  \qquad(\rho\in B^3).
 \end{equation}
-For each fixed $\Theta\in\Aff(B^3,K)$, the map $f\mapsto\Theta^\#(f)$ is complex-linear with $\Theta^\#(1)=I_2$, $\Theta^\#(\overline{f})=\Theta^\#(f)^*$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$.
-Moreover, $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$, and for every $U\in U(2)$ the map $\Theta_U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$) belongs to $\Aff(B^3,K)$ and satisfies $\Theta_U^\#(f)=U^*\Theta^\#(f)U$.
+Moreover:
+\begin{enumerate}
+\item for each $\Theta\in\Aff(B^3,K)$, the map $f\mapsto\Theta^\#(f)$ on $\Aff(K)$ is complex-linear with $\Theta^\#(1)=I_2$ and $\Theta^\#(\overline{f})=\Theta^\#(f)^*$;
+\item for every $\Theta\in\Aff(B^3,K)$, $f\in\Aff(K)$, and unit vector $u\in\C^2$, the rank-one projection $uu^*$ belongs to $B^3$ and satisfies
+\begin{equation}\label{eq:rank-one-pullback}
+ u^*\Theta^\#(f)u=f\bigl(\Theta(uu^*)\bigr);
+\end{equation}
+\item for every $\Theta\in\Aff(B^3,K)$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$;
+\item $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$ and $f\in\Aff(K)$;
+\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, the map $\Theta_U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$) belongs to $\Aff(B^3,K)$ and satisfies $\Theta_U^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
+\end{enumerate}
 \end{lemma}
 
 \begin{proof}
 Applying Lemma~\ref{lem:bloch-affine-representation} to the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields the unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
-Uniqueness in \eqref{eq:matrix-pullback} directly gives complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$, $\Theta^\#(\overline{f})=\Theta^\#(f)^*$, and $\Theta_x^\#(f)=f(x)I_2$.
 
-To verify the norm bounds, let $h\in\Aff_{\R}(K)$.
-Then $\Theta^\#(h)$ is Hermitian.
-For every unit vector $u\in\C^2$, the rank-one projection $uu^*$ belongs to $B^3$ and satisfies
+(i) Complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$ and $\Theta^\#(\overline{f})=\Theta^\#(f)^*$ follows directly from uniqueness in \eqref{eq:matrix-pullback}.
+
+(ii) For every unit vector $u\in\C^2$, we have $uu^*\in M_2(\C)_+$ and $\Tr_2(uu^*)=\|u\|_2^2=1$, so $uu^*\in B^3$.
+Applying \eqref{eq:matrix-pullback} to $\rho=uu^*$ gives
 \[
- u^*\Theta^\#(h)u=\Tr_2\bigl(uu^*\Theta^\#(h)\bigr)=h\bigl(\Theta(uu^*)\bigr).
+ u^*\Theta^\#(f)u=\Tr_2\bigl(uu^*\Theta^\#(f)\bigr)=f\bigl(\Theta(uu^*)\bigr).
 \]
-Hence
+
+(iii) Let $h\in\Aff_{\R}(K)$.
+By~(i), $\Theta^\#(h)$ is Hermitian, so \eqref{eq:rank-one-pullback} yields
 \[
  \|\Theta^\#(h)\|
  =\max_{\|u\|_2=1}\bigl|u^*\Theta^\#(h)u\bigr|
+ =\max_{\|u\|_2=1}\bigl|h\bigl(\Theta(uu^*)\bigr)\bigr|
  \le\|h\|_\infty.
 \]
 For an arbitrary $f\in\Aff(K)$, write $f=h_1+\mathrm{i}h_2$ with $h_1:=\frac{1}{2}(f+\overline{f})\in\Aff_{\R}(K)$ and $h_2:=\frac{1}{2\mathrm{i}}(f-\overline{f})\in\Aff_{\R}(K)$.
@@ -87,7 +99,10 @@ Then $\|h_1\|_\infty,\|h_2\|_\infty\le\|f\|_\infty$, and therefore
  \le 2\|f\|_\infty.
 \]
 
-Finally, let $U\in U(2)$ and $\rho=M^*M\in B^3$ with $M\in M_2(\C)$.
+(iv) For any $x\in K$, $f\in\Aff(K)$, and $\rho\in B^3$, we have $\Tr_2(\rho\,f(x)I_2)=f(x)=f(\Theta_x(\rho))$.
+Uniqueness in \eqref{eq:matrix-pullback} gives $\Theta_x^\#(f)=f(x)I_2$.
+
+(v) Let $U\in U(2)$ and $\rho=M^*M\in B^3$ with $M\in M_2(\C)$.
 We have $U\rho U^*=(MU^*)^*(MU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$.
 Thus $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$, so $\Theta_U\in\Aff(B^3,K)$.
 For every $\rho\in B^3$,
@@ -127,7 +142,7 @@ We also set
 \end{equation}
 \end{definition}
 
-Note that by Lemma~\ref{lem:bloch-pullback}, for every $x\in K$ the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, while $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ ensures that \eqref{eq:probe-norm}--\eqref{eq:polarized-product} are finite.
+Note that for every $x\in K$ the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, while $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ (Lemma~\ref{lem:bloch-pullback}\textup{(iii)}) ensures that \eqref{eq:probe-norm}--\eqref{eq:polarized-product} are finite.
 The next proposition establishes the basic norm and algebraic identities for $\|\cdot\|_{\cG}$, $\cQ_{\cG}$, and $\star$.
 
 \begin{proposition}\label{prop:probe-norm-and-envelope}
@@ -165,8 +180,8 @@ holds.
 
 \begin{proof}
 (i) Let $f\in\Aff(K)$ and $h\in\Aff_{\R}(K)$.
-By Lemma~\ref{lem:bloch-pullback}, we have $\|\Theta^\#(h)\|\le\|h\|_\infty$ and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for every $\Theta\in\cG$.
-On the other hand, evaluating at the constant maps $\Theta_x\in\cG$ gives
+By Lemma~\ref{lem:bloch-pullback}\textup{(iii)}, we have $\|\Theta^\#(h)\|\le\|h\|_\infty$ and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for every $\Theta\in\cG$.
+On the other hand, evaluating at the constant maps $\Theta_x\in\cG$ and using Lemma~\ref{lem:bloch-pullback}\textup{(iv)} gives
 \[
  \|f\|_{\cG}
  \ge\sup_{x\in K}\|\Theta_x^\#(f)\|
@@ -174,14 +189,14 @@ On the other hand, evaluating at the constant maps $\Theta_x\in\cG$ gives
  =\|f\|_\infty.
 \]
 This establishes the inequalities in \eqref{eq:probe-norm-bounds} and the equality $\|h\|_{\cG}=\|h\|_\infty$.
-The equalities $\|\overline{f}\|_{\cG}=\|f\|_{\cG}$ and $\|1\|_{\cG}=1$ follow directly from Lemma~\ref{lem:bloch-pullback}.
+The equalities $\|\overline{f}\|_{\cG}=\|f\|_{\cG}$ and $\|1\|_{\cG}=1$ follow directly from Lemma~\ref{lem:bloch-pullback}\textup{(i)}.
 Since $\Aff(K)$ is a closed subspace of $(C(K),\|\cdot\|_\infty)$, equivalence of $\|\cdot\|_{\cG}$ and $\|\cdot\|_\infty$ implies that $(\Aff(K),\|\cdot\|_{\cG})$ is a Banach space.
 For every $x\in K$, testing $\Theta_x$ in \eqref{eq:explicit-envelope} gives $\cQ_{\cG}(f)(x)\ge\|\Theta_x^\#(f)e_1\|_2^2=|f(x)|^2$.
 Conversely, $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$, so $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
 
 (ii) Fix $f\in\Aff(K)$ and $x\in K$.
 Let $\Theta\in\cG$ satisfy $\Theta(e_1 e_1^*)=x$.
-By \eqref{eq:matrix-pullback}, we have $e_1^*\Theta^\#(f)e_1=\Tr_2(e_1 e_1^*\Theta^\#(f))=f(x)$, and thus
+By \eqref{eq:rank-one-pullback}, we have $e_1^*\Theta^\#(f)e_1=f(x)$, and thus
 \[
  \Theta^\#(f)e_1=\begin{pmatrix}f(x)\\ e_2^*\Theta^\#(f)e_1\end{pmatrix}.
 \]
@@ -194,7 +209,7 @@ For the second equality, taking $u=e_1$ yields
 For the reverse inequality, let $\Theta\in\cG$ and let $u=\binom{u_1}{u_2}\in\C^2$ be a unit vector with $\Theta(uu^*)=x$.
 Set $U:=\bigl(\begin{smallmatrix}u_1&-\overline{u}_2\\u_2&\overline{u}_1\end{smallmatrix}\bigr)\in U(2)$, so that $Ue_1=u$.
 By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(e_1 e_1^*)=\Theta(uu^*)=x$.
-Using Lemma~\ref{lem:bloch-pullback}, we obtain
+Using Lemma~\ref{lem:bloch-pullback}\textup{(v)}, we obtain
 \[
  \bigl\|\Theta^\#(f)u\bigr\|_2^2
  =\bigl\|U^*\Theta^\#(f)Ue_1\bigr\|_2^2
@@ -284,7 +299,7 @@ Choose $\omega\in\C$ with $|\omega|=1$ such that
 \]
 and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
 By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(\rho_3^+)=\Theta(Ue_1 e_1^*U^*)=\Theta(\rho_3^+)=x$.
-By Lemma~\ref{lem:bloch-pullback},
+By Lemma~\ref{lem:bloch-pullback}\textup{(v)},
 \[
  r_1(\Theta_U)+\mathrm{i}r_2(\Theta_U)
  =e_2^*\Theta_U^\#(h)e_1
@@ -295,14 +310,14 @@ Thus $r_2(\Theta_U)=0$ and $r_1(\Theta_U)^2=r_1(\Theta)^2+r_2(\Theta)^2$.
 Taking suprema in \eqref{eq:scalar-envelope-formula} yields \eqref{eq:real-envelope-chord}.
 
 (ii) Let $h\in\cU_{\cG}(f)$ and $x\in K$.
-For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, testing $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ on $e_1$ gives
+For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, testing $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ on $e_1$ and applying \eqref{eq:rank-one-pullback} gives
 \[
  h(x)=e_1^*\Theta^\#(h)e_1\ge\bigl\|\Theta^\#(f)e_1\bigr\|_2^2.
 \]
 Taking the supremum over all such $\Theta$ yields $h(x)\ge\cQ_{\cG}(f)(x)$.
 
 Conversely, let $\Theta\in\cG$ and let $u\in\C^2$ be a unit vector.
-By \eqref{eq:matrix-pullback} and \eqref{eq:envelope-equivalences}, we have
+By \eqref{eq:rank-one-pullback} and \eqref{eq:envelope-equivalences}, we have
 \[
  u^*\bigl(\Theta^\#(\cQ_{\cG}(f))-\Theta^\#(f)^*\Theta^\#(f)\bigr)u
  =\cQ_{\cG}(f)\bigl(\Theta(uu^*)\bigr)-\bigl\|\Theta^\#(f)u\bigr\|_2^2\ge 0.
