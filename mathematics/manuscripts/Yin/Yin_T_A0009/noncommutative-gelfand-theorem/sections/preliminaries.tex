@@ -1,16 +1,13 @@
 % Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2, Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clauses 1 and 3).
 \section{Preliminaries}\label{sec:preliminaries}
 
-We first review compact convex spaces, Bloch-ball matrix pullbacks, and the norms, maps $\cQ_{\cG}$, and products induced by unitarily invariant families of continuous affine maps from $B^3$.
-We then specialize to the state space of a unital $C^*$-algebra, establishing basic properties of unital $2$-positive maps and recalling Kadison's affine function representation together with Choi's $2$-positive operator Schwarz inequality.
-
 \subsection{Compact convex spaces and Bloch-ball pullbacks}\label{subsec:compact-convex-bloch}
 
-Throughout, we write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{M^*M\mid M\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
-For $M,N\in M_2(\C)_{\mathrm{sa}}$, we write $M\le N$ (or $N\ge M$) when $N-M\in M_2(\C)_+$.
+Throughout, we write $\Tr_2$ for the unnormalized trace on matrices $M_2(\C)$, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{M^*M\mid M\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
+For $M,N\in M_2(\C)_{\mathrm{sa}}$, we write $M\le N$ when $N-M\in M_2(\C)_+$.
 We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonormal basis of $\C^2$, and equip $M_2(\C)$ with the operator norm $\|\cdot\|$ induced by the Euclidean norm $\|\cdot\|_2$ on $\C^2$.
 
-Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $x_1,x_2\in K$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
+Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=tx_1+(1-t)x_2$ with $x_1,x_2\in K$ and $t\in(0,1)$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
 A map $f$ from $K$ into a convex subset of a real or complex vector space is \emph{affine} if $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$.
 
 \begin{definition}\label{def:compact-convex-bloch}
