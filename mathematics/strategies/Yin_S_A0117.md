@@ -85,8 +85,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2911](../claims/Yin_C_A2911_v1.md#decision-reviewed-band-twists) excludes the span of the band, its conjugate and the unit even with all original generators and in overgroups retracting onto the group.
    [C2912](../claims/Yin_C_A2912_v1.md#decision-reviewed-assembly-twists) separates the two band classes even modulo the rational assembly image for countable torsion-free retract cases.
    On direct powers the same twists exclude products with arbitrary other classes and diagonal sets of size at most \(n\), but the alternating sum on \(2n+1\) or more coordinates passes the test.
-   Test whether a vanishing in an overgroup can be realized by identifying diagonal embeddings, keeping the assembly contribution and the constant term separate.
-   A germ of trace one half leaves equality in \(K_0\) undecided.
+   [C2913](../claims/Yin_C_A2913_v1.md#decision-reviewed-characteristic-two) reduces the gap question to compatibility of additive maps to \(\mathbb F_2\) preserved by all embeddings and conjugation.
+   They must reduce the trace on the assembly image modulo two, and one can also require external multiplicativity if the field is allowed to vary.
+   With arbitrary overgroups the alternating construction reduces to a single copy and all scalar two-cocycles may restrict trivially.
+   Pause changes of the number of copies and of the scalar twist alone.
+   Test whether an odd-trace assembly class can be made a sum of the terms in C2913 condition 4, or construct compatible values through the actual group-algebra relations.
    A continuous spectral projection alone supplies neither the rational half projection required by [C491](../claims/Yin_C_A0491_v1.md#statement) nor the finite square root in C2532 v2.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
    For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.

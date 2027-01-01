@@ -1056,6 +1056,11 @@ For countable torsion-free groups retracting onto a direct power, it excludes ev
 On \(2n+1\) coordinates the alternating sum in (3) passes every one of these simultaneous trace tests for the conjugate sum.
 On more coordinates its own germ is constant \(1/2\).
 The equality of stable classes remains open.
+[C2913](../claims/Yin_C_A2913_v1.md#decision-reviewed-characteristic-two) makes absence of the integral skew-adjoint gap over torsion-free groups equivalent to solvability of every finite subsystem of (2) and additivity over \(\mathbb F_2\).
+A solution assigns one to every unit class and is invariant under group embeddings and conjugation.
+Its value on any ordinary assembly class is the trace modulo two, since (6) reduces that class integrally to its trace on enough diagonal copies.
+When arbitrary torsion-free overgroups are allowed, killing the difference from the unit for any one of the alternating candidates is equivalent to killing it for the original single copy.
+This existence problem and the compatibility equations remain open.
 
 ## Integral comparisons without a support bound
 
