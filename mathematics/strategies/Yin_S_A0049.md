@@ -127,7 +127,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    The change of the regularization bounds the second-order term even at equality.
    [C2926](../claims/Yin_C_A2926_v1.md#decision-reviewed-integer-vector) gives a prescribed integer vector and a positive scalar recursion using the entries of the powers and one free translation.
    Test whether the real squared coefficient sums in that recursion can be controlled by the individual label actions and where finite-place comparisons lose this control.
-   For the column estimate determine the effect of exponential multiplicities on the singular values retained.
+   [C2932](../claims/Yin_C_A2932_v1.md#decision-reviewed-exponential-copies) computes the error and quantile rates for exponential multiplicities in the independent construction.
+   The zero drift lamp gives positive error rates for every fixed positive replication exponent.
+   Test whether one can detect the Brown radius on a single positive coefficient at prescribed length and shift degree, using its typical spectral value.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.
