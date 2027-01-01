@@ -1051,6 +1051,11 @@ This concerns the specified entry algebra and leaves the full original group ope
 The lifted band and its conjugate have trace germs \(D^{-1}(1+qs)^{2n+1}\) and \(D^{-1}(1-qs)^{2n+1}\), respectively.
 Their two classes and the unit are linearly independent even in any overgroup admitting a group retraction.
 This excludes their integral span as a source of \(x\) in \([1]=x+\bar x\), despite the matching ordinary trace for \(D/2\) copies of the band.
+[C2912](../claims/Yin_C_A2912_v1.md#decision-reviewed-assembly-twists) bounds the separate degrees of the twisted trace on the ordinary assembly image using nilpotence of the cocycle classes.
+For countable torsion-free groups retracting onto a direct power, it excludes even an odd multiple of a solution in the span of the assembly image, products with a single band or conjugate factor and arbitrary remaining class, and diagonal copies on at most \(n\) coordinates.
+On \(2n+1\) coordinates the alternating sum in (3) passes every one of these simultaneous trace tests for the conjugate sum.
+On more coordinates its own germ is constant \(1/2\).
+The equality of stable classes remains open.
 
 ## Integral comparisons without a support bound
 

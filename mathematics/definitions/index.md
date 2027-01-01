@@ -708,6 +708,7 @@ The [finite orbit category](../audits/literature/BLR08/Yin_U001.md#finite-orbit-
 The [integral exact sequence](../claims/Yin_C_A2909_v1.md#the-exact-sequence) specifies the degrees and the generator of \(KO_1(\mathbb R)\) used in the test.
 [C2910](../claims/Yin_C_A2910_v1.md#algebras-and-actions) specifies the reduced crossed product of a free product by a group permuting its factors, with conjugation and compatible characters.
 [C2911](../claims/Yin_C_A2911_v1.md#simultaneous-pullbacks-and-the-trace-at-the-identity) fixes the cocycle, right translations and germ of the summed trace for several simultaneous twists.
+[C2912](../claims/Yin_C_A2912_v1.md#a-multiplicative-trace-with-values-in-ordinary-k-theory) gives the coefficient trace in ordinary \(K\)-theory over a finite complex and its behavior under external products.
 
 ### Sections in the crossed product and the projective trace lattice
 
