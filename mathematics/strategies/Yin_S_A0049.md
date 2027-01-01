@@ -108,6 +108,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2934](../claims/Yin_C_A2934_v1.md#decision-reviewed-tree-volumes) shows that the two absolute log volumes per unit must both diverge already on a fixed free group input, for arbitrary integral combinations approximating the range at bounded relative cost.
    [C2951](../claims/Yin_C_A2951_v1.md#decision-reviewed-relative-index) recovers the original loss up to a bounded term from the error in comparing a join to one summand under transport by a finite approximate action with small rank errors.
    A sharp index estimate forces such rank control at small relative lattice cost.
+   [C2957](../claims/Yin_C_A2957_v1.md#decision-reviewed-cubic-gaps) retains the full questions with a norm gap for every pair of translates, in both orientations, even with arbitrary finite inverse moments in the injective test.
+   [C2958](../claims/Yin_C_A2958_v1.md#decision-reviewed-all-elements) rules out subpower bounds in the size on the error in C2951 even at fixed gaps and fixed group.
+   A bound using these conditions needs genuine size dependence or additional control on the original input.
    [C2952](../claims/Yin_C_A2952_v1.md#decision-reviewed-separate-selections) permits exact limiting joint volumes on separate subspaces for the free auxiliary action in C2919, even with the output projection condition.
    Requiring small angles for the individual columns at the same time fails already for finitely many relative tests.
    Test whether different finite actions with large relative lattice indices can recover the two volumes and leave a bounded error after accounting for the indices.

@@ -194,6 +194,13 @@ On arbitrary finite sets of individual columns all normalized inverse moments of
 These moment bounds may depend on the input.
 Allowing torsion, a single evaluation still has infinite loss.
 
+[C2958](../claims/Yin_C_A2958_v1.md#decision-reviewed-all-elements) fixes a finitely presented torsion-free group before prescribing any decreasing nonnegative integrable function.
+At growing sizes there are boundedly invertible cubic biadjacencies \(Y\) with both uniform gaps and the integral finite-column tests.
+After rescaling, the positive and negative logarithms of singular values of \(YsY^{-1}\) both approach the prescribed list in \(L^1\), uniformly over all \(s\ne e\).
+The same holds with \(Y^*\) in place of \(Y\).
+For a nonzero list the loss per column and the limiting error of C2951 grow at least as a positive power of the size.
+One can also take girth at least logarithmic in the size with bounds using that girth.
+
 [C2931](../claims/Yin_C_A2931_v1.md#decision-reviewed-proper-actions) gives one signed template for two groups on the same alphabet, with nonnegative logarithm on the torsion-free side and divergent logarithm on the side with an involution.
 For every proper subset of the letters there is an integral isomorphism on finite vectors and a separate unitary intertwining the full matrices, their adjoints, the layer projections and the right translations from that subset.
 Both maps can depend on the subset.
