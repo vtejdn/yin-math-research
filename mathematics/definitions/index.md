@@ -221,6 +221,9 @@ The [tests in C2952](../claims/Yin_C_A2952_v1.md#testing-individual-columns) com
 For [a list of lattice images](../claims/Yin_C_A2959_v1.md#commuting-lists), the relative index uses the sum of all the images, including the original lattice.
 The [normalized width in C2960](../claims/Yin_C_A2960_v1.md#lattices-on-the-full-product) is the expected support function on independent signed coordinates divided by the number of factors.
 The [denominator group in C2962](../claims/Yin_C_A2962_v1.md#arithmetic-of-one-orthogonal) is the image of the integer lattice modulo that lattice under a rational orthogonal.
+The [order in C2966](../claims/Yin_C_A2966_v1.md#a-finite-table-and-the-order-seen-by-ordinary-matrices) tests which powers of a label approach the identity for every sequence satisfying a finite multiplication table in normalized Hilbert–Schmidt distance.
+The [two differences in C2966](../claims/Yin_C_A2966_v1.md#the-two-differences) subtract the contribution of the two constant paths from that of the binary cube.
+[C2967](../claims/Yin_C_A2967_v1.md#a-bound-for-the-difference-after-subtraction) uses this order for a spectral pairing and [C2968](../claims/Yin_C_A2968_v1.md#optimal-error-at-a-prescribed-spectral-ratio) for the optimal error at a prescribed spectral ratio.
 
 ### Approximate groups and the trace norm
 

@@ -273,6 +273,21 @@ The finite matrix comparison uses only the original relators and is uniform in t
 For individual finiteness the sequence suffices for finitely presented groups, while the result for arbitrary torsion-free groups uses the marked limits.
 The proof of uniformity uses a single divergent witness from failure of integer ranks only in the finitely presented case.
 
+## The effect of subtracting the constant tensor paths
+
+[C2966](../claims/Yin_C_A2966_v1.md#decision-reviewed-two-subtractions) subtracts the two constant paths from the full binary cube in both the lattice cost and the ordinary log volume.
+With direct copies the index difference can tend to zero while retaining the ordinary comparison at any fixed spectral precision.
+Let \(q\) be the least positive power of the distinguished label forced to approach the identity by the finite multiplication tests in normalized Hilbert–Schmidt norm, or \(\infty\) if no such power exists.
+For \(q=1\) every comparison retains the full limiting error of C2951.
+Adding the tests of C2964 can ensure this case, and the value for the original table in C2951 remains open.
+
+For \(q\ne1\), [C2967](../claims/Yin_C_A2967_v1.md#decision-reviewed-spectral-pairing) matches the scalar gain to within \((\log(4/3))/4\) asymptotically even with vanishing difference of log indices.
+The error can tend to zero for even or infinite order, and for all \(q\ne1\) after adding one scalar block of the original size.
+[C2968](../claims/Yin_C_A2968_v1.md#decision-reviewed-sharp-orders) gives the optimal worst error at each prescribed spectral ratio.
+Without that ratio bound it is unbounded at order one and equals \(-\frac12\log\cos(\pi/(2q))\) at each finite odd order greater than one.
+Integral scalars on one group per table suffice for sharpness, with torsion-freeness preserved.
+These comparisons alone do not control the original regular logarithm.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

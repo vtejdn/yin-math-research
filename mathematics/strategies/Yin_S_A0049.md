@@ -114,9 +114,12 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2952](../claims/Yin_C_A2952_v1.md#decision-reviewed-separate-selections) permits exact limiting joint volumes on separate subspaces for the free auxiliary action in C2919, even with the output projection condition.
    Requiring small angles for the individual columns at the same time fails already for finitely many relative tests.
    [C2961](../claims/Yin_C_A2961_v1.md#decision-reviewed-shared-paths) rules out avoiding that loss by using any family of shared binary choices in tensor products at sublogarithmic index cost.
-   Test a difference between two such costs when both individual indices are large, retaining the relative volume of the same two choices at the real place.
-   [C2964](../claims/Yin_C_A2964_v1.md#decision-reviewed-universal-matrix-tests) supplies a fixed torsion-free presentation whose relators force ordinary unitary approximations to approach the identity at every scale controlled by C2963.
-   Distinguish testing a prescribed multiplication table from enlarging it by the relator tests of this presentation.
+   [C2966](../claims/Yin_C_A2966_v1.md#decision-reviewed-two-subtractions) subtracts the contribution of the two constant paths in both comparisons.
+   If a finite table forces one label to the identity in normalized Hilbert–Schmidt distance, the full limiting error remains.
+   Enlarging the table using [C2964](../claims/Yin_C_A2964_v1.md#decision-reviewed-universal-matrix-tests) ensures this property.
+   Otherwise [C2967](../claims/Yin_C_A2967_v1.md#decision-reviewed-spectral-pairing) allows a bounded error even for divergent loss, and [C2968](../claims/Yin_C_A2968_v1.md#decision-reviewed-sharp-orders) gives the sharp constant.
+   Set aside a bound from this subtraction alone.
+   Test simultaneous comparisons at distinct weights of the two summands, with the same input word, transport and assignment for all weights.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
