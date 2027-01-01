@@ -215,6 +215,9 @@ The [single-column price](../claims/Yin_C_A2880_v1.md#a-single-coefficient-at-tw
 The [comparison of translated minors](../claims/Yin_C_A2881_v1.md#arithmetic-data-of-two-words) uses the same site labels for both arrays and measures the valuation of the ratio minus one for nonzero pairs.
 Two [matched words](../claims/Yin_C_A2885_v1.md#statement) have common zero patterns, valuations and relative unit residues for the prescribed tests at each chosen prime.
 The [clearing exponent](../claims/Yin_C_A2886_v1.md#statement) is the least nonnegative integer \(D\) for which multiplication by \(2^D\) makes the whole word integral.
+The [relative index in C2951](../claims/Yin_C_A2951_v1.md#two-ordinary-lattices) is the index of the second lattice in the sum of the two, allowing infinity.
+The [relative Gram volume](../claims/Yin_C_A2951_v1.md#comparing-the-volumes) subtracts the first half log determinant per column from that of the sum.
+The [tests in C2952](../claims/Yin_C_A2952_v1.md#testing-individual-columns) compare two such volumes with the same total weight while measuring paired angles on each array.
 
 ### Approximate groups and the trace norm
 

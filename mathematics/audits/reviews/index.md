@@ -2916,6 +2916,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2938](Yin_R_A2938_v1.md) | Periodic automorphisms and the scaled Gram identity | [v1](Yin_R_A2938_v1.md) |
 | [Yin_R_A2939](Yin_R_A2939_v1.md) | Conditional spectral counts after splitting one row | [v1](Yin_R_A2939_v1.md) |
 | [Yin_R_A2940](Yin_R_A2940_v1.md) | Generator detection from a separated row of a minimal failure | [v1](Yin_R_A2940_v1.md) |
+| [Yin_R_A2941](Yin_R_A2941_v1.md) | Relative lattice indices and the limiting volume difference in C2951 | [v1](Yin_R_A2941_v1.md) |
+| [Yin_R_A2942](Yin_R_A2942_v1.md) | Separate input spaces and the obstruction from individual angles | [v1](Yin_R_A2942_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -192,6 +192,17 @@ On these products an output test missing only a fraction \(\delta\) of the range
 With arbitrary integral combinations at bounded rank per unit, both absolute log volumes per unit diverge at least as \(\log(1/\delta)\).
 This leaves the difference of the two log volumes to control.
 
+[C2951](../claims/Yin_C_A2951_v1.md#decision-reviewed-relative-index) compares a sum of two Gram matrices to its first summand, both in the regular trace and on two finite input spaces.
+The spaces are transported at one element of a fixed torsion-free group, using a finite approximate action on the column indices.
+Small normalized rank errors follow if the total log index of the lattice sums per column is \(o(\log(1/\epsilon))\) as the normalized Hilbert–Schmidt errors tend to zero through positive values \(\epsilon\).
+Under this rank condition, the difference between the two relative volumes converges to the omitted logarithmic loss per column plus the log volume of an averaged Gram matrix with the kernels filled.
+A block shear keeps that last term bounded in terms of the original budgets and makes bounds on the difference equivalent to the two original assertions.
+
+[C2952](../claims/Yin_C_A2952_v1.md#decision-reviewed-separate-selections) uses separate input spaces with a permutation action of the auxiliary free group in C2919.
+They recover all joint moments and all finite sums of Gram matrices in log volume at fixed precision, while meeting the output subspace test.
+For every nonzero input a finite set of relative volumes already prevents adding vanishing mean squared sines for paired individual columns.
+The obstruction is uniform over the precisions when the log volume of the mean stays bounded below.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

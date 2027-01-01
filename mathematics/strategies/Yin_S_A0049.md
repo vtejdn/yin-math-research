@@ -106,9 +106,13 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    Set aside methods requiring a uniform additive error for those three on the same input subspace.
    [C2933](../claims/Yin_C_A2933_v1.md#decision-reviewed-output-volume) uses a second orthogonal word on the output and an angle condition to express the original loss as a limit of infima of relative volumes, including for singular inputs.
    [C2934](../claims/Yin_C_A2934_v1.md#decision-reviewed-tree-volumes) shows that the two absolute log volumes per unit must both diverge already on a fixed free group input, for arbitrary integral combinations approximating the range at bounded relative cost.
-   Seek cancellation between the two volumes using the paired output condition.
+   [C2951](../claims/Yin_C_A2951_v1.md#decision-reviewed-relative-index) recovers the original loss up to a bounded term from the error in comparing a join to one summand under transport by a finite approximate action with small rank errors.
+   A sharp index estimate forces such rank control at small relative lattice cost.
+   [C2952](../claims/Yin_C_A2952_v1.md#decision-reviewed-separate-selections) permits exact limiting joint volumes on separate subspaces for the free auxiliary action in C2919, even with the output projection condition.
+   Requiring small angles for the individual columns at the same time fails already for finitely many relative tests.
+   Test whether different finite actions with large relative lattice indices can recover the two volumes and leave a bounded error after accounting for the indices.
+   Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
-   Test whether a bound using only the volume of a join relative to one summand controls the original loss, keeping the three-translate deficit as a check.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
    For the tree lift, low priorities cost nothing in this difference.
    Contributions at large distances require at least linearly many conditioning carries even with all earlier residues supplied.
