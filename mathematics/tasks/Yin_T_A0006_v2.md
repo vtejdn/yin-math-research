@@ -99,6 +99,14 @@ With \(m<E(B)\) these moments grow at least as \(\exp(cn/\log(n+2))\) eventually
 In the independent-copy version a fixed positive exponent \(p\) in the exponential growth test for every row order requires a finite negative moment of order \(2p\).
 The torsion-free scalar of [C1849](../claims/Yin_C_A1849_v1.md#decision-reviewed-uniform-lamp) at zero drift has logarithm zero and fails every such fixed-order test.
 
+[C2924](../claims/Yin_C_A2924_v1.md#decision-reviewed-windows) gives a sharp condition for increasing these orders in the independent construction with all row permutations.
+For a family already satisfying the lower bound, a common order larger than \(1/\log n\) by a factor tending to infinity in the class there exists precisely when
+\[
+ t\sup_B \mathrm t \mathbf 1_{(0,e^{-t}]}(B^*B)\longrightarrow0.
+\]
+Every single input of finite omitted logarithm admits such a factor.
+The same existence criterion holds for the original construction, though the admissible orders can differ by a factor of \(k\).
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
