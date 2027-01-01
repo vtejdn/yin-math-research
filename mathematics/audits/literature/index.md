@@ -1008,3 +1008,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ope26e unaudited discovery overview](Ope26e/readme.md#unaudited-discovery-overview) | Torsion-free projection problem, voltage covers, central product, isolated band and free scalar compression. |
 | [Ope26ak unaudited discovery overview](Ope26ak/readme.md#unaudited-discovery-overview) | Reduced assembly kernel, integral torus detector, Heisenberg cover and cancellation of a rank-zero Bott class. |
 | [BHS18 unaudited discovery overview](BHS18/readme.md#unaudited-discovery-overview) | Gauss congruences, rational functions, Laurent series and the univariate logarithmic derivative criterion. |
+| [KRS11 unaudited discovery overview](KRS11/readme.md#unaudited-discovery-overview) | Conical singularities, hyperbolic density and the sharp derivative bound for maps omitting zero and one. |
+| [Ber21b unaudited discovery overview](Ber21b/readme.md#unaudited-discovery-overview) | Universal Weierstrass preparation, restricted power series and roots in a circle. |
+| [CDT25 unaudited discovery overview](CDT25/readme.md#unaudited-discovery-overview) | Integral expansions in a formal parameter, analytic uniformization and the arithmetic holonomicity bound. |
+| [CDT25b unaudited discovery overview](CDT25b/readme.md#unaudited-discovery-overview) | Quantitative arithmetic holonomy, local analytic maps and denominator growth. |
