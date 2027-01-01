@@ -204,6 +204,7 @@ The [weighted lift probabilities](../claims/Yin_C_A2879_v1.md#statement) are pro
 The [single-column price](../claims/Yin_C_A2880_v1.md#a-single-coefficient-at-two-sites) is \(\log(\|q\|_p/\|q\|_2)\) for the full list of coefficients, with \(p=u/(1+u/2)\) at scale \(u>0\).
 The [comparison of translated minors](../claims/Yin_C_A2881_v1.md#arithmetic-data-of-two-words) uses the same site labels for both arrays and measures the valuation of the ratio minus one for nonzero pairs.
 Two [matched words](../claims/Yin_C_A2885_v1.md#statement) have common zero patterns, valuations and relative unit residues for the prescribed tests at each chosen prime.
+The [clearing exponent](../claims/Yin_C_A2886_v1.md#statement) is the least nonnegative integer \(D\) for which multiplication by \(2^D\) makes the whole word integral.
 
 ### Approximate groups and the trace norm
 

@@ -121,8 +121,10 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    The same input admits two such words whose real means separate without bound along a family of increasing sizes.
    [C2885](../claims/Yin_C_A2885_v1.md#decision-reviewed-oscillation) shows that matching these data at fixed input and multiplicity leaves the entire range of the mean of a concave function of the column energies.
    The corrected range over all multiplicities recovers the original logarithm.
-   Set aside improvements to this range based only on the common data.
-   Revisit when the estimate uses real sizes, genuinely simultaneous control of all primes or orders adapted to the resulting denominator.
+   [C2886](../claims/Yin_C_A2886_v1.md#decision-reviewed-precision) retains the full range even with $o(D)$ relative digits at two through every prescribed order $D^{o(1)}$, where $2^D$ is the final clearing power.
+   At order one, $D+2$ such digits recover the real matrix by integer lifting.
+   Set aside improvements to this range based only on the data in the first regime.
+   Revisit when the estimate uses real sizes, genuinely simultaneous control of all primes, growing precision at odd primes or higher orders tied to the final denominator.
 
 ## Evidence Pointers
 

@@ -791,6 +791,11 @@ Here \(s>0\), also allowing \(s=0\) for injective inputs.
 Even requiring both words to approach the same maximal mean logarithmic norm ratio at the given scale preserves this difference.
 Thus estimating what remains undetermined by those finite-place data already requires bounding the original loss, with the kernel term retained as in C2885 (2).
 
+[C2886](../claims/Yin_C_A2886_v1.md#decision-reviewed-precision) permits the precision and order at two to depend on the final denominator.
+If \(2^D\) is the least clearing power, the same full oscillation remains for \(h(D)=o(D)\) relative digits through orders \(j(D)\) satisfying \(\log(1+j(D))=o(\log D)\).
+If signs can be chosen separately for the extra comparisons at growing orders, one may take \(j(D)+h(D)=o(D)\).
+At order one, \(D+2\) relative digits at two with no sign changes on the entries determine the actual word matrix.
+
 ### Scalars with identity coefficient three
 
 [C2866](../claims/Yin_C_A2866_v1.md#statement) characterizes signed trinomial squares in the positive injective class with identity coefficient three and other coefficients in \(\{0,\pm1\}\).
