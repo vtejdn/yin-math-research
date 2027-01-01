@@ -270,6 +270,9 @@ The [real reduced algebra](../claims/Yin_C_A2890_v1.md#reduction-in-odd-sizes) i
 For the scalar string, [C2901](../claims/Yin_C_A2901_v1.md#two-lower-bounds) calls the adjacent commuting pair \(X_{i-1},X_i\) dependent if a nonzero polynomial in two variables vanishes there.
 The Chebyshev constant \(C_i\) is the infimum of \(\|f(X_i)\|^{1/\deg f}\) over monic polynomials of positive degree.
 The [rate at a prime](../claims/Yin_C_A2901_v1.md#fixed-operators-and-rates) is the lower limit of the minimum coefficient valuation divided by the exponent.
+For [C2902](../claims/Yin_C_A2902_v1.md#a-polynomial-in-three-actions), \(L_X\) and \(R_X\) denote multiplication on the left and right by the next square \(X\).
+A family [detects a finite rational column](../claims/Yin_C_A2903_v1.md#assumptions-and-notation) if some member acts nontrivially on it.
+The family \(\mathcal D(A,s)\) uses positive rational matrices commuting with \(A\), while \(\mathcal B(P,X,s)\) tests a polynomial in the two actions on each matrix, with rates measured using \(P\).
 
 ### Intertwiners and choices of modules
 

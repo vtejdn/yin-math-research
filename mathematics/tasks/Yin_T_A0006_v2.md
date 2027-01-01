@@ -978,6 +978,14 @@ At that same step the powers starting at the identity remain linearly independen
 The corresponding finite-string conclusion excludes relations through any degree fixed in advance, sufficiently far from both ends.
 Whether independent pairs can sustain an infinite string remains open.
 
+[C2902](../claims/Yin_C_A2902_v1.md#decision-reviewed-two-actions) tests polynomials in the two actions of the next square on a positive matrix.
+Its rational examples separate testing one matrix, using its ideal in a centralizer and restricting coefficients after passing to smaller matrices.
+[C2903](../claims/Yin_C_A2903_v1.md#decision-reviewed-common-column) permits a different matrix for each nonzero finite rational column.
+If \(4\delta b^{r+1}>c(1+K)^2\), each sufficiently late block of \(r\) steps must have a step \(i\) and a single nonzero column \(v\) with the following simultaneous property.
+For every positive rational group matrix \(W\) with the [required coefficient rates](../claims/Yin_C_A2903_v1.md#obstruction-in-a-block) and \(Wv\ne0\), the matrices \(X_i^u W X_i^w\) for \(u,w\ge0\) are linearly independent.
+Such matrices \(W\) exist at that step, and \(X_{i-1},X_i\) are algebraically independent.
+The witnesses may vary between blocks.
+
 ## A real square root in the recurrence for positive Gram matrices
 
 For the specific last link in [C2532 v2](../claims/Yin_C_A2532_v2.md#statement), even one real predecessor in a torsion-free overgroup would yield failure of both lower bounds.

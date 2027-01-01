@@ -86,8 +86,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    A finite action separating the short movements on every component would have to pay this valuation on at least one component.
    Keep the existence of the separating actions as a separate hypothesis.
    [C2901](../claims/Yin_C_A2901_v1.md#decision-reviewed-independent-neighbors) forces algebraically independent adjacent squares at bounded gaps and gives a simultaneous left ideal obstruction.
-   Test whether one can pass a gain in divisibility through such a pair by finding a matrix commuting with both squares and retaining injectivity on finite columns.
-   A construction must allow the indicated independent powers in the quotient and the real norm lower bound at the same time.
+   [C2902](../claims/Yin_C_A2902_v1.md#decision-reviewed-two-actions) allows restriction after a rectangular intertwiner, which succeeds even in a rational example where the whole centralizer ideal fails.
+   [C2903](../claims/Yin_C_A2903_v1.md#decision-reviewed-common-column) instead needs a matrix for each finite column.
+   Failure gives one column on which every eligible positive matrix acting nontrivially has independent left and right translates by powers of the next square.
+   Pause changes of the individual polynomial or valuation estimate.
+   Resume with a way to construct the required matrices on this common column using the long integral history, or with a construction sustaining the independence and the real norm bound together.
    Pause comparisons of individual primes or path lengths without a bound on the loss or a new way to control the components.
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).
