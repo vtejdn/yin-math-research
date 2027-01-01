@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused (with no subroutes; variational free-product permanence promoted to active root Yin_S_A0042) after C658 excluded fixed positive Galois-conjugate proportions outside sofic groups and C1108 with C1114 settled general-group determinant-class failure; reopen only when a concrete hyperlinear candidate in A0007 v4 presents an explicit CM-field $S$-unitary or vanishing-proportion Galois microstate model (D99). |
+| priority | Paused (with no subroutes; variational free-product permanence promoted to active root Yin_S_A0042) after C658 excluded fixed positive Galois-conjugate proportions outside sofic groups, C1108 with C1114 settled general-group determinant-class failure, and C2484–C2491 proved that linear-sofic / complex rank ultraproducts kill nontrivial central elements on finitely presented torsion-free diffuse hyperbolic central extensions; reopen only when a concrete hyperlinear candidate in A0007 v4 presents an explicit CM-field $S$-unitary or vanishing-proportion Galois microstate model (D99). |
 
 <a id="current-question-and-mechanism"></a>
 <a id="finite-images-and-galois-averages"></a>
@@ -33,7 +33,7 @@ Because `C658` rules out fixed positive Galois proportions on nonsofic finite-un
 <a id="next-step-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
 
-Keep this route paused (with no subroutes) while microstate-free subspace-height and free-product permanence analyses proceed in [Yin_S_A0041](Yin_S_A0041.md#route) and [Yin_S_A0042](Yin_S_A0042.md#route) and fixed-size torsion-free determinant tests proceed in [Yin_S_A0025](Yin_S_A0025.md#route) and [Yin_S_A0049](Yin_S_A0049.md#route).
+Keep this route paused (with no subroutes) while microstate-free subspace-height and free-product permanence analyses proceed in [Yin_S_A0041](Yin_S_A0041.md#route) and [Yin_S_A0042](Yin_S_A0042.md#route) and fixed-size torsion-free determinant tests proceed in [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route) (note also that [C2484](../claims/Yin_C_A2484_v1.md#decision-reviewed-fixed-labels)–[C2487](../claims/Yin_C_A2487_v1.md#decision-reviewed-diffuse-rank) rule out general regular-rank recovery via linear soficity; [L178](../ledger/Yin_L_A0178_v1.md)).
 Reopen only when a concrete hyperlinear group candidate in `A0007 v4` admits an explicit CM-field $S$-unitary microstate family at vanishing Galois proportion testing the threshold $a(c)^2$ of [D99](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices) beyond [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary), or a positive-probability random-unitary anti-concentration mechanism without conjugate averaging.
 
 ## Evidence Pointers

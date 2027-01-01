@@ -33,7 +33,7 @@ Every tested random-lamp and projection-cascade divergence mechanism hits a prov
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep this route paused while active `A0006 v2` work concentrates in [Yin_S_A0024](Yin_S_A0024.md#route), [Yin_S_A0025](Yin_S_A0025.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), and [Yin_S_A0049](Yin_S_A0049.md#route).
+Keep this route paused while active `A0006 v2` work concentrates in [Yin_S_A0049](Yin_S_A0049.md#route), [Yin_S_A0110](Yin_S_A0110.md#route), and [Yin_S_A0117](Yin_S_A0117.md#route).
 Reopen only if a non-permutational overgroup realization bypasses the [C611](../claims/Yin_C_A0611_v1.md#decision-reviewed-lamp-rank-changes) rank-change obstruction to produce superlinear section loss in [C563](../claims/Yin_C_A0563_v1.md#decision-reviewed-sampling-sections), or if an operator-valued anti-concentration bound proves linear section loss on growing-width truncations $Y_n=B_n\pi_{\ker D_n}$.
 
 ## Evidence Pointers

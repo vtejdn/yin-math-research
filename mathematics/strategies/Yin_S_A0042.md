@@ -9,14 +9,14 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Decide the determinant bound on free products of hyperlinear groups with the bound, and test amalgamation when an edge is invisible in all sofic quotients. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Compare a height on one group with a height after free extension, using cyclic wreath products or direct powers when necessary. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Track the size of a possible logarithmic loss on free sums at fixed integral complexity, including the contribution from the kernel, and test the zero bound for graph constructions with nonsofic factors. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Established all-length zero-loss permanence $D(G)$ across graphs of monomial-model vertices (including `C700`) over arbitrary amenable edges (`C2519 v4`), six-coordinate / five-residual-rank free-product entropy bounds (`C2433` and `C2562`), and Bernoulli product-action permanence across undetected nonamenable edges (`C2534`–`C2536`, `C2587`, and `C2707`); further `A0006` allocation here is deferred behind the non-$D(G)$ (`C755`) and non-splitting $V_0$ (`C2590(2)`) downstream barrier while active work serves `A0007 v4` and `A0008 v2`, resuming for `A0006` only for an enlargement estimate dropping vertex $D(V)$ / product-action hypotheses or separating regular from Bernoulli logarithms ([L178](../ledger/Yin_L_A0178_v1.md)). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Independent root route (promoted from Yin_S_A0034 and paired with Yin_S_A0049 while Yin_S_A0050 and Yin_S_A0053 remain paused) deciding whether $D(G)$ implies $D(G*\mathbb Z)$ across A0006–A0008: test whether every $D$-positive group admits a C676 subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and test permanence across sofic-undetected free or finite-$p$ edge doubles (C1288 and D115). |
+| priority | Independent root route (promoted from Yin_S_A0034 while Yin_S_A0050 and Yin_S_A0053 remain paused) deciding whether $D(G)$ implies $D(G*\mathbb Z)$ across `A0007 v4` and `A0008 v2` (with further `A0006` allocation deferred behind non-$D(G)$ `C755` and non-splitting $V_0$ after `C2519 v4`, `C2562`, `C2587`, and `C2707`): test whether every $D$-positive group admits a C676 subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond six coordinates (`C2562`) and the proved scalar lattice minimum $\rho\log\det B$ of C731, and test ordinary $D(-)$ permanence without product-action assumptions across sofic-undetected nonamenable edges. |
 
 ## Feedback and lineage
 
@@ -115,8 +115,8 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    [C2707](../claims/Yin_C_A2707_v1.md#decision-reviewed-nonretract-edges) gives the zero bound on torsion-free finitely presented doubles and HNN extensions where both the nonamenable edge and the vertex have only trivial images in sofic groups.
    Even a virtual retraction onto the edge can be excluded.
    Set aside these instances.
-   These constructions use products of actions throughout and do not imply an enlargement theorem for the ordinary sign alone.
-   Return to this route for A0006 with an argument controlling that difference, or an example separating the two assumptions at the level of regular logarithms.
+   These constructions use products of actions throughout and do not imply an enlargement theorem for the ordinary sign alone, whereas monomial-matrix vertex models already yield the ordinary all-length zero lower bound $D(G)$ across arbitrary amenable edges (including edges vanishing in every sofic quotient and the two-generator nonsofic vertices of `C700`) via [C2519 v4](../claims/Yin_C_A2519_v4.md#decision-reviewed-monomial-models) ([L178](../ledger/Yin_L_A0178_v1.md#scaled-rational-commutations-descending-positive-gram-chains-amenable-edge-permanence-and-marked-cover-limits)).
+   Return to this route for A0006 only with an argument dropping vertex $D(V)$ / product-action assumptions beyond the non-$D(G)$ (`C755`) and non-splitting $V_0$ (`C2590(2)`) barrier, or an example separating regular from Bernoulli logarithms.
 
 ## Evidence Pointers
 

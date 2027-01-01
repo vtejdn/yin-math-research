@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Decide the determinant bound on a hyperlinear central extension with a free quotient by detecting or excluding a finite obstruction on its normal subgroup. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Compare heights under direct products, conditional restriction, and changes of coefficients, beginning with a free second factor. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test whether a negative total logarithm on several subspaces can be repeated at controlled integral cost, and distinguish that question from the sign of a single sum. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Deferred for `A0006` (with amortized non-$D(G)$ pencil heights `C769` handed off to Yin_S_A0049 after `C1222` refuted `C773`) while active allocation evaluates central-extension subspace heights on `C467` and `BJ26` for `A0007 v4` and `A0008 v2`; resume for `A0006` only for a sign-free amortized subspace height escaping `C1222`. |
 
 ## Route
 

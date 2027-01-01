@@ -181,6 +181,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0175](Yin_L_A0175_v1.md) | Comparing the loss of norm of a scalar contraction with the cost of a return | [v1](Yin_L_A0175_v1.md) |
 | [Yin_L_A0176](Yin_L_A0176_v1.md) | Matching a regularized Schur complement with its inverse at equal translations | [v1](Yin_L_A0176_v1.md) |
 | [Yin_L_A0177](Yin_L_A0177_v1.md) | Which observations recover a ring and which recover only a measurement? | [v1](Yin_L_A0177_v1.md) |
+| [Yin_L_A0178](Yin_L_A0178_v1.md) | Torsion-free determinant reductions, rounded-Gaussian conditional entropy, and four counterexample-versus-exclusion boundaries | [v1](Yin_L_A0178_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
