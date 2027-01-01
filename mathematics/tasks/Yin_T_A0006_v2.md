@@ -116,6 +116,18 @@ The least coefficient Hilbert error divided by \(\sqrt{n+2}\) has positive logar
 At \(E(B)\le m\) the positive logarithm is at most \(C(k,b,m)\sqrt{n\log(n+2)}\).
 This gives a finite column test without requiring a rank calculation, but leaves the existence of the columns on torsion-free inputs open.
 
+[C2926](../claims/Yin_C_A2926_v1.md#decision-reviewed-integer-vector) gives a prescribed integer vector in an extension by a free infinite cyclic factor.
+Let \(W_j\) be the sum of the squares \(a^*a\) of the entries of \(T_m^j\).
+Form \(S_0=k^2+1,\ S_n=m^2 v S_{n-1}v^{-1}+W_n\) with the free generator \(v\).
+The Rayleigh quotient \(R_n\) on the vector in C2926 (2) uses only finite coefficient calculations given word equality.
+For both \(Q_n=R_n\) and \(Q_n=\min\sigma(S_n)\) in the regular representation,
+\[
+   \left|\frac{1}{2n}\log(Q_n/m^{2n})-\log^+(\rho(T_m)/m)\right|
+                  \le C(k,b,m)\sqrt{\log(n+2)/n}.
+\]
+Thus zero liminf on the left before subtracting the radius term tests containment at the same \(m\).
+This does not prove that the required common \(m\) exists for all bounded-complexity torsion-free inputs.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

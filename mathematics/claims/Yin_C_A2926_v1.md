@@ -293,7 +293,7 @@ Together with the shift quotient argument in C2922 this verifies the group condi
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-integer-vector)
 
 ## Assessment history
 
@@ -316,3 +316,24 @@ Together with the shift quotient argument in C2922 this verifies the group condi
 | dependency | [C1342](Yin_C_A1342_v1.md#decision-reviewed-free-geometric-sums) | Lower bound (6) for the sum of free projections with possibly different traces. |
 | support | [C1693](Yin_C_A1693_v1.md#decision-reviewed-free-basis) | The free column option considered before shifting different scalar powers. |
 | support | [C1950](Yin_C_A1950_v1.md#decision-reviewed-compression-domain) | Conditional inverse for the free compression, for comparison only. |
+
+### Decision reviewed-integer-vector
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-01T15:32 |
+| status | proved |
+| reason | I accept (1)–(11) after R2916. The disk estimate yields a uniform mass at finite powers, and the prescribed vector recovers the radius with the same logarithmic error as the bottom of the spectrum. Its word length estimate permits an exponentially long expansion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Recovery of the radius in (3) by an integer vector, the spectral minimum and the reciprocal trace estimate, including (4)–(6), length and family scope. |
+| argument | [Argument](#argument) | Moment estimate at the actual radius, disk integral and singular mass, scalar sums on free translates, and concentration for the integer test. |
+| dependency | [C2925](Yin_C_A2925_v1.md#decision-reviewed-single-column) | Column error identity and estimates, regularization decrease and moving circle argument, original quantifiers and explicit transfer. |
+| dependency | [C2923](Yin_C_A2923_v1.md#decision-reviewed-shrinking-moments) | Two constructions, common exterior potential and radius, spectral comparisons for compressions and power estimates. |
+| dependency | [C2922](Yin_C_A2922_v1.md#decision-reviewed-radius-thresholds) | Integral matrix, exterior potential (8), crossing equation and torsion-free extensions. |
+| dependency | [C1505](Yin_C_A1505_v1.md#decision-reviewed-inverse-gram) | Circular mean and the positive logarithm lower bound (6) at every power. |
+| dependency | [C1342](Yin_C_A1342_v1.md#decision-reviewed-free-geometric-sums) | Lower bound (6) for the sum of free projections with possibly different traces. |
+| support | [C1693](Yin_C_A1693_v1.md#decision-reviewed-free-basis) | The free column option considered before shifting different scalar powers. |
+| support | [C1950](Yin_C_A1950_v1.md#decision-reviewed-compression-domain) | Conditional inverse for the free compression, for comparison only. |
+| review | [R2916](../audits/reviews/Yin_R_A2916_v1.md#finding) | Independent review of both versions, finite-power masses, free projections, the explicit vector, uniform error estimates and original quantifiers. |
