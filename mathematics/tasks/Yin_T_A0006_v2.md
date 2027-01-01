@@ -817,6 +817,8 @@ The lower bound leaves open the effect of cancellation across scales when the qu
 
 For a positive injective scalar \(3-\sum_s\sigma_s s\) with \(d\) distinct nonidentity letters in inverse pairs, [C2877](../claims/Yin_C_A2877_v1.md#decision-reviewed-negative-returns) forces a relation of negative sign in the \(\sigma_s\).
 Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.
+For two inverse pairs [C2906](../claims/Yin_C_A2906_v1.md#decision-reviewed-seven) improves eight to seven even without injectivity.
+Any nonempty reduced relation through length five then gives a negative one through length five.
 For two inverse pairs [C2873](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) gives the lower bound \(-4-2\log(1+\sqrt2)\) when there is any nonempty freely reduced relation through length five, and nonnegativity if the support subgroup has infinite abelianization.
 [C2878](../claims/Yin_C_A2878_v1.md#decision-reviewed-normal-square) gives nonnegativity also when the square of either generator generates a normal cyclic subgroup.
 Here positivity alone forces amenability of the support subgroup.
