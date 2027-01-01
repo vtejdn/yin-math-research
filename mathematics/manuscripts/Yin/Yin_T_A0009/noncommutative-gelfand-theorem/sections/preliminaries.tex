@@ -5,7 +5,7 @@
 
 Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
 We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, its positive cone by $\cA_+:=\{b^*b\mid b\in\cA\}$, and the positive cone of $2\times 2$ matrices over $\cA$ by $M_2(\cA)_+:=\{D^*D\mid D\in M_2(\cA)\}$.
-For $a,b\in\cA_{\mathrm{sa}}$, we write $a\le b$ (or $b\ge a$) when $b-a\in\cA_+$.
+For $a,b\in\cA_{\mathrm{sa}}$, we write $a\le b$ when $b-a\in\cA_+$.
 
 \begin{definition}\label{def:cstar-probes}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -174,11 +174,12 @@ In particular, $|f(x)|^2\le\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$ for all $f\in\Aff(K)
  1\star f=f=f\star 1,\qquad
  \overline{(f\star g)(x)}=(\overline{g}\star\overline{f})(x)\quad(x\in K).
 \end{equation}
-\item If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$, the $C^*$-norm identity
+\item If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$ and the $C^*$-norm identity
 \begin{equation}\label{eq:automatic-cstar-identity}
  \|\overline{f}\star f\|_{\cG}=\|\cQ_{\cG}(f)\|_\infty=\|f\|_{\cG}^2
 \end{equation}
-holds for every $f\in\Aff(K)$, and $\cQ_{\cG}(f)$ is the pointwise least element of
+holds for every $f\in\Aff(K)$.
+\item For every $f\in\Aff(K)$ with $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, the function $\cQ_{\cG}(f)$ is the pointwise least element of
 \begin{equation}\label{eq:quadratic-majorant-set}
  \cU_{\cG}(f):=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)\text{ in }M_2(\C)\text{ for all }\Theta\in\cG\bigr\}.
 \end{equation}
@@ -293,7 +294,7 @@ Then \eqref{eq:polarized-product} implies that $f\star g\in\Aff(K)$ for all $f,g
 By part~(iii), we have $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$.
 Applying part~(i) to $\cQ_{\cG}(f)$ and using part~(ii) yields \eqref{eq:automatic-cstar-identity}.
 
-Fix $f\in\Aff(K)$, and let $h\in\cU_{\cG}(f)$ and $x\in K$.
+(v) Let $f\in\Aff(K)$ satisfy $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, and let $h\in\cU_{\cG}(f)$ and $x\in K$.
 For every $\Theta\in\cG$ and every unit vector $u\in\C^2$ with $\Theta(uu^*)=x$, the positivity of $\Theta^\#(h)-\Theta^\#(f)^*\Theta^\#(f)$ and \eqref{eq:rank-one-pullback} give
 \[
  h(x)=u^*\Theta^\#(h)u\ge\bigl\|\Theta^\#(f)u\bigr\|_2^2.
