@@ -107,6 +107,15 @@ For a family already satisfying the lower bound, a common order larger than \(1/
 Every single input of finite omitted logarithm admits such a factor.
 The same existence criterion holds for the original construction, though the admissible orders can differ by a factor of \(k\).
 
+[C2925](../claims/Yin_C_A2925_v1.md#decision-reviewed-single-column) detects the exact threshold at the same \(m\) by a polynomial bound for the powers at moment order \(1/\sqrt n\).
+It also suffices to approximate \(n+2\) direct copies of \(m^{-n}T_m^n\) by a single column times a single row over the dyadic group ring.
+The least coefficient Hilbert error divided by \(\sqrt{n+2}\) has positive logarithm
+\[
+          n\log^+(\rho(T_m)/m)+o(n).
+\]
+At \(E(B)\le m\) the positive logarithm is at most \(C(k,b,m)\sqrt{n\log(n+2)}\).
+This gives a finite column test without requiring a rank calculation, but leaves the existence of the columns on torsion-free inputs open.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

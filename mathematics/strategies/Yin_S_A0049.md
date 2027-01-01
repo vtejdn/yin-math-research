@@ -113,8 +113,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    A fixed positive exponent fails even at one scalar with zero logarithm on a torsion-free group.
    [C2924](../claims/Yin_C_A2924_v1.md#decision-reviewed-windows) identifies the additional spectral windows tested by increasing the order in the independent construction.
    A repeated scalar on the original sites can multiply the effective exponent by the full matrix size.
-   Seek direct bounds at the original threshold, using the individual group labels to approximate many copies of each integral power by one column times one row.
-   Test whether the resulting error estimates hold with a common parameter at bounded complexity.
+   [C2925](../claims/Yin_C_A2925_v1.md#decision-reviewed-single-column) converts the exact threshold to one column times one row approximating \(n+2\) copies of the normalized power.
+   The change of the regularization bounds the second-order term even at equality.
+   Seek a prescribed finite vector test through sums of squares, and determine how the loss changes at exponentially many copies.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.

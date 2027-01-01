@@ -2890,6 +2890,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2912](Yin_R_A2912_v1.md) | Independent review of both integral Brown radius tests and the scalar at the limit in C2922 | [v1](Yin_R_A2912_v1.md) |
 | [Yin_R_A2913](Yin_R_A2913_v1.md) | Independent review of the polynomial test for trace moments of finite powers in C2923 | [v1](Yin_R_A2913_v1.md) |
 | [Yin_R_A2914](Yin_R_A2914_v1.md) | Independent review of the decreasing orders and spectral windows in C2924 | [v1](Yin_R_A2914_v1.md) |
+| [Yin_R_A2915](Yin_R_A2915_v1.md) | Independent review of the single column approximation of ordinary powers in C2925 | [v1](Yin_R_A2915_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
