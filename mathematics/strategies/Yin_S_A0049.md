@@ -95,7 +95,9 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    Keep the full set of carries, the original size dependence and the kernel correction in the noisy version.
    [C2916](../claims/Yin_C_A2916_v1.md#decision-reviewed-conditional-weights) gives the determinant sign for finite conditional Gram spectra over a central torus.
    [C2917](../claims/Yin_C_A2917_v1.md#decision-reviewed-projected-powers) gives a logarithmic bound for torsion-free groups up to a computable excess over geometric mean diameter four, using linear growth of projected supports through a computable time.
-   For larger diameters, test concentration near \(\lambda^D=z\) for the joint Brown law of an integral matrix and a central generator, keeping the cost of the transformations in a full finite index restriction.
+   In [C2918](../claims/Yin_C_A2918_v1.md#decision-reviewed-cycle-costs) the rational changes in the cyclic restriction cancel the leading prime loss.
+   For the remaining concentration near \(\lambda^D=z\) test which mixed moments beyond analytic traces, ranks and the two marginal laws are necessary, and whether such moments are forced by the full finite array.
+   Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.
    For two inverse pairs [C2908](../claims/Yin_C_A2908_v1.md#decision-reviewed-six) gives a negative relation through six and bounds the loss even with a kernel except possibly for \(a^2 b a=b^2\) and \(a^2 b^2=ba\) with opposite signs.

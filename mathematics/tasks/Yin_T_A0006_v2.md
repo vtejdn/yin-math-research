@@ -968,6 +968,15 @@ For the prescribed lists, the pivot minor rules out bounded input size even with
 The size argument leaves open arbitrary stabilization, and retaining only part of the small singular spectrum does not give the required isomorphism.
 Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
 
+For a different final output, [C2918](../claims/Yin_C_A2918_v1.md#decision-reviewed-cycle-costs) realizes a full restriction by invertible changes over the rational group ring at index \(nD\) with \(n\) outer positions per circuit.
+The changes cancel the leading prime contribution to the loss.
+This can happen even with a uniform lower singular bound on the matrix before restriction.
+For \(B\) of augmentation identity and \(c\) an infinite order central element with torsion-free quotient, the unpadded input is \(B-uI_k\) with \(u^D=c\) central over the original group.
+Its full logarithm is \(D^{-1}\int\log|\lambda^D-z|\,d\nu(\lambda,z)\) for the joint Brown measure of \(B,c\) of mass \(k\).
+This gives zero for \(D>k\) if the first marginal lies in the closed unit disk.
+On injective examples the normalized concentration integral in C2918 (4) detects unbounded loss exactly.
+A sparse relation among the two phases near the singularity with first exponents in \((-D/2,D/2)\) and \(O(D/\log(2D))\) terms bounds this integral uniformly for fixed \(k\).
+
 ## A stationary quadratic law
 
 For the proposed symmetric law \(X^2\sim1-(1-X)^2/8\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) would exclude a selfadjoint matrix over the complex group ring of any group if infinitely many primes obstructed the moment equations.
