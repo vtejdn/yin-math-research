@@ -174,11 +174,12 @@ In particular, $|f(x)|^2\le\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$ for all $f\in\Aff(K)
  1\star f=f=f\star 1,\qquad
  \overline{(f\star g)(x)}=(\overline{g}\star\overline{f})(x)\quad(x\in K).
 \end{equation}
-\item If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$ and the $C^*$-norm identity
+\item If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$.
+\item For every $f\in\Aff(K)$ with $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, the $C^*$-norm identity
 \begin{equation}\label{eq:automatic-cstar-identity}
  \|\overline{f}\star f\|_{\cG}=\|\cQ_{\cG}(f)\|_\infty=\|f\|_{\cG}^2
 \end{equation}
-holds for every $f\in\Aff(K)$.
+holds.
 \item For every $f\in\Aff(K)$ with $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, the function $\cQ_{\cG}(f)$ is the pointwise least element of
 \begin{equation}\label{eq:quadratic-majorant-set}
  \cU_{\cG}(f):=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)\text{ in }M_2(\C)\text{ for all }\Theta\in\cG\bigr\}.
@@ -217,13 +218,14 @@ Taking the supremum over all $\Theta\in\cG$ and unit vectors $u\in\C^2$ with $\T
  &=|f(x)|^2+\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|(I_2-uu^*)\Theta^\#(f)u\bigr\|_2^2,
 \end{align*}
 which proves \eqref{eq:envelope-splitting}.
-Partitioning $\{(\Theta,u)\in\cG\times\C^2\mid\|u\|_2=1\}$ according to $x:=\Theta(uu^*)\in K$ and applying \eqref{eq:explicit-envelope} yields
-\[
+Moreover, since every $\Theta\in\cG$ and unit vector $u\in\C^2$ satisfy $\Theta(uu^*)\in K$, \eqref{eq:explicit-envelope} gives
+\begin{align*}
  \sup_{x\in K}\cQ_{\cG}(f)(x)
- =\sup_{\Theta\in\cG}\ \sup_{\|u\|_2=1}\bigl\|\Theta^\#(f)u\bigr\|_2^2
- =\sup_{\Theta\in\cG}\bigl\|\Theta^\#(f)\bigr\|^2
- =\|f\|_{\cG}^2.
-\]
+ &=\sup_{x\in K}\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|\Theta^\#(f)u\bigr\|_2^2\\
+ &=\sup_{\Theta\in\cG}\sup_{\|u\|_2=1}\bigl\|\Theta^\#(f)u\bigr\|_2^2
+  =\sup_{\Theta\in\cG}\bigl\|\Theta^\#(f)\bigr\|^2
+  =\|f\|_{\cG}^2.
+\end{align*}
 Since the index set in \eqref{eq:envelope-splitting} is non-empty, \eqref{eq:envelope-splitting} gives $|f(x)|^2\le\cQ_{\cG}(f)(x)$, while $\sup_{y\in K}\cQ_{\cG}(f)(y)=\|f\|_{\cG}^2$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
 
 (iii) Let $f,g\in\Aff(K)$, $\lambda\in\C$, and $x\in K$.
@@ -289,12 +291,13 @@ For every $x\in K$, by \eqref{eq:polarized-product} and the fact that $\cQ_{\cG}
 where the fourth equality uses the re-indexing $m\equiv -k\pmod{4}$.
 Setting $g=1$ then gives $(f\star 1)(x)=\overline{(1\star\overline{f})(x)}=f(x)$, proving \eqref{eq:star-basic-identities}.
 
-(iv) Suppose that $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$.
-Then \eqref{eq:polarized-product} implies that $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$.
-By part~(iii), we have $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$.
+(iv) If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then \eqref{eq:polarized-product} expresses $f\star g$ as a complex linear combination of elements of $\Aff_{\R}(K)$, so $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$.
+
+(v) Let $f\in\Aff(K)$ satisfy $\cQ_{\cG}(f)\in\Aff_{\R}(K)$.
+By part~(iii), we have $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$.
 Applying part~(i) to $\cQ_{\cG}(f)$ and using part~(ii) yields \eqref{eq:automatic-cstar-identity}.
 
-(v) Let $f\in\Aff(K)$ satisfy $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, and let $h\in\cU_{\cG}(f)$ and $x\in K$.
+(vi) Let $f\in\Aff(K)$ satisfy $\cQ_{\cG}(f)\in\Aff_{\R}(K)$, and let $h\in\cU_{\cG}(f)$ and $x\in K$.
 For every $\Theta\in\cG$ and every unit vector $u\in\C^2$ with $\Theta(uu^*)=x$, the positivity of $\Theta^\#(h)-\Theta^\#(f)^*\Theta^\#(f)$ and \eqref{eq:rank-one-pullback} give
 \[
  h(x)=u^*\Theta^\#(h)u\ge\bigl\|\Theta^\#(f)u\bigr\|_2^2.
