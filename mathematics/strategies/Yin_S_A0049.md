@@ -87,6 +87,9 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    Almost all columns can nearly maximize their absolute norm ratios while still approaching the worst mean Hilbert logarithm.
    [C2875](../claims/Yin_C_A2875_v1.md#decision-reviewed-lift-counts) and [C2879](../claims/Yin_C_A2879_v1.md#decision-reviewed-weighted-lifts) exclude estimates by agreement of two lifts within a signed fiber, sampled uniformly or by magnitude.
    [C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity on balanced choices and control of the absolute dyadic height by taking more translates.
+   [C2919](../claims/Yin_C_A2919_v1.md#decision-reviewed-three-translates) permits simultaneous approximation of two log volumes but the additive deficit for three already detects the whole loss, even retaining all entries of the compressed Gram matrices.
+   Set aside methods requiring a uniform additive error for those three on the same input subspace.
+   Test whether a bound using only the volume of a join relative to one summand controls the original loss, keeping the three-translate deficit as a check.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
    For the tree lift, low priorities cost nothing in this difference.
    Contributions at large distances require at least linearly many conditioning carries even with all earlier residues supplied.

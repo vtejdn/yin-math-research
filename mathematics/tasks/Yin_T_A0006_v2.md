@@ -781,6 +781,14 @@ For the injective signed tests it suffices to bound the increase per column unde
 In fact [the explicit formula](../claims/Yin_C_A2874_v1.md#an-explicit-calibration-at-every-scale) at any one fixed positive scale recovers the full omitted-zero logarithm by adjoining a free incidence matrix and subtracting a known term.
 The error estimate is uniform in the regularization, so the kernel term can be removed before taking the limit.
 
+[C2919](../claims/Yin_C_A2919_v1.md#decision-reviewed-three-translates) tests whether the optimal log volumes can be recovered on a common finite input subspace, retaining the whole compressed Gram matrix for each translate.
+Its auxiliary integral matrix has twice the original size, with a polynomial measurement that gives zero loss on the kernel.
+Write \(S_m\) for the separate supremum at precision \(m\), \(M_{m,n}\) for the joint supremum of the mean over \(n\) free translates and \(B_m\le\log 2\) for the limit at fixed \(m\) as \(n\to\infty\).
+Any two translates attain their separate optima in a common limit.
+For \(n\ge2\) the excess \(M_{m,n}-B_m\) lies between \(2(S_m-B_m)/n\) and \(4(S_m-B_m)/n\).
+Already at three translates the deficit \(S_m-M_{m,3}\) is at least \((1-2\sqrt2/3)(S_m-B_m)/3\).
+A bound on this deficit uniform in \(m\) is equivalent to the corresponding original lower bound, including the individual quantifier.
+
 [C2875](../claims/Yin_C_A2875_v1.md#decision-reviewed-lift-counts) shows why merely counting lifts of nonzero minors in a signed inverse can lose arbitrarily much per column on every selection, even for one boundedly invertible operator.
 [C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity of the price difference on balanced sets and a uniform bound on the absolute dyadic height per column by choice of translates.
 [C2879](../claims/Yin_C_A2879_v1.md#decision-reviewed-weighted-lifts) shows that the lower estimate by agreement of two lifts can still lose arbitrarily much per column when sampling by absolute minor size.

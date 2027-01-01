@@ -2884,6 +2884,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2906](Yin_R_A2906_v1.md) | Independent review of finite conditional Brown laws, determinant signs and averaged capacity in C2916 | [v1](Yin_R_A2906_v1.md) |
 | [Yin_R_A2907](Yin_R_A2907_v1.md) | Independent review of projected support growth, transfer to finite subgroup preimages and the diameter estimate in C2917 | [v1](Yin_R_A2907_v1.md) |
 | [Yin_R_A2908](Yin_R_A2908_v1.md) | Independent review of cyclic restriction, rational changes and the phase estimate in C2918 | [v1](Yin_R_A2908_v1.md) |
+| [Yin_R_A2909](Yin_R_A2909_v1.md) | Independent review of simultaneous approximation for two volumes and the deficit for three in C2919 | [v1](Yin_R_A2909_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
