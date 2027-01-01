@@ -172,6 +172,16 @@ Even with these requirements, the individual and uniform assertions on torsion-f
 The equivalences survive restriction to injective evaluations.
 A divergent injective evaluation with torsion satisfies the same local tests.
 
+[C2953](../claims/Yin_C_A2953_v1.md#decision-reviewed-square-selections) takes any two distinct translates of the template or of its adjoint in the constructed group.
+The stack has a square selection of rows with nonnegative full logarithm and a power bound for the spectral mass near zero uniform in the translates and the evaluation.
+If \(Z\) denotes either orientation and \(M=(Z^*Z+\pi_{\ker Z})^{1/2}\), the positive log tails of \(MsM^{-1}\) and \(Z^\dagger\) differ in integral by at most \(m\log18\) for each nonidentity \(s\), even with infinite loss.
+These tests alone still allow both original problems on the templates.
+
+[C2954](../claims/Yin_C_A2954_v1.md#decision-reviewed-circle-block) gives another block for the final edge replacement, with size at most exponential in the prescribed girth.
+A single perfect matching carries the variable.
+The determinant and the cofactor at the deleted edge stay nonzero both as polynomials in every prime characteristic and at each point of the complex unit circle.
+This gives bounded inverses for the block and its specified inverse entry at every unitary.
+
 [C2931](../claims/Yin_C_A2931_v1.md#decision-reviewed-proper-actions) gives one signed template for two groups on the same alphabet, with nonnegative logarithm on the torsion-free side and divergent logarithm on the side with an involution.
 For every proper subset of the letters there is an integral isomorphism on finite vectors and a separate unitary intertwining the full matrices, their adjoints, the layer projections and the right translations from that subset.
 Both maps can depend on the subset.
