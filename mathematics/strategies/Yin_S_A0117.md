@@ -60,8 +60,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    A finite orbit of the identity coset coefficient suffices.
    [C2944](../claims/Yin_C_A2944_v1.md#decision-reviewed-integrable-coefficient) replaces the comparison by an integrable negative logarithm under its subgroup hypothesis, including central subgroups.
    In the torsion-free finite support case it permits an invariant normal subgroup of elements with finite conjugacy class if the quotient is torsion-free and satisfies the same point condition on the indicated intersection.
-   For two periodic automorphisms, test the reduced words with comparable probabilities of reaching the identity.
-   The issue is to propagate the same small spectral projection to enough of those words despite the repetitions at a fixed ordinary length.
+   [C2947](../claims/Yin_C_A2947_v1.md#decision-reviewed-comparable-probabilities) gives fourth moments on intervals of word costs when the acting group has finite abelianization.
+   [C2948](../claims/Yin_C_A2948_v1.md#decision-reviewed-periodic-gram) excludes the periodic case under its coefficient conditions and its point test on the torsion-free invariant intersection.
+   The stabilizer test in the free product of the two cyclic groups suffices for the point test.
+   Test whether one can control the words when a point has many repetitions but its full stabilizer is still of infinite index.
+   In particular distinguish concentration at a single label from concentration of every label in the support.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

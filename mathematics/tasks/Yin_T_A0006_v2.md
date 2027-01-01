@@ -1295,6 +1295,10 @@ A finite orbit of the coefficient suffices, even without a bounded inverse.
 That subgroup assumption holds for any central kernel of the quotient map.
 In particular, for a torsion-free group and \(AA^*\) of finite support, one may take any invariant normal subgroup of elements with finite conjugacy class, provided the quotient is torsion-free and passes the point test on the indicated intersection.
 This applies regardless of the orbits of those elements under the two automorphisms.
+For periodic automorphisms of orders dividing \(p,q\), [C2947](../claims/Yin_C_A2947_v1.md#decision-reviewed-comparable-probabilities) and [C2948](../claims/Yin_C_A2948_v1.md#decision-reviewed-periodic-gram) replace fixed lengths by reduced words of comparable probability in \(C_p*C_q\).
+The scaled Gram identity is impossible when the invariant intersection \(D\) in C2948 is torsion-free, the point test holds there and one of the conditions on the averaged coefficient holds.
+The point test follows if the stabilizer of each nonidentity point of \(D\) lies in a finitely generated infinite-index subgroup of \(C_p*C_q\).
+For a trivial kernel of the quotient map the coefficient test is automatic, and for \(p=q=2\) no support or point condition is needed.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
