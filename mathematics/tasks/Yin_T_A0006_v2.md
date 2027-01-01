@@ -272,6 +272,15 @@ If the vertices and their quotients by the identified subgroup are torsion-free,
 The [review](../audits/reviews/Yin_R_A1236_v1.md#finding) includes the role of the two scalar fields and the return to fixed integral templates.
 Lower bounds on the commuting products are still needed to obtain lower bounds this way.
 
+### Conditioning on central characters
+
+For any group and any finitely generated free abelian central subgroup, [C2916](../claims/Yin_C_A2916_v1.md#decision-reviewed-conditional-weights) gives \(\mathcal P_G(B)\ge0\) if the conditional spectral law of \(B^*B\) has finite support on a set of positive Haar measure.
+The number of points then agrees almost everywhere, and the weights are rational constants on the roots of each irreducible factor over the Laurent field.
+For torsion-free groups this also gives integer rank and a power bound for the mass of small positive singular values, with exponent allowed to depend on the input.
+If the finite support hypothesis fails, the conditional supports are infinite almost everywhere, with geometric mean of their transfinite diameters at least one and of their ordinary diameters at least four.
+These inequalities alone do not control the mass near zero.
+For finite conditional Brown laws of a nonnormal input, the comparison for an integral matrix polynomial requires equality of the regular and integrated ranks.
+
 ## A bound counting just the edge traversals
 
 Assume the original determinant sign at the vertices of a graph of groups, with torsion-free abelian edge groups.

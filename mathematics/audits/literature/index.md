@@ -1007,3 +1007,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Has16 unaudited discovery overview](Has16/readme.md#unaudited-discovery-overview) | Full and reduced amalgamated free products, the canonical quotient and a Kasparov module on reduced words. |
 | [Ope26e unaudited discovery overview](Ope26e/readme.md#unaudited-discovery-overview) | Torsion-free projection problem, voltage covers, central product, isolated band and free scalar compression. |
 | [Ope26ak unaudited discovery overview](Ope26ak/readme.md#unaudited-discovery-overview) | Reduced assembly kernel, integral torus detector, Heisenberg cover and cancellation of a rank-zero Bott class. |
+| [BHS18 unaudited discovery overview](BHS18/readme.md#unaudited-discovery-overview) | Gauss congruences, rational functions, Laurent series and the univariate logarithmic derivative criterion. |
