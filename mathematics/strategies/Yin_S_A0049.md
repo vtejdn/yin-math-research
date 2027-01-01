@@ -109,9 +109,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    Further work on concentration near \(\lambda^D=z\) requires a consequence of the full integral presentation beyond these data.
    [C2920](../claims/Yin_C_A2920_v1.md#decision-reviewed-boundary-weights) controls the closed disk case after removing exact zeros and detects divergence if the kernel dimensions stop growing below the Brown atom.
    In C2922 the corresponding scalar in the regular closure can be replaced by an exact threshold on integral matrices.
-   Test whether growth in a fixed positive trace moment of powers is too strong for that threshold.
-   Then seek an estimate on the actual finite group-ring powers with the exponent allowed to tend to zero.
-   Separate a uniform estimate on these powers from one determined only by a fixed input.
+   [C2923](../claims/Yin_C_A2923_v1.md#decision-reviewed-shrinking-moments) gives an equivalent polynomial bound for the trace moment of order \(1/\log(n+2)\) of the normalized \(n\)-th integral power.
+   A fixed positive exponent fails even at one scalar with zero logarithm on a torsion-free group.
+   Test how far the exponent can be raised without imposing more than a first logarithmic moment, and seek an estimate on the actual finite powers using the action of the individual group labels.
+   Distinguish the estimate for one input from a common parameter at bounded complexity.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.

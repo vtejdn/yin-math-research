@@ -87,6 +87,18 @@ The uniform problem requires a common one at fixed \(k,b\), with explicit bounds
 A scalar in the regular closure has Brown probability concentrated at zero exactly at individual divergence.
 It remains to establish eventual containment or exhibit failure for the integral tests on torsion-free groups.
 
+For both this matrix and its independent-copy version, [C2923](../claims/Yin_C_A2923_v1.md#decision-reviewed-shrinking-moments) gives a finite-power criterion with \(p_n=1/\log(n+2)\).
+The individual assertion is equivalent to existence of an allowed \(m\) with
+\[
+             \mathrm t|m^{-n} T_m^n|^{p_n}\le C(k,b,m)(n+2)^4
+                                            \qquad(n\ge1).
+\]
+The same criterion with a common \(m\) tests the uniform assertion.
+Any polynomial bound implies \(E(B)\le m\) in C2922.
+With \(m<E(B)\) these moments grow at least as \(\exp(cn/\log(n+2))\) eventually for a constant \(c>0\) depending on the input and \(m\).
+In the independent-copy version a fixed positive exponent \(p\) in the exponential growth test for every row order requires a finite negative moment of order \(2p\).
+The torsion-free scalar of [C1849](../claims/Yin_C_A1849_v1.md#decision-reviewed-uniform-lamp) at zero drift has logarithm zero and fails every such fixed-order test.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
