@@ -2941,6 +2941,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2963](Yin_R_A2963_v1.md) | Independent review of simultaneous log volumes in C2972 v1 | [v1](Yin_R_A2963_v1.md) |
 | [Yin_R_A2964](Yin_R_A2964_v1.md) | Worst binary tensor error and the two closing blocks | [v1](Yin_R_A2964_v1.md) |
 | [Yin_R_A2965](Yin_R_A2965_v1.md) | Simultaneous weighted approximation and powers of one integral scalar | [v1](Yin_R_A2965_v1.md) |
+| [Yin_R_A2966](Yin_R_A2966_v1.md) | Varying left cosets and distinct images in nilpotent cosets | [v1](Yin_R_A2966_v1.md) |
+| [Yin_R_A2967](Yin_R_A2967_v1.md) | Repetitions on an infinite orbit and the product estimate | [v1](Yin_R_A2967_v1.md) |
+| [Yin_R_A2968](Yin_R_A2968_v1.md) | Selected right cosets in the scaled Gram identity | [v1](Yin_R_A2968_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

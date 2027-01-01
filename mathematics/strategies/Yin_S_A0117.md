@@ -63,8 +63,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2947](../claims/Yin_C_A2947_v1.md#decision-reviewed-comparable-probabilities) gives fourth moments on intervals of word costs when the acting group has finite abelianization.
    [C2948](../claims/Yin_C_A2948_v1.md#decision-reviewed-periodic-gram) excludes the periodic case under its coefficient conditions and its point test on the torsion-free invariant intersection.
    The stabilizer test in the free product of the two cyclic groups suffices for the point test.
-   Test whether one can control the words when a point has many repetitions but its full stabilizer is still of infinite index.
-   In particular distinguish concentration at a single label from concentration of every label in the support.
+   [C2975](../claims/Yin_C_A2975_v1.md#decision-reviewed-varying-cosets) controls concentration on varying cosets and the number of images inside a nilpotent coset when the initial point has finite orbit modulo the periodic points.
+   [C2976](../claims/Yin_C_A2976_v1.md#decision-reviewed-nonperiodic-points) permits all periodic points in the fourth moment test.
+   [C2977](../claims/Yin_C_A2977_v1.md#decision-reviewed-selected-cosets) requires many repetitions at one nonperiodic point for the periodic Gram identity, with the point constrained by the ratios from selected right cosets.
+   Test whether repetitions from a common kernel of the action can be removed by measuring the number of distinct automorphisms on which the same small spectral projection gives a small quadratic form.
+   Keep the ratios from one selected coset separate from arbitrary points of the whole group.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

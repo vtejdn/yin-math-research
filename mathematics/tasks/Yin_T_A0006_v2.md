@@ -1425,6 +1425,14 @@ For periodic automorphisms of orders dividing \(p,q\), [C2947](../claims/Yin_C_A
 The scaled Gram identity is impossible when the invariant intersection \(D\) in C2948 is torsion-free, the point test holds there and one of the conditions on the averaged coefficient holds.
 The point test follows if the stabilizer of each nonidentity point of \(D\) lies in a finitely generated infinite-index subgroup of \(C_p*C_q\).
 For a trivial kernel of the quotient map the coefficient test is automatic, and for \(p=q=2\) no support or point condition is needed.
+
+[C2975](../claims/Yin_C_A2975_v1.md#decision-reviewed-varying-cosets) controls concentration on cosets even when the subgroup of the acting group varies with cost.
+[C2976](../claims/Yin_C_A2976_v1.md#decision-reviewed-nonperiodic-points) requires a point with infinite orbit and many repetitions in an auxiliary nilpotent subgroup if a large fourth moment persists on words of bounded multiplicity at the initial label.
+[C2977](../claims/Yin_C_A2977_v1.md#decision-reviewed-selected-cosets) applies this to periodic automorphisms and a positive injective Gram matrix with a finite rectangular factor over a torsion-free group.
+One point of infinite orbit must have a fixed positive fraction of the words giving a vanishing fraction as many images at every sufficiently large cost.
+The subgroup of points with finite orbit need not be normal.
+The point can be located using the ratios from selected right cosets of this subgroup, including just one singleton position for a scalar.
+The auxiliary nilpotent concentration, when needed, is only along a sequence.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
