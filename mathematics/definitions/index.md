@@ -220,6 +220,7 @@ The [relative Gram volume](../claims/Yin_C_A2951_v1.md#comparing-the-volumes) su
 The [tests in C2952](../claims/Yin_C_A2952_v1.md#testing-individual-columns) compare two such volumes with the same total weight while measuring paired angles on each array.
 For [a list of lattice images](../claims/Yin_C_A2959_v1.md#commuting-lists), the relative index uses the sum of all the images, including the original lattice.
 The [normalized width in C2960](../claims/Yin_C_A2960_v1.md#lattices-on-the-full-product) is the expected support function on independent signed coordinates divided by the number of factors.
+The [denominator group in C2962](../claims/Yin_C_A2962_v1.md#arithmetic-of-one-orthogonal) is the image of the integer lattice modulo that lattice under a rational orthogonal.
 
 ### Approximate groups and the trace norm
 

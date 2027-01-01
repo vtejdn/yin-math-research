@@ -242,6 +242,17 @@ The index per dimension and factor controls a normalized Rademacher width of the
 For identical orthogonals the optimal leading coefficient is two if any allowed path has odd weight and one if all weights are even.
 Both coefficients are attained to leading order by plane rotations.
 
+[C2961](../claims/Yin_C_A2961_v1.md#decision-reviewed-shared-paths) allows all binary path families containing the zero path, arbitrary real probability weights on the family and arbitrary full lattices on the entire tensor product.
+Column counts, table assignments and spectral precisions can vary between positions.
+If the normalized log indices are of smaller order than the log precision of multiplication, the real comparison error still converges to the full difference of C2951.
+The individual lattice indices can be large.
+For finite loss the ordinary gain after averaging vanishes, and for infinite loss the error diverges.
+
+[C2962](../claims/Yin_C_A2962_v1.md#decision-reviewed-cyclic-denominators) subtracts the cost of the two constant paths from the cost of all binary paths on the integer tensor lattice.
+At any fixed tensor order this difference can be arbitrarily small for all words of any prescribed bounded length in dyadic approximations to direct sums of a given finite list of orthogonals.
+The approximation holds in operator norm by concentrating each generator's denominator in a cyclic group.
+With different rational choices at the tensor positions one can even make the sum lattices equal using disjoint denominator primes.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

@@ -113,7 +113,8 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    A bound using these conditions needs genuine size dependence or additional control on the original input.
    [C2952](../claims/Yin_C_A2952_v1.md#decision-reviewed-separate-selections) permits exact limiting joint volumes on separate subspaces for the free auxiliary action in C2919, even with the output projection condition.
    Requiring small angles for the individual columns at the same time fails already for finitely many relative tests.
-   Test whether different finite actions with large relative lattice indices can recover the two volumes and leave a bounded error after accounting for the indices.
+   [C2961](../claims/Yin_C_A2961_v1.md#decision-reviewed-shared-paths) rules out avoiding that loss by using any family of shared binary choices in tensor products at sublogarithmic index cost.
+   Test a difference between two such costs when both individual indices are large, retaining the relative volume of the same two choices at the real place.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
