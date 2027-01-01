@@ -232,6 +232,11 @@ The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these
 For [C2895](../claims/Yin_C_A2895_v1.md#a-lower-bound-after-summation), the matrix at a group element consists of the nine coefficients obtained from the resolvent by one signed translation on each side.
 The combined quadratic form evaluates all the bilinear forms on the same pair \((X,X)\) and adds them, with \(X\) restricted to matrices with zero row and column sums.
 
+### Two automorphisms and moving lamps
+
+For [C2897](../claims/Yin_C_A2897_v1.md#orbit-averages-and-small-singular-values), the orbit energy on a subset of the positive words of length \(n\) counts ordered quadruples of words giving equal group differences of images, divided by \(2^{3n}\).
+The energy outside a subgroup is the maximum over the support labels outside it, taken as zero if there are none.
+
 ### Rows tested on unitary kernels
 
 For a matrix \(X\) over \(\mathbb CH\), [C2896 (2)](../claims/Yin_C_A2896_v1.md#full-restriction) defines \(E_H(X)\) by dividing the finite rows by all rows that vanish on \(\ker\pi(X)\) for every unitary representation \(\pi\).

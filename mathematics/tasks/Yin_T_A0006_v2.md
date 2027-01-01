@@ -1018,6 +1018,9 @@ Neither the required sequence of gains nor a bound on the full dyadic sum is kno
 For an injective scaled Gram identity [C2771](../claims/Yin_C_A2771_v1.md#the-scaled-gram-identity) places a divergent matrix on the intersection obtained by every inverse word.
 [C2773](../claims/Yin_C_A2773_v1.md#application-to-integral-squares-and-scaled-grams) and [C2774](../claims/Yin_C_A2774_v1.md#hypotheses-on-the-action) give effective bounds instead when two order inequalities hold and the action separates the indicated points and abelian classes rapidly enough.
 With bounded point multiplicities, the identity would require the finite orbit in [C2776](../claims/Yin_C_A2776_v1.md#a-necessary-finite-orbit).
+With cyclic stabilizers of nonidentity elements, [C2897](../claims/Yin_C_A2897_v1.md#decision-reviewed-orbit-averages) allows a virtually abelian subgroup on which no orbit energy decay is needed.
+Exponential decay in the word length outside that subgroup gives \(\mathrm t\mathbf1_{[0,e^{-t}]}(P)=O(t^{-1-\epsilon})\) for some \(\epsilon>0\) under the two order inequalities.
+This proves determinant class and excludes the scaled Gram identity for [the two shears on the moving lamps](../claims/Yin_C_A2897_v1.md#moving-lamps) with any torsion-free lamp group.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
