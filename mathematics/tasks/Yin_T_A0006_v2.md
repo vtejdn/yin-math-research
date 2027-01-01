@@ -915,6 +915,11 @@ Every prime contribution to the slope can stay unchanged in this last step.
 [C2865](../claims/Yin_C_A2865_v1.md#statement) preserves the small spectrum with its original trace mass while providing simultaneous signed lifts over every finite modulus.
 Consequently the uniform residues alone leave the real prediction loss undetermined.
 
+[C2955](../claims/Yin_C_A2955_v1.md#decision-reviewed-tree-extension) extends an arbitrary integral matrix and retains its whole singular law as a summand, with every additional singular value at least one.
+For any prescribed rational \(1\le p_0<2\), the extended matrix and its adjoint have bounded left inverses on all \(\ell^p\) for \(1\le p\le p_0\), as well as row-finite integer right inverses on all configurations.
+The bounds on the degree and the left inverse norms use only \(p_0\) and the maximum number of signed terms per row or column.
+A variant with fixed positions and signs multiplies the original singular values by an independent variable between \(1/2\) and \(8\).
+
 [C2870 v2](../claims/Yin_C_A2870_v2.md#decision-reviewed-dyadic-transfer) uses finite words in translations, signs, permutations and a single four-coordinate reflection.
 It recovers the full regular law by coefficient matrices of direct copies and gives exact infima for the omitted-zero logarithm.
 Both rectangular arrays can have only unit Smith factors at every prime.
