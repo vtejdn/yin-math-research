@@ -667,6 +667,25 @@ For a fixed label list on an amenable locally indicable group, [C2845](../claims
 [C2846](../claims/Yin_C_A2846_v1.md#statement) propagates the estimate through graph products with permutation actions.
 The possible dependence of \(C_\eta\) on \(\eta\) still prevents passing to the required lower bound at zero.
 
+On just three labels of \(K=\mathbb Z[1/2]\rtimes\mathbb Z\) with doubling, [C2849](../claims/Yin_C_A2849_v1.md#finite-matrices) gives a drop of order at least \(\sqrt{\log(1/s)}\) even at fixed scalar augmentation and bounded coefficient norm sum.
+One fixed operator tuple with identity augmentation has an injective regular evaluation with logarithmic integral minus infinity.
+The dyadic denominators are unbounded.
+For the normalized system with \(M=h^2,\ h=2^k\), [C2853](../claims/Yin_C_A2853_v1.md#statement) forces a clearing exponent at least \(M-O(k)\).
+The selected minor costs asymptotically \(hM/2\) binary digits in a finite rational Schur realization on a sofic overgroup, with the precise support and quotient tests there for arbitrary overgroups.
+
+The monic pencil of [C2850](../claims/Yin_C_A2850_v1.md#statement) has a finite inverse moment at every ordinary matrix triple but diverges at the regular translations \(t,xt,(txt)^{-1}\) of \(K\).
+[C2851](../claims/Yin_C_A2851_v1.md#statement) handles singular constant terms in polynomial matrices without adjoints.
+[C2852](../claims/Yin_C_A2852_v1.md#statement) adjoins adjoints by one bounded similarity, with the maximal ranks of a free product.
+This gives [C2854](../claims/Yin_C_A2854_v1.md#statement), where the two separate coefficient algebras have finite logarithms on all complex matrices, even with both tails after affiliated relative inverses.
+The tensor product still has an injective pencil with logarithm minus infinity.
+
+Using the [finite trace prescriptions](../claims/Yin_C_A2855_v1.md#statement), [C2856](../claims/Yin_C_A2856_v1.md#statement) gives one nine-term integral element on \(\mathbb F_2\times K\) with divergence in faithful traces agreeing with the regular trace on arbitrarily large balls.
+Only the trace on the free group changes.
+The regular trace gives a nonnegative full logarithm.
+In [C2857](../claims/Yin_C_A2857_v1.md#statement) the generated algebra can be a factor on using four free generators, with regular restrictions on any prescribed finite collection of finitely generated infinite-index subgroups.
+The nine terms are then fixed for all ball radii.
+The regular law on one specific cyclic subgroup suffices to prevent divergence, and the full logarithm is nonnegative in every torsion-free regular image where \(x\) survives.
+
 ## Subgroup expectations and Fourier coefficients
 
 For a locally indicable quotient and a subgroup containing its kernel, [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) computes the support of an expected range projection by a finite join.

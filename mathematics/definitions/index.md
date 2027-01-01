@@ -179,6 +179,10 @@ The [independent group comparison](../claims/Yin_C_A2840_v1.md#comparing-with-an
 The [enlarged class](../claims/Yin_C_A2843_v1.md#the-groups-allowed-in-a-comparison) permits covers from earlier stages embedded in the indicated test groups.
 The [finite expansion](../claims/Yin_C_A2844_v1.md#statement) keeps every output position reached by the retained inputs.
 In the [unitary tuple tests](../claims/Yin_C_A2848_v1.md#adding-the-model), the error of a relator is the rank of \(w(a)-I\).
+For the [three affine labels](../claims/Yin_C_A2849_v1.md#finite-matrices), internal matrix traces in the coefficient algebra are normalized.
+The [ordinary substitutions](../claims/Yin_C_A2854_v1.md#statement) allow any three complex matrices of a common size, with no group relations imposed.
+The [nine terms](../claims/Yin_C_A2856_v1.md#statement) keep the regular trace on the dyadic affine group and vary the tracial law of the free generators.
+The [cyclic comparison](../claims/Yin_C_A2857_v1.md#the-cyclic-test) uses the full logarithm including zero.
 
 ### Approximate groups and the trace norm
 
