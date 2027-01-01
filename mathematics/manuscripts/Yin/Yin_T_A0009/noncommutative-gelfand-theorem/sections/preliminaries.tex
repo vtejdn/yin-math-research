@@ -415,7 +415,13 @@ Since $\Phi$ is $2$-positive, it is positive \cite[Chapter~3, p.~26]{Pau02}, so 
 \]
 Thus $\Theta_\Phi(\rho)\in S_1(\cA)$.
 Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S_1(\cA))$.
-Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
+For every $a\in\cA$ and $\rho\in B^3$, we have
+\[
+ \Gamma(a)\bigl(\Theta_\Phi(\rho)\bigr)
+ =\Theta_\Phi(\rho)(a)
+ =\Tr_2\bigl(\rho\,\Phi(a)\bigr).
+\]
+Uniqueness in \eqref{eq:matrix-pullback} (Lemma~\ref{lem:bloch-pullback}) then gives \eqref{eq:probe-pullback-is-phi}.
 
 For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
 Moreover, for every $\rho\in B^3$ and $a\in\cA$ we have
