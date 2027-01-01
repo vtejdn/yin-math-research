@@ -25,6 +25,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_J_A0018](programs/Yin_J_A0018/readme.md) | Alternating relations of orders three and two through eight occurrences of the involution | [C1858](../claims/Yin_C_A1858_v1.md#argument) |
 | [Yin_J_A0019](programs/Yin_J_A0019/readme.md) | Integer enclosures for the angular integral of nine simultaneous Bessel bounds | [C1860](../claims/Yin_C_A1860_v1.md#argument) |
 | [Yin_J_A0020](programs/Yin_J_A0020/readme.md) | Exact marked walk coefficients from integer return counts, checked by free word reduction and a projection recurrence | [C2258](../claims/Yin_C_A2258_v1.md#tests) and [C2260](../claims/Yin_C_A2260_v1.md#computation-at-the-two-original-column-counts) |
+| [Yin_J_A0021](programs/Yin_J_A0021/readme.md) | Integer tests on two free-by-cyclic groups and necessary identifications in the outer sphere | [C2905](../claims/Yin_C_A2905_v1.md#integer-witnesses) |
 | [Yin_J_F0001](programs/Yin_J_F0001/readme.md) | dr97-tree-commutator — finite free-group endpoint/suffix and auxiliary scalar-column comparisons |  |
 | [Yin_J_F0002](programs/Yin_J_F0002/readme.md) | miy22-commutators — finite exact Fock word-action and adjoint-sign comparisons |  |
 | [Yin_J_F0003](programs/Yin_J_F0003/readme.md) | ms23-dual-combinatorics — finite exact q-polynomial dual, crossing and one-variable checks |  |

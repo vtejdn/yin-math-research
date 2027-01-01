@@ -823,6 +823,9 @@ Here positivity alone forces amenability of the support subgroup.
 For opposite signs and \(a^3=b^3\) or \(aba=bab\), [C2904](../claims/Yin_C_A2904_v1.md#decision-reviewed-opposite-triangles) likewise forces amenability from positivity.
 Thus, if the shortest reduced relation has length six and there is a negative one of that length, the logarithm is nonnegative except possibly for \(a^2 b a=b^2\) or \(a^2 b^2=ba\), up to interchanging or inverting the generators.
 These two possibilities require opposite signs.
+For either exception [C2905](../claims/Yin_C_A2905_v1.md#decision-reviewed-radius-nine) forces another relation of length at most eighteen, measured in the group defined by that exception alone.
+If the shortest new relation has length eighteen, at least \(48\) sites for \(a^2b^2=ba\), or \(255\) for \(a^2ba=b^2\), must coincide with other sites on the sphere of radius nine in the quotient.
+These counts concern sites, with no assertion of that many independent relations.
 
 ## Subgroup expectations and Fourier coefficients
 
