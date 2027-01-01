@@ -348,42 +348,22 @@ Applying Proposition~\ref{prop:probe-norm} to $\cQ_{\cG}(f)$ and using Propositi
 which proves \eqref{eq:automatic-cstar-identity}.
 \end{proof}
 
-When $\cG$ is unitarily invariant, the supremum in \eqref{eq:explicit-envelope} reduces to the fixed basepoint $e_1 e_1^*\in B^3$ and yields explicit expressions for $\cQ_{\cG}(f)$ in terms of scalar values of $f\circ\Theta$.
+When $\cG$ is unitarily invariant, the supremum in \eqref{eq:explicit-envelope} reduces to the fixed basepoint $e_1 e_1^*\in B^3$.
 
 \begin{definition}\label{def:unitarily-invariant}
 Let $K$ be a compact convex space.
 We say that a subset $\cG\subseteq\Aff(B^3,K)$ is \emph{unitarily invariant} if $\Theta^U\in\cG$ for every $\Theta\in\cG$ and every $U\in U(2)$.
 \end{definition}
 
-For the matrix-free expressions below, set
-\[
- \rho_1^\pm:=\frac{1}{2}\begin{pmatrix}1&\pm 1\\\pm 1&1\end{pmatrix}\in B^3,\qquad
- \rho_2^\pm:=\frac{1}{2}\begin{pmatrix}1&\mp\mathrm{i}\\\pm\mathrm{i}&1\end{pmatrix}\in B^3.
-\]
-
-\begin{proposition}\label{prop:unitary-invariance-envelope}
+\begin{remark}[Reduction to a fixed basepoint]\label{rem:unitary-invariance-envelope}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ be unitarily invariant and contain $\{\Theta_x\mid x\in K\}$.
-\begin{enumerate}
-\item For every $f\in\Aff(K)$ and every $x\in K$,
+For every $f\in\Aff(K)$ and every $x\in K$,
 \begin{equation}\label{eq:fixed-basepoint-envelope}
  \cQ_{\cG}(f)(x)
  =\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2
  =|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2.
 \end{equation}
-\item For every $f\in\Aff(K)$ and every $x\in K$,
-\begin{equation}\label{eq:scalar-envelope-formula}
- \cQ_{\cG}(f)(x)
- =|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\left|\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}\right|^2,
-\end{equation}
-and for every $h\in\Aff_{\R}(K)$ and every $x\in K$,
-\begin{equation}\label{eq:real-envelope-chord}
- \cQ_{\cG}(h)(x)=h(x)^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\left(\frac{h(\Theta(\rho_1^+))-h(\Theta(\rho_1^-))}{2}\right)^2.
-\end{equation}
-\end{enumerate}
-\end{proposition}
-
-\begin{proof}
-(i) Fix $f\in\Aff(K)$ and $x\in K$.
+Indeed, fix $f\in\Aff(K)$ and $x\in K$.
 Taking $u=e_1$ in \eqref{eq:explicit-envelope} yields
 \[
  \sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2
@@ -407,40 +387,7 @@ For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, equation \eqref{eq:rank-one
  =\begin{pmatrix}f(x)\\ e_2^*\Theta^\#(f)e_1\end{pmatrix}.
 \]
 Hence $\|\Theta^\#(f)e_1\|_2^2=|f(x)|^2+|e_2^*\Theta^\#(f)e_1|^2$, and taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields the second equality in \eqref{eq:fixed-basepoint-envelope}.
-
-(ii) Direct calculation gives
-\[
- e_1 e_2^*
- =\begin{pmatrix}0&1\\0&0\end{pmatrix}
- =\frac{\rho_1^+-\rho_1^-}{2}+\mathrm{i}\,\frac{\rho_2^+-\rho_2^-}{2}.
-\]
-By \eqref{eq:matrix-pullback}, it follows that
-\[
- e_2^*\Theta^\#(f)e_1
- =\Tr_2\bigl(e_1 e_2^*\Theta^\#(f)\bigr)
- =\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}.
-\]
-Substituting this expression into \eqref{eq:fixed-basepoint-envelope} proves \eqref{eq:scalar-envelope-formula}.
-
-Suppose now that $h\in\Aff_{\R}(K)$ and $\Theta\in\cG$ satisfies $\Theta(e_1 e_1^*)=x$.
-Set $r_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))\in\R$ for $j\in\{1,2\}$.
-Choose $\omega\in\C$ with $|\omega|=1$ such that
-\[
- \overline{\omega}\bigl(r_1(\Theta)+\mathrm{i}r_2(\Theta)\bigr)
- =\bigl(r_1(\Theta)^2+r_2(\Theta)^2\bigr)^{1/2},
-\]
-and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
-By unitary invariance of $\cG$, we have $\Theta^U\in\cG$, and $\Theta^U(e_1 e_1^*)=\Theta(Ue_1 e_1^*U^*)=\Theta(e_1 e_1^*)=x$.
-By Lemma~\ref{lem:bloch-pullback}\textup{(v)},
-\[
- r_1(\Theta^U)+\mathrm{i}r_2(\Theta^U)
- =e_2^*(\Theta^U)^\#(h)e_1
- =e_2^*U^*\Theta^\#(h)Ue_1
- =\overline{\omega}\bigl(r_1(\Theta)+\mathrm{i}r_2(\Theta)\bigr)\in[0,\infty).
-\]
-Thus $r_2(\Theta^U)=0$ and $r_1(\Theta^U)^2=r_1(\Theta)^2+r_2(\Theta)^2$.
-Taking suprema in \eqref{eq:scalar-envelope-formula} yields \eqref{eq:real-envelope-chord}.
-\end{proof}
+\end{remark}
 
 \subsection{The family \texorpdfstring{$\cG(\cA)$}{G(A)} on the state space}\label{subsec:cstar-bloch-family}
 
