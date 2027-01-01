@@ -1433,6 +1433,12 @@ One point of infinite orbit must have a fixed positive fraction of the words giv
 The subgroup of points with finite orbit need not be normal.
 The point can be located using the ratios from selected right cosets of this subgroup, including just one singleton position for a scalar.
 The auxiliary nilpotent concentration, when needed, is only along a sequence.
+
+[C2978](../claims/Yin_C_A2978_v1.md#decision-reviewed-acting-count) counts distinct elements of an arbitrary infinite two-generator acting group at which the compression to a common low spectral space has small mean.
+If this number times the trace of the projection stays bounded, the number is of order \(t\), the trace is of order \(1/t\) at threshold \(e^{-t}\), and the walk has positive entropy rate.
+[C2979](../claims/Yin_C_A2979_v1.md#decision-reviewed-actual-action) obtains this condition from finite stabilizers just at the selected ratios.
+This also requires a large fourth moment on a single orbit, with no period assumptions on the automorphisms.
+It excludes the scaled Gram identity for left shifts on functions decaying off finite sets, even with an additional group of commuting actions.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
