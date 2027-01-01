@@ -354,6 +354,11 @@ The same comparison holds for every entry of \(X\) and for every fixed nonconsta
 The remaining mass below one unit of trace can still have divergent integral.
 See [R1263](../audits/reviews/Yin_R_A1263_v1.md#finding), [R1264](../audits/reviews/Yin_R_A1264_v1.md#finding) and [R1265](../audits/reviews/Yin_R_A1265_v1.md#finding).
 
+Under integral ranks, [C2946](../claims/Yin_C_A2946_v1.md#decision-reviewed-reversed-ratios) characterizes the cost of the reversed ratios by comparing two conditional quantiles of \(|B|\) on a logarithmic scale.
+Without a cutoff the comparison uses the integral of the distance of the center-valued small spectral count to the nearest of zero and one.
+For a fixed minimal failure, if the reversed costs of an inverse entry at every generator are simultaneously negligible along a sequence of cutoffs, some tracial state supported on the amenable radical gives \(B\) nullity at least one.
+This is impossible for a group with trivial amenable radical.
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
@@ -1307,6 +1312,10 @@ The comparison with the full inverse then holds for every column at a minimal fa
 For the full inverse the equivalent test uses \(P^{1/2}sP^{-1/2}\) in the notation here.
 Over arbitrary varying groups one can take the supremum over all group elements \(s\) with constants depending only on size and coefficient sum.
 The underlying joint estimate needs only a bounded number of translations, chosen separately at each input and cutoff in this last case.
+[C2945](../claims/Yin_C_A2945_v1.md#decision-reviewed-noncentral-translations) subdivides all edges outside the spanning tree of the minimal matrix.
+For this changed matrix, conjugation of every noncentral group element by the square root of the Gram matrix with its kernel projection added detects the inverse tail up to bounded area on the positive logarithmic axis.
+The comparison retains all the tests of C1312 under their respective hypotheses, even in varying groups.
+Two examples with growing support show why the short tests at one row and one column alone do not control this conjugation, even with both orders of the ratios bounded in the second example.
 Controlling the generator costs or exhibiting a divergent integral input on a torsion-free group remains open.
 
 For two subgroups with locally indicable subgroups of bounded index, [C2785](../claims/Yin_C_A2785_v1.md#the-same-cutoff-for-the-column-and-the-error) measures the part of an inverse column left after approximation on the subgroups, with integral multipliers of bounded format.

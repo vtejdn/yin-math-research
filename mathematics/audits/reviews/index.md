@@ -2910,6 +2910,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2932](Yin_R_A2932_v1.md) | Independent review of the two word lengths in C2942 v1 | [v1](Yin_R_A2932_v1.md) |
 | [Yin_R_A2933](Yin_R_A2933_v1.md) | Independent review of the quotient support and normalization argument in C2943 | [v1](Yin_R_A2933_v1.md) |
 | [Yin_R_A2934](Yin_R_A2934_v1.md) | An integrable logarithm on the identity coset and the scaled Gram equation | [v1](Yin_R_A2934_v1.md) |
+| [Yin_R_A2935](Yin_R_A2935_v1.md) | Independent review of subdivision, short tests and the two examples in C2945 v1 | [v1](Yin_R_A2935_v1.md) |
+| [Yin_R_A2936](Yin_R_A2936_v1.md) | Conditional medians, reversed ratios and the generator test in C2946 v1 | [v1](Yin_R_A2936_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
