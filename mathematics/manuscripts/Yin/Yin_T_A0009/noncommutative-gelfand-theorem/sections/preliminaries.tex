@@ -219,11 +219,16 @@ For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, Lemma~\ref{lem:bloch-pullba
  =\Theta^\#(g)e_1+\lambda e_1
  =\begin{pmatrix}g(x)+\lambda\\ e_2^*\Theta^\#(g)e_1\end{pmatrix}.
 \]
-Expanding the squared norm gives
-\[
+Expanding the squared norm and using \eqref{eq:rank-one-pullback} gives
+\begin{align*}
  \bigl\|\Theta^\#(g+\lambda 1)e_1\bigr\|_2^2
- =\bigl\|\Theta^\#(g)e_1\bigr\|_2^2+\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
-\]
+ &=\bigl\|\Theta^\#(g)e_1+\lambda e_1\bigr\|_2^2\\
+ &=\bigl\|\Theta^\#(g)e_1\bigr\|_2^2
+  +\overline{\lambda}\,e_1^*\Theta^\#(g)e_1
+  +\lambda\,\overline{e_1^*\Theta^\#(g)e_1}
+  +|\lambda|^2\|e_1\|_2^2\\
+ &=\bigl\|\Theta^\#(g)e_1\bigr\|_2^2+\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
+\end{align*}
 Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields the covariance identities
 \begin{align}
  \cQ_{\cG}(\lambda f)&=|\lambda|^2\cQ_{\cG}(f),\label{eq:q-scaling}\\
