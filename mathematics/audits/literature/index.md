@@ -992,6 +992,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ope26ai unaudited discovery overview](Ope26ai/readme.md#unaudited-discovery-overview) | Alternating spectral zeta determinants, normalization, and recovery of a harmonic spectrum in Paper IV, §3 and §19. |
 | [Ope26aj unaudited discovery overview](Ope26aj/readme.md#unaudited-discovery-overview) | Removing stationary forms, leading terms, and integral determinant lines for abelian varieties in Paper XV. |
 | [JOPS12 unaudited discovery overview](JOPS12/readme.md#unaudited-discovery-overview) | Quantum hypothesis testing, the Fenchel–Legendre transform and Hoeffding exponents in Proposition 2.2 and Theorem 6.6. |
+| [BCG14 unaudited discovery overview](BCG14/readme.md#unaudited-discovery-overview) | Standardized sums, Fisher information, the entropy comparison and the expansion in Theorem 1.1 and Corollary 1.2. |
+| [DCT91 unaudited discovery overview](DCT91/readme.md#unaudited-discovery-overview) | Entropy power, Fisher information and the isoperimetric inequality for entropies in Theorem 16, equation (34). |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

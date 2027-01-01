@@ -2836,6 +2836,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2858](Yin_R_A2858_v1.md#finding) | Independent review of approximation at smaller regular rank and the height test in C2869 | [v1](Yin_R_A2858_v1.md) |
 | [Yin_R_A2859](Yin_R_A2859_v2.md#finding) | Independent reviews of the finite dyadic formulas and explicit transfer in C2870 | [v1](Yin_R_A2859_v1.md), [v2](Yin_R_A2859_v2.md) |
 | [Yin_R_A2860](Yin_R_A2860_v1.md) | Independent review of equal heights, the price comparison and volume loss in C2871 | [v1](Yin_R_A2860_v1.md) |
+| [Yin_R_A2861](Yin_R_A2861_v1.md) | Independent review of information from bounded carries and the regularized prediction estimate in C2872 | [v1](Yin_R_A2861_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
