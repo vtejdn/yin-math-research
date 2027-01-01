@@ -26,7 +26,6 @@ Each $\Phi\in S_2(\cA)$ induces a continuous affine map $\Theta_\Phi\colon B^3\r
 \[
  \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\}\subseteq\Aff(B^3,S_1(\cA)).
 \]
-Write $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ for the standard basis of $\C^2$, so that the rank-one projection $e_1 e_1^*$ belongs to $B^3$.
 For each $f\in\Aff(S_1(\cA))$, we set
 \[
  \|f\|_{\cG(\cA)}:=\sup_{\Theta\in\cG(\cA)}\|\Theta^\#(f)\|
@@ -34,9 +33,10 @@ For each $f\in\Aff(S_1(\cA))$, we set
 and define $\cQ_{\cG(\cA)}(f)\colon S_1(\cA)\rightarrow[0,\infty)$ by
 \[
  \cQ_{\cG(\cA)}(f)(\varphi)
- :=\sup_{\substack{\Theta\in\cG(\cA)\\\Theta(e_1 e_1^*)=\varphi}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2
- \qquad\bigl(\varphi\in S_1(\cA)\bigr).
+ :=\sup_{\substack{\Theta\in\cG(\cA),\ \|u\|_2=1\\\Theta(uu^*)=\varphi}}\bigl\|\Theta^\#(f)u\bigr\|_2^2
+ \qquad\bigl(\varphi\in S_1(\cA)\bigr),
 \]
+where $u$ ranges over unit vectors in $\C^2$ (for which the rank-one projection $uu^*$ belongs to $B^3$).
 \end{notation}
 
 Here is our main theorem.
@@ -58,7 +58,7 @@ is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
-The key identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ (established in Proposition~\ref{prop:cstar-quadratic-envelope}): by Proposition~\ref{prop:probe-norm-and-envelope}, at every state $\varphi\in S_1(\cA)$ the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
+The key identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ (established in Proposition~\ref{prop:cstar-quadratic-envelope}): by Proposition~\ref{prop:probe-norm-and-envelope}, at every state $\varphi\in S_1(\cA)$ the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $\|(I_2-uu^*)\Theta^\#(\Gamma(a))u\|_2^2$ over all $\Theta\in\cG(\cA)$ and unit vectors $u\in\C^2$ with $\Theta(uu^*)=\varphi$.
 From this identity, formula~\eqref{eq:intro-polarized-product} yields $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
 Combining $\sup_{\varphi\in S_1(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ shows that $\Gamma$ is an isometry.
 

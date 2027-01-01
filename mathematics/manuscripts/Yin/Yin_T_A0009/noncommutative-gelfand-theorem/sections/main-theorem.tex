@@ -8,26 +8,26 @@ Let $\cA$ be a unital $C^*$-algebra.
 For every $a\in\cA$ and every $\varphi\in S_1(\cA)$,
 \[
  \cQ_{\cG(\cA)}(\Gamma(a))(\varphi)
- =\sup_{\substack{\Theta\in\cG(\cA)\\ \Theta(e_1 e_1^*)=\varphi}}
- \bigl\|\Theta^\#(\Gamma(a))e_1\bigr\|_2^2
+ =\sup_{\substack{\Theta\in\cG(\cA),\ \|u\|_2=1\\ \Theta(uu^*)=\varphi}}
+ \bigl\|\Theta^\#(\Gamma(a))u\bigr\|_2^2
  =\varphi(a^*a),
 \]
-and the supremum is attained by some $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
+and the supremum is attained by some $\Theta\in\cG(\cA)$ and unit vector $u\in\C^2$ with $\Theta(uu^*)=\varphi$.
 In particular, $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S_1(\cA))$ for every $a\in\cA$.
 \end{proposition}
 
 \begin{proof}
 Fix $a\in\cA$ and $\varphi\in S_1(\cA)$.
-Let $\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ satisfy $\Theta_\Phi(e_1 e_1^*)=\varphi$.
+Let $\Theta_\Phi\in\cG(\cA)$ (with $\Phi\in S_2(\cA)$) and a unit vector $u\in\C^2$ satisfy $\Theta_\Phi(uu^*)=\varphi$.
 By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:choi-schwarz}, we have
 \begin{align*}
- \bigl\|\Theta_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2
- &=e_1^*\Phi(a)^*\Phi(a)e_1\\
- &\le e_1^*\Phi(a^*a)e_1\\
- &=\Theta_\Phi(e_1 e_1^*)(a^*a)\\
+ \bigl\|\Theta_\Phi^\#(\Gamma(a))u\bigr\|_2^2
+ &=u^*\Phi(a)^*\Phi(a)u\\
+ &\le u^*\Phi(a^*a)u\\
+ &=\Theta_\Phi(uu^*)(a^*a)\\
  &=\varphi(a^*a).
 \end{align*}
-Taking the supremum over all such $\Theta_\Phi$ gives $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)\le\varphi(a^*a)$.
+Taking the supremum over all such $\Theta_\Phi$ and $u$ gives $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)\le\varphi(a^*a)$.
 
 We next show that this upper bound is attained.
 For that purpose, we construct a $\Phi\in S_2(\cA)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ such that $\bigl\|\Theta_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2=\varphi(a^*a)$.
@@ -100,8 +100,8 @@ Since $\Gamma$ is complex-linear and preserves the involution, combining this wi
  &=\Gamma(ab).
 \end{align*}
 
-Finally, by Lemma~\ref{lem:cstar-probes-basic}, $\cG(\cA)$ is unitarily invariant and contains all constant maps.
-Since $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S_1(\cA))$ for every $f\in\Aff(S_1(\cA))$, Proposition~\ref{prop:unitary-invariance-envelope}(ii) applies and gives $\|\Gamma(a)\|_{\cG(\cA)}^2=\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty$.
+Finally, by Lemma~\ref{lem:cstar-probes-basic}, $\cG(\cA)$ contains all constant maps.
+Since $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S_1(\cA))$ for every $f\in\Aff(S_1(\cA))$, Proposition~\ref{prop:probe-norm-and-envelope}(iv) applies and gives $\|\Gamma(a)\|_{\cG(\cA)}^2=\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty$.
 Applying Lemma~\ref{lem:kadison-surjectivity} to the self-adjoint element $a^*a\in\cA_{\mathrm{sa}}$ then yields
 \[
  \|\Gamma(a)\|_{\cG(\cA)}^2
@@ -115,18 +115,18 @@ In particular, $(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)
 \end{proof}
 
 \begin{proposition}\label{prop:single-map-product}
-Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, let $\varphi\in S_1(\cA)$, and let $\Phi\in S_2(\cA)$.
-If $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi$ attains the supremum
+Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, let $\varphi\in S_1(\cA)$, let $\Phi\in S_2(\cA)$, and let $u\in\C^2$ be a unit vector.
+If $\Theta_\Phi(uu^*)=\varphi$ and $(\Theta_\Phi,u)$ attains the supremum
 \[
  \cQ_{\cG(\cA)}(g)(\varphi)
- =\sup_{\substack{\Theta\in\cG(\cA)\\ \Theta(e_1 e_1^*)=\varphi}}
- \bigl\|\Theta^\#(g)e_1\bigr\|_2^2,
+ =\sup_{\substack{\Theta\in\cG(\cA),\ \|w\|_2=1\\ \Theta(ww^*)=\varphi}}
+ \bigl\|\Theta^\#(g)w\bigr\|_2^2,
 \]
-then
+then for any unit vector $v\in\C^2$ orthogonal to $u$,
 \begin{equation}\label{eq:single-map-product}
  (f\star g)(\varphi)
- =e_1^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)e_1
- =f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr).
+ =u^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)u
+ =f(\varphi)\,g(\varphi)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr).
 \end{equation}
 \end{proposition}
 
@@ -134,26 +134,26 @@ then
 By Lemma~\ref{lem:kadison-surjectivity}, we may write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$.
 By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 \[
- \bigl\|\Theta_\Phi^\#(g)e_1\bigr\|_2^2
+ \bigl\|\Theta_\Phi^\#(g)u\bigr\|_2^2
  =\cQ_{\cG(\cA)}(g)(\varphi)
  =\varphi(b^*b).
 \]
 
 For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
 By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
-By \eqref{eq:rank-one-pullback}, \eqref{eq:probe-pullback-is-phi}, and $\Theta_\Phi(e_1 e_1^*)=\varphi$, we have
+By \eqref{eq:rank-one-pullback}, \eqref{eq:probe-pullback-is-phi}, and $\Theta_\Phi(uu^*)=\varphi$, we have
 \[
- e_1^*\Phi(c)e_1
- =e_1^*\Theta_\Phi^\#(\Gamma(c))e_1
- =\Gamma(c)\bigl(\Theta_\Phi(e_1 e_1^*)\bigr)
+ u^*\Phi(c)u
+ =u^*\Theta_\Phi^\#(\Gamma(c))u
+ =\Gamma(c)\bigl(\Theta_\Phi(uu^*)\bigr)
  =\varphi(c)
  \qquad(c\in\cA).
 \]
 In particular, since $\Phi(b)=\Theta_\Phi^\#(g)$ by \eqref{eq:probe-pullback-is-phi},
 \[
- e_1^*\Delta(b)e_1
- =e_1^*\Phi(b^*b)e_1-\bigl\|\Phi(b)e_1\bigr\|_2^2
- =\varphi(b^*b)-\bigl\|\Theta_\Phi^\#(g)e_1\bigr\|_2^2
+ u^*\Delta(b)u
+ =u^*\Phi(b^*b)u-\bigl\|\Phi(b)u\bigr\|_2^2
+ =\varphi(b^*b)-\bigl\|\Theta_\Phi^\#(g)u\bigr\|_2^2
  =0.
 \]
 For any $\lambda\in\C$, expanding $\Delta(b+\lambda a^*)$ gives
@@ -163,45 +163,45 @@ For any $\lambda\in\C$, expanding $\Delta(b+\lambda a^*)$ gives
   +\overline{\lambda}\bigl(\Phi(ab)-\Phi(a^*)^*\Phi(b)\bigr)+|\lambda|^2\Delta(a^*).
 \]
 Since $\Phi$ is positive (Lemma~\ref{lem:cstar-state-and-s2}) and hence preserves adjoints \cite[pp.~66--67]{AS01}, the two middle terms are adjoints of each other.
-Using the positivity of $\Delta(b+\lambda a^*)$ and $e_1^*\Delta(b)e_1=0$, we therefore obtain
+Using the positivity of $\Delta(b+\lambda a^*)$ and $u^*\Delta(b)u=0$, we therefore obtain
 \[
- 0\le e_1^*\Delta(b+\lambda a^*)e_1
- =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)
-  +|\lambda|^2 e_1^*\Delta(a^*)e_1.
+ 0\le u^*\Delta(b+\lambda a^*)u
+ =2\operatorname{Re}\Bigl(\lambda\,u^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)u\Bigr)
+  +|\lambda|^2 u^*\Delta(a^*)u.
 \]
-Since this inequality holds for all $\lambda\in\C$, the term $e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1$ must vanish.
+Since this inequality holds for all $\lambda\in\C$, the term $u^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)u$ must vanish.
 Hence
 \[
  \varphi(b^*a^*)
- =e_1^*\Phi(b^*a^*)e_1
- =e_1^*\Phi(b)^*\Phi(a^*)e_1.
+ =u^*\Phi(b^*a^*)u
+ =u^*\Phi(b)^*\Phi(a^*)u.
 \]
 
 Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints yields
 \begin{equation}\label{eq:single-vector-multiplicative}
  \varphi(ab)
- =e_1^*\Phi(ab)e_1
- =e_1^*\Phi(a)\Phi(b)e_1.
+ =u^*\Phi(ab)u
+ =u^*\Phi(a)\Phi(b)u.
 \end{equation}
-Using Theorem~\ref{thm:main}, \eqref{eq:single-vector-multiplicative}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{e_1,e_2\}$ of $\C^2$, we obtain
+Using Theorem~\ref{thm:main}, \eqref{eq:single-vector-multiplicative}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{u,v\}$ of $\C^2$, we obtain
 \begin{align*}
  (f\star g)(\varphi)
  &=\Gamma(ab)(\varphi)\\
  &=\varphi(ab)\\
- &=e_1^*\Phi(a)\Phi(b)e_1\\
- &=e_1^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)e_1\\
- &=\bigl(e_1^*\Theta_\Phi^\#(f)e_1\bigr)\bigl(e_1^*\Theta_\Phi^\#(g)e_1\bigr)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr)\\
- &=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr).
+ &=u^*\Phi(a)\Phi(b)u\\
+ &=u^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)u\\
+ &=\bigl(u^*\Theta_\Phi^\#(f)u\bigr)\bigl(u^*\Theta_\Phi^\#(g)u\bigr)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr)\\
+ &=f(\varphi)\,g(\varphi)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr).
 \end{align*}
-The last equality uses $e_1^*\Theta_\Phi^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta_\Phi^\#(g)e_1=g(\varphi)$ from \eqref{eq:rank-one-pullback}.
+The last equality uses $u^*\Theta_\Phi^\#(f)u=f(\varphi)$ and $u^*\Theta_\Phi^\#(g)u=g(\varphi)$ from \eqref{eq:rank-one-pullback}.
 This proves \eqref{eq:single-map-product}.
 \end{proof}
 
 \begin{remark}[Relation to Choi's multiplicative domain]\label{rem:multiplicative-domain}
 Recall Choi's multiplicative-domain criterion \cite{Cho74}: for any unital $2$-positive map $\Phi\colon\cA\rightarrow\mathcal{B}$ between unital $C^*$-algebras and any $b\in\cA$, the identity $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ holds if and only if $\Phi(ab)=\Phi(a)\Phi(b)$ for all $a\in\cA$; similarly, $\Phi(bb^*)=\Phi(b)\Phi(b)^*$ holds if and only if $\Phi(ba)=\Phi(b)\Phi(a)$ for all $a\in\cA$.
 In particular, the multiplicative domain $\{b\in\cA\mid\Phi(b^*b)=\Phi(b)^*\Phi(b)\text{ and }\Phi(bb^*)=\Phi(b)\Phi(b)^*\}$ is a $C^*$-subalgebra of $\cA$ on which $\Phi$ is a $*$-homomorphism.
-In Proposition~\ref{prop:single-map-product}, by contrast, a maximizer $\Theta_\Phi\in\cG(\cA)$ (with $\Phi\in S_2(\cA)$) for $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ satisfying $\Theta_\Phi(e_1 e_1^*)=\varphi$ need not satisfy the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on $\C^2$, but only the scalar equality $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$ at $e_1$.
-As the proof shows, this weaker condition at the single vector $e_1$ already implies $e_1^*\Phi(ab)e_1=e_1^*\Phi(a)\Phi(b)e_1$ (established in \eqref{eq:single-vector-multiplicative}) for every $a\in\cA$, which in turn yields \eqref{eq:single-map-product}.
+In Proposition~\ref{prop:single-map-product}, by contrast, a maximizer $(\Theta_\Phi,u)$ (with $\Phi\in S_2(\cA)$ and unit vector $u\in\C^2$) for $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ satisfying $\Theta_\Phi(uu^*)=\varphi$ need not satisfy the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on $\C^2$, but only the scalar equality $u^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))u=0$ at $u$.
+As the proof shows, this weaker condition at the single vector $u$ already implies $u^*\Phi(ab)u=u^*\Phi(a)\Phi(b)u$ (established in \eqref{eq:single-vector-multiplicative}) for every $a\in\cA$, which in turn yields \eqref{eq:single-map-product}.
 \end{remark}
 
 To conclude, we examine what happens to the representation of Theorem~\ref{thm:main} when $\cA$ is commutative.
