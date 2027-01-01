@@ -156,6 +156,12 @@ Even with these requirements, the individual and uniform assertions on torsion-f
 The equivalences survive restriction to injective evaluations.
 A divergent injective evaluation with torsion satisfies the same local tests.
 
+[C2931](../claims/Yin_C_A2931_v1.md#decision-reviewed-proper-actions) gives one signed template for two groups on the same alphabet, with nonnegative logarithm on the torsion-free side and divergent logarithm on the side with an involution.
+For every proper subset of the letters there is an integral isomorphism on finite vectors and a separate unitary intertwining the full matrices, their adjoints, the layer projections and the right translations from that subset.
+Both maps can depend on the subset.
+All mixed matrix norms, ranks and singular atom masses agree in these comparisons.
+No single bijection intertwines the right actions of all letters, and every linear surjection on finite complex vectors intertwining even just the matrix and the layer projections from the first side to the second is unbounded.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

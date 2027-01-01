@@ -72,7 +72,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2928](../claims/Yin_C_A2928_v1.md#decision-reviewed-free-translation) retains matching left and right actions for a proportion of labels tending to one.
    A single free translation reveals exponentially different real measurements even when the arithmetic tests for the resulting scalar have all Smith factors one.
    [C2929](../claims/Yin_C_A2929_v1.md#decision-reviewed-positive-alphabet) permits positive words in four generators whose proper subsets freely generate, with a prescribed interval of exact free rank and determinant sign.
-   Test whether compatibility of the right actions across these subsets is necessary even when retaining whole layers of a linearization.
+   [C2931](../claims/Yin_C_A2931_v1.md#decision-reviewed-proper-actions) gives separate integral and unitary comparisons for every proper subset, keeping the whole signed matrix, its adjoint and the layers.
+   These comparisons allow opposite logarithm tests even with all mixed ranks and operator norms matching.
+   They cannot use one right intertwiner for all subsets.
    [C2930](../claims/Yin_C_A2930_v1.md#decision-reviewed-cubic-template) recovers both original questions on connected cubic covers with four positive labels, even on injective evaluations.
    Both orientations retain integral left inverses on every finite column restriction, and all word tests up to a prescribed sublinear scale have their free ranks and the integral sign.
    Seek a bound retaining the joint action of all four labels on the full cover, since any argument from these finite tests alone also applies to the divergent case with torsion.
