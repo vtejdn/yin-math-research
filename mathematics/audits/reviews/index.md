@@ -2892,6 +2892,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2914](Yin_R_A2914_v1.md) | Independent review of the decreasing orders and spectral windows in C2924 | [v1](Yin_R_A2914_v1.md) |
 | [Yin_R_A2915](Yin_R_A2915_v1.md) | Independent review of the single column approximation of ordinary powers in C2925 | [v1](Yin_R_A2915_v1.md) |
 | [Yin_R_A2916](Yin_R_A2916_v1.md) | Independent review of uniform radius recovery by an integer vector in C2926 | [v1](Yin_R_A2916_v1.md) |
+| [Yin_R_A2917](Yin_R_A2917_v1.md) | Independent review of the scalar arithmetic comparison in C2927 | [v1](Yin_R_A2917_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
