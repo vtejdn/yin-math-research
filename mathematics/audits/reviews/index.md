@@ -2895,6 +2895,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2917](Yin_R_A2917_v1.md) | Independent review of the scalar arithmetic comparison in C2927 | [v1](Yin_R_A2917_v1.md) |
 | [Yin_R_A2918](Yin_R_A2918_v1.md) | Independent review of the arithmetic comparisons with one free translation in C2928 | [v1](Yin_R_A2918_v1.md) |
 | [Yin_R_A2919](Yin_R_A2919_v1.md) | Independent review of the positive word embedding and free subsets in C2929 | [v1](Yin_R_A2919_v1.md) |
+| [Yin_R_A2920](Yin_R_A2920_v1.md) | Independent review of the four-letter cubic templates and transfer of the two lower bounds in C2930 | [v1](Yin_R_A2920_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

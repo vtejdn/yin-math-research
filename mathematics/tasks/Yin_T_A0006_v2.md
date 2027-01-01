@@ -147,6 +147,15 @@ It preserves torsion-freeness and gives the original matrix laws on inclusion.
 For any prescribed \(N\) one can require the free ranks and nonnegative omitted logarithms of all integral word matrices with word length \(l\) and smaller size \(r\) satisfying \(4l(r+1)<N\).
 The positive words carrying the original inputs grow with \(N\), so this range does not by itself control the encoded matrices.
 
+[C2930](../claims/Yin_C_A2930_v1.md#decision-reviewed-cubic-template) gives one computable matrix template for each input size and coefficient bound, after fixing a minimum girth and a computable nonnegative integer function \(f(m)=o(m)\).
+The matrix of size \(m\) is the biadjacency of a simple cubic bipartite graph with connected regular cover, using only the four positive letters and the identity.
+Every proper subset generates freely.
+At \(l(r+1)\le f(m)\), all shorter tests as above have their free ranks, all their free singular atom masses and the nonnegative sign for integral coefficients.
+Every finite column restriction of the template and its adjoint has an integer left inverse.
+Even with these requirements, the individual and uniform assertions on torsion-free groups are equivalent to the respective assertions for the full templates, with explicit bound transfer.
+The equivalences survive restriction to injective evaluations.
+A divergent injective evaluation with torsion satisfies the same local tests.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
