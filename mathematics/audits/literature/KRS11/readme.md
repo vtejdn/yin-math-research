@@ -21,3 +21,4 @@ I inspected the introductory scope, the statement on pp. 5–6 and the applicati
 I accept the stated specialization to a holomorphic map of the unit disk omitting zero and one with center value \(-1\).
 The input is the derivative bound \(\Gamma(1/4)^4/(2\pi^2)\).
 I did not audit the underlying metric estimates or the original paper of Hempel, identified in reference 12 on p. 18.
+For the repeated term in the sum in Lemma 4.11 of the preprint and its scope at the equal parameters, see the [comparison in C2936](../../../claims/Yin_C_A2936_v1.md#decision-reviewed-analytic-changes).

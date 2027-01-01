@@ -61,6 +61,13 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    Generation of the rational function field allows the stated collisions, so a contradiction needs more than the coincidences of values.
    Alternatively, use the same extra row at all powers of a prime to exclude a compatible sequence.
    By C2218, infinitely many prime obstructions would exclude the symmetric law even over complex group rings.
+   On 1 January 2027 UTC, after the finite tests in C2894, I searched for a passage from finitely many denominator primes to algebraicity, using arithmetic holonomy, rationality for \(q\)-difference equations and finite orbits of algebraic correspondences.
+   The search did not supply this passage for the nonlinear stationary equation.
+   I tested instead the formal and complex changes in [CDT25, Theorem 2.0.1](../literature/pdf/CDT25--author.pdf#page=9) and the separate local maps in [CDT25b, pp. 5–6](../literature/pdf/CDT25b.pdf#page=5).
+   [C2936](../claims/Yin_C_A2936_v1.md#decision-reviewed-analytic-changes) rules out the direct comparison for a formal change converging on all thirteen indicated open disks.
+   [C2937](../claims/Yin_C_A2937_v1.md#decision-reviewed-two-disks) limits the remaining analytic maps but distinguishes convergence on the open disk from algebraic continuation on the closed disk.
+   Set aside the direct comparison unless a restriction on the formal change at a bad prime can be proved.
+   The extra row of C2894 still tests the moment obstruction without a convergence assumption.
    Pause further finite scans in the absence of a structural argument.
    For the one-sided pairs, test non-locally-indicable two-product realizations of `C2173` satisfying the \(2^m\)-coset doubling condition of [C2313](../claims/Yin_C_A2313_v1.md#decision-reviewed-doubled-cuts).
 3. **Predecessor realization without coordinate duplication in descending chains (`C2304`, `C2306`, `C2532 v2`, `C2533`, `C2617`).**

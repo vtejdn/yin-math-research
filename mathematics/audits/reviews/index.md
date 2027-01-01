@@ -2901,6 +2901,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2923](Yin_R_A2923_v1.md) | Relative volumes tested on output columns | [v1](Yin_R_A2923_v1.md) |
 | [Yin_R_A2924](Yin_R_A2924_v1.md) | Independent review of the tree and volume estimates in C2934 v1 | [v1](Yin_R_A2924_v1.md) |
 | [Yin_R_A2925](Yin_R_A2925_v1.md) | Spectral medians and the limit at a fixed ratio of lengths in C2935 | [v1](Yin_R_A2925_v1.md) |
+| [Yin_R_A2926](Yin_R_A2926_v1.md) | Analytic changes of variable for the stationary moments at one eighth | [v1](Yin_R_A2926_v1.md) |
+| [Yin_R_A2927](Yin_R_A2927_v1.md) | Algebraicity of the stationary determinant on two p-adic disks | [v1](Yin_R_A2927_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

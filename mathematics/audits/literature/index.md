@@ -1012,3 +1012,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ber21b unaudited discovery overview](Ber21b/readme.md#unaudited-discovery-overview) | Universal Weierstrass preparation, restricted power series and roots in a circle. |
 | [CDT25 unaudited discovery overview](CDT25/readme.md#unaudited-discovery-overview) | Integral expansions in a formal parameter, analytic uniformization and the arithmetic holonomicity bound. |
 | [CDT25b unaudited discovery overview](CDT25b/readme.md#unaudited-discovery-overview) | Quantitative arithmetic holonomy, local analytic maps and denominator growth. |
+| [Tia16 unaudited discovery overview](Tia16/readme.md#unaudited-discovery-overview) | Rigid geometry, Tate algebras and the unit condition for division in the last variable. |

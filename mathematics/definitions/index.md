@@ -7,6 +7,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Power series on a nonarchimedean disk
+
+The [Gauss norm at a radius](../claims/Yin_C_A2936_v1.md#coefficient-norms-under-substitution) is used for multiplication and analytic composition in C2936.
+The [two disk conventions](../claims/Yin_C_A2937_v1.md#two-disks) distinguish the analytic rings and their fraction fields in the open and closed cases, with the comparison to restricted series in [Ber21b](../audits/literature/Ber21b/readme.md#yin).
+C2937 uses these fields in the tests for algebraic continuation and in the finite extension under substitution.
+
 ### Heights of stationary arrays and mass of small intervals
 
 [The height and column condition](../audits/literature/Bor26/Yin_U001.md#height-and-the-block-condition) specifies the positive displacements, their vanishing columns and the adjoint convention for the array action.

@@ -1131,6 +1131,13 @@ They generate the rational function field but identify three prescribed pairs of
 Infinitely many primes satisfy the order condition.
 Whether infinitely many give obstructions remains open.
 
+Let \(D(z)=\exp(-\sum_{n\ge1}(\mathbb E X^{2n})z^n/n)\).
+For every odd prime, [C2937](../claims/Yin_C_A2937_v1.md#decision-reviewed-two-disks) shows that \(D\) is algebraic over the fraction field of analytic functions on the open unit disk exactly when some positive power has integral coefficients there.
+On the closed unit disk, \(D\) is transcendental over the corresponding field at every prime except possibly two and seven.
+At the good primes a group realization would give only the open disk condition.
+For analytic changes fixing zero at the complex place and the thirteen primes in [C2936](../claims/Yin_C_A2936_v1.md#decision-reviewed-analytic-changes), algebraicity of the pullbacks over the meromorphic fields on the open disks forces the product of the absolute derivatives at zero below \(15/140\).
+This leaves open the use of a formal change of variable that fails to converge on some of these disks.
+
 ## A trace in a completed group ring
 
 An infinite [zero-trace string](../claims/Yin_C_A2531_v1.md#decision-reviewed-scalar-factors) over a torsion-free group would supply a [completed idempotent](../claims/Yin_C_A2616_v1.md#decision-reviewed-completed-kernel) at each denominator prime with nonzero trace on some infinite-order conjugacy class.
