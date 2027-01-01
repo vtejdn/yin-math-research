@@ -175,6 +175,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    Revisit when the estimate uses real sizes, genuinely simultaneous control of all primes, growing precision at odd primes or higher orders tied to the final denominator.
 5. **Full restriction of the sparse examples.**
    [C2896](../claims/Yin_C_A2896_v1.md#decision-reviewed-output-divisibility) rules out bounded size with at most linearly many extra coordinates in the index for the prescribed lists of C1222, even after the tree construction and embeddings.
+   [C2938](../claims/Yin_C_A2938_v1.md#decision-reviewed-twisted-changes) tests a different presentation using one finite-dimensional twist and both orders of reduction at a table prime.
+   Each change separately needs many nonintegral coordinates under the indicated character extensions.
+   The cyclic example meets the rank scale and cancels all the real loss.
+   For an overgroup without these characters, test whether the algebraic quotient by powers of the central generator restricts the twist degree or forces torsion in the image of the output labels.
    Keep the separate-depth requirement for the unmodified blocks when the algebraic row cokernels agree.
    Reconsider exact compression with a different module, a controlled cost for larger stabilization or a transfer of small subspaces alone.
    The inverses in [C1620](../claims/Yin_C_A1620_v1.md#size-depth-and-inverse-norm) already act in every unitary representation, so the unitary kernel quotient alone cannot detect those examples.

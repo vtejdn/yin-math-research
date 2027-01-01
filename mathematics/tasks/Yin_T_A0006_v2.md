@@ -1331,6 +1331,11 @@ For copies of one bounded-order matrix together with a rationally invertible aux
 [C2818](../claims/Yin_C_A2818_v1.md#statement) and [C2819](../claims/Yin_C_A2819_v1.md#statement) rule out this additional rank in the indicated groups, including the original data groups.
 For a [choice preserving one spatial coordinate](../claims/Yin_C_A2820_v1.md#statement), [C2821](../claims/Yin_C_A2821_v1.md#bounds) also treats different bounded blocks with a rationally invertible auxiliary block at either end.
 The denominator condition alone does not control the net regular logarithm of rational changes.
+For a twist by a rational orthogonal representation of dimension \(D\), the logarithm of the twisted output equals \(D\mathcal P(Y)\).
+With \(j\le13\) fixed spatial coordinates, all the indicated integer characters extending to the overgroup and a bounded number of output labels, [C2938](../claims/Yin_C_A2938_v1.md#decision-reviewed-twisted-changes) forces separate costs for both changes.
+On each side at each table prime, at least \(c nP^{j\cdot10^{-9}-10^{-6}}\) coordinates have a denominator in the change or the corresponding inverse direction, even after the indicated rational constant basis choice.
+There is also a rank distance bound of this order.
+Adjoining an \(m\)-th root \(g\) of the central generator realizes the twist with \(Y=1-g\) and \(D=mn\) at this rank scale, with zero logarithm for \(Y\).
 Both torsion-free questions remain open.
 
 ## Current decision
