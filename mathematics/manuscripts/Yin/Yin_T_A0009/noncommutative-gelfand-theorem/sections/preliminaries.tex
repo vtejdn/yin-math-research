@@ -391,21 +391,9 @@ Hence $\|\Theta^\#(f)e_1\|_2^2=|f(x)|^2+|e_2^*\Theta^\#(f)e_1|^2$, and taking th
 
 \subsection{The family \texorpdfstring{$\cG(\cA)$}{G(A)} on the state space}\label{subsec:cstar-bloch-family}
 
+For any unital $C^*$-algebra $\cA$, the state space $S_1(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$ \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), and hence a compact convex space.
 As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$.
-We now collect the basic properties of $S_1(\cA)$ and $S_2(\cA)$ needed to verify that $S_1(\cA)$ and $\cG(\cA)$ satisfy the hypotheses of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
-
-\begin{lemma}\label{lem:cstar-state-and-s2}
-Let $\cA$ be a unital $C^*$-algebra.
-Then $S_1(\cA)$ is a compact convex space.
-Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\varphi(\cdot)I_2\colon\cA\rightarrow M_2(\C)$ belongs to $S_2(\cA)$ for every $\varphi\in S_1(\cA)$.
-\end{lemma}
-
-\begin{proof}
-By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S_1(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
-For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi^{(2)}$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
-For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
-Finally, every state $\varphi\in S_1(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\varphi(\cdot)I_2\in S_2(\cA)$.
-\end{proof}
+The next lemma verifies that $\cG(\cA)$ satisfies the remaining hypotheses of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
 
 \begin{lemma}\label{lem:cstar-probes-basic}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -419,7 +407,7 @@ and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\v
 
 \begin{proof}
 Let $\Phi\in S_2(\cA)$ and $\rho\in B^3$.
-By Lemma~\ref{lem:cstar-state-and-s2}, we have $\Phi(a)\in M_2(\C)_+$ for every $a\in\cA_+$, and therefore
+Since $\Phi$ is $2$-positive, it is positive \cite[Chapter~3, p.~26]{Pau02}, so $\Phi(a)\in M_2(\C)_+$ for every $a\in\cA_+$, and therefore
 \[
  \Theta_\Phi(\rho)(a)=\Tr_2\bigl(\rho^{1/2}\Phi(a)\rho^{1/2}\bigr)\ge 0,
  \qquad
@@ -429,7 +417,8 @@ Thus $\Theta_\Phi(\rho)\in S_1(\cA)$.
 Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S_1(\cA))$.
 Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
 
-For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$ we have
+For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
+Moreover, for every $\rho\in B^3$ and $a\in\cA$ we have
 \[
  \Theta_\Phi^U(\rho)(a)
  =\Theta_\Phi(U\rho U^*)(a)
@@ -438,5 +427,6 @@ For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\i
  =\Theta_{U^*\Phi(\cdot)U}(\rho)(a),
 \]
 so $\Theta_\Phi^U=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
-Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\varphi(\cdot)I_2\in S_2(\cA)$, and $\Theta_{\varphi(\cdot)I_2}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\varphi(\cdot)I_2}\in\cG(\cA)$.
+Similarly, for any $\varphi\in S_1(\cA)$, the state $\varphi$ is completely positive \cite[Proposition~3.8]{Pau02}, and composing it with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ \cite[Chapter~3, p.~28]{Pau02} gives $\varphi(\cdot)I_2\in S_2(\cA)$.
+Since $\Theta_{\varphi(\cdot)I_2}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we obtain $\Theta_\varphi=\Theta_{\varphi(\cdot)I_2}\in\cG(\cA)$.
 \end{proof}
