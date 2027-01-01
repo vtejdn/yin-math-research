@@ -282,16 +282,7 @@ Expanding the squared norm and using \eqref{eq:rank-one-pullback} gives
   +|\lambda|^2\|u\|_2^2\\
  &=\bigl\|\Theta^\#(g)u\bigr\|_2^2+\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
 \end{align*}
-Since the factor $|\lambda|^2\ge 0$ and the real scalar $\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2$ do not depend on $\Theta$ or $u$, taking the supremum over all $\Theta\in\cG$ and unit vectors $u\in\C^2$ with $\Theta(uu^*)=x$ yields
-\begin{equation}\label{eq:q-scaling}
-\begin{aligned}
- \cQ_{\cG}(\lambda f)(x)
- &=\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\Bigl(|\lambda|^2\bigl\|\Theta^\#(f)u\bigr\|_2^2\Bigr)\\
- &=|\lambda|^2\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|\Theta^\#(f)u\bigr\|_2^2
-  =|\lambda|^2\cQ_{\cG}(f)(x)
-\end{aligned}
-\end{equation}
-and
+This yields
 \begin{equation}\label{eq:q-shift}
 \begin{aligned}
  \cQ_{\cG}(g+\lambda 1)(x)
@@ -300,7 +291,16 @@ and
  &=\cQ_{\cG}(g)(x)+\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
 \end{aligned}
 \end{equation}
-As $x\in K$ is arbitrary, \eqref{eq:q-scaling}--\eqref{eq:q-shift} hold pointwise on $K$.
+Similarly, we have
+\begin{equation}\label{eq:q-scaling}
+\begin{aligned}
+ \cQ_{\cG}(\lambda f)(x)
+ &=\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\Bigl(|\lambda|^2\bigl\|\Theta^\#(f)u\bigr\|_2^2\Bigr)\\
+ &=|\lambda|^2\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|\Theta^\#(f)u\bigr\|_2^2
+  =|\lambda|^2\cQ_{\cG}(f)(x).
+\end{aligned}
+\end{equation}
+As $x\in K$ is arbitrary, \eqref{eq:q-shift}--\eqref{eq:q-scaling} hold pointwise on $K$.
 Substituting $(\overline{f},f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} with $\lambda=1+\mathrm{i}^k$ gives
 \begin{align*}
  \overline{f}\star f
