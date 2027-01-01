@@ -239,6 +239,7 @@ The [intersection for a support label](../claims/Yin_C_A2884_v1.md#statement) is
 The [finite row annihilator](../claims/Yin_C_A2887_v1.md#the-predecessor-and-a-test-by-finite-rows) consists of rows over the real group ring that vanish on the entire common Hilbert kernel.
 In a [tree of placements](../claims/Yin_C_A2888_v1.md#the-placements), a position is one of the three marked direct factors \(P_0\) in a vertex group \(P_0^3\).
 The [three free pairs](../claims/Yin_C_A2889_v1.md#quotients-of-the-group-generated-by-the-three-inputs) are the images of the generators \(u,v\) in the further free direct factor of the negative input.
+For [matched characters](../claims/Yin_C_A2892_v1.md#restrictions-from-the-two-sides) on \(EgE\), the left and right additive characters on \(E\) agree on \(E\cap gEg^{-1}\) after conjugating the argument of the right one by \(g^{-1}\).
 The [real reduced algebra](../claims/Yin_C_A2890_v1.md#reduction-in-odd-sizes) is the operator norm closure of the real group ring in the regular representation.
 
 ### Intertwiners and choices of modules

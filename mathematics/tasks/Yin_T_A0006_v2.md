@@ -964,6 +964,11 @@ In a larger quotient that retains the tensor groups, one pair at that same label
 If its orbit there is infinite, the support of the component must have size at least a constant times \(\sqrt\ell\), where \(\ell\) is the power in the input.
 An example with singleton orbits still has no predecessor.
 
+[C2892](../claims/Yin_C_A2892_v1.md#decision-reviewed-character-restrictions) differentiates the intertwining equation on a double coset at augmentation.
+In the specified construction with two independent lists of shear generators, the intersection for some outside label must retain \(2(m-1)\) independent rational character restrictions, where \(m\) is the size of the original Gram input.
+This excludes the indicated amalgams and extensions by a stable letter even if the two embedded tensor groups satisfy arbitrary relations.
+It leaves open overgroups with larger intersections and placements which already identify the shear generators.
+
 [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) tests the entire upper spectral interval for sufficiently large \(\ell\).
 A predecessor forces a projection of trace \(15/2\) in the matrix algebra over the reduced group algebra.
 The same is true on passing to a group image in which two of the three pairs retain the indicated norm bound.

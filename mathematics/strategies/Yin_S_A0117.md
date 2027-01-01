@@ -61,7 +61,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    Test whether the two row modules still have equal finite coinvariant dimensions when two complete positions lie in a common subgroup.
    With only one position left, a single difference equation on an edge can leave a nonfinite coefficient.
    [C2889](../claims/Yin_C_A2889_v1.md#decision-reviewed-orbit-tests) gives index and return conditions on the same support label for all placements.
-   Test whether the full intertwining equation can hold on such a double coset, since even simultaneous singleton orbits are insufficient.
+   [C2892](../claims/Yin_C_A2892_v1.md#decision-reviewed-character-restrictions) uses the first derivative of the intertwining equation at augmentation, requiring many independent character restrictions on one double coset.
+   The exclusion for the specified attachments allows arbitrary relations between the two tensor groups.
+   Test whether the same label requires finite index in the free groups of shear generators, since character restrictions alone see only the abelianizations.
    [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) forces an invertible skew-adjoint integral scalar after adjoining one free cyclic factor, even for an image with just two pairs satisfying the norm bound.
    Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
