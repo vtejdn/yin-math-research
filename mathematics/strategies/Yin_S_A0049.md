@@ -119,7 +119,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    Enlarging the table using [C2964](../claims/Yin_C_A2964_v1.md#decision-reviewed-universal-matrix-tests) ensures this property.
    Otherwise [C2967](../claims/Yin_C_A2967_v1.md#decision-reviewed-spectral-pairing) allows a bounded error even for divergent loss, and [C2968](../claims/Yin_C_A2968_v1.md#decision-reviewed-sharp-orders) gives the sharp constant.
    Set aside a bound from this subtraction alone.
-   Test simultaneous comparisons at distinct weights of the two summands, with the same input word, transport and assignment for all weights.
+   [C2972](../claims/Yin_C_A2972_v1.md#decision-reviewed-horn-mixtures) matches all weights simultaneously when no power is forced to the identity.
+   [C2973](../claims/Yin_C_A2973_v1.md#decision-reviewed-all-weights) shows that arbitrary tensor correlations add nothing to the worst single weight.
+   [C2974](../claims/Yin_C_A2974_v1.md#decision-reviewed-moving-weights) gives logarithmic worst error in the coefficient budget at any other order greater than one.
+   Set aside a bound from the full curve of weights for two summands.
+   To resume, test several translates with a common assignment and selection, or obtain a bound using the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).

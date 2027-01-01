@@ -224,6 +224,9 @@ The [denominator group in C2962](../claims/Yin_C_A2962_v1.md#arithmetic-of-one-o
 The [order in C2966](../claims/Yin_C_A2966_v1.md#a-finite-table-and-the-order-seen-by-ordinary-matrices) tests which powers of a label approach the identity for every sequence satisfying a finite multiplication table in normalized Hilbert–Schmidt distance.
 The [two differences in C2966](../claims/Yin_C_A2966_v1.md#the-two-differences) subtract the contribution of the two constant paths from that of the binary cube.
 [C2967](../claims/Yin_C_A2967_v1.md#a-bound-for-the-difference-after-subtraction) uses this order for a spectral pairing and [C2968](../claims/Yin_C_A2968_v1.md#optimal-error-at-a-prescribed-spectral-ratio) for the optimal error at a prescribed spectral ratio.
+The [binary tensor mixtures in C2972](../claims/Yin_C_A2972_v1.md#all-binary-tensor-mixtures) use arbitrary probability distributions and subtract the first volume after normalization per factor.
+[C2973](../claims/Yin_C_A2973_v1.md#conditional-weights) compares all such distributions at once.
+The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-at-once) uses one assignment for every weight before passing to the limit.
 
 ### Approximate groups and the trace norm
 

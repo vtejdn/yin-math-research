@@ -2938,6 +2938,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2960](Yin_R_A2960_v1.md) | Signed and absolute sums for three real unitaries | [v1](Yin_R_A2960_v1.md) |
 | [Yin_R_A2961](Yin_R_A2961_v1.md) | Independent review of the two equations from a cubic coloring | [v1](Yin_R_A2961_v1.md) |
 | [Yin_R_A2962](Yin_R_A2962_v1.md) | C2971 v1 on capped sums of conjugation differences | [v1](Yin_R_A2962_v1.md) |
+| [Yin_R_A2963](Yin_R_A2963_v1.md) | Independent review of simultaneous log volumes in C2972 v1 | [v1](Yin_R_A2963_v1.md) |
+| [Yin_R_A2964](Yin_R_A2964_v1.md) | Worst binary tensor error and the two closing blocks | [v1](Yin_R_A2964_v1.md) |
+| [Yin_R_A2965](Yin_R_A2965_v1.md) | Simultaneous weighted approximation and powers of one integral scalar | [v1](Yin_R_A2965_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

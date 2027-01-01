@@ -288,6 +288,14 @@ Without that ratio bound it is unbounded at order one and equals \(-\frac12\log\
 Integral scalars on one group per table suffice for sharpness, with torsion-freeness preserved.
 These comparisons alone do not control the original regular logarithm.
 
+For simultaneous weights, [C2972](../claims/Yin_C_A2972_v1.md#decision-reviewed-horn-mixtures) gives arbitrarily accurate approximation at infinite order.
+The multiplicative Horn theorem gives the required relative singular values.
+One tuple at each spectral precision then covers all probability distributions on binary paths at every tensor order for the real comparison, with the index difference small up to any prescribed finite order.
+[C2973](../claims/Yin_C_A2973_v1.md#decision-reviewed-all-weights) identifies the worst real error among these mixtures at each order with the worst single weight.
+At finite order greater than one, [C2974](../claims/Yin_C_A2974_v1.md#decision-reviewed-moving-weights) gives worst error of logarithmic order in the norm or coefficient budget.
+Two weights approaching opposite endpoints and powers of a single integral scalar with nonnegative logarithm suffice for the lower bound.
+This leaves the determinant questions open even when the error is bounded uniformly in size and spectral precision.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
