@@ -1,10 +1,46 @@
 % Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2, Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clauses 1 and 3).
 \section{Preliminaries}\label{sec:preliminaries}
 
+\subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
+
+Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$ (in particular $1\ne 0$), $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
+We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, its positive cone by $\cA_+:=\{b^*b\mid b\in\cA\}$, and the positive cone of $2\times 2$ matrices over $\cA$ by $M_2(\cA)_+:=\{D^*D\mid D\in M_2(\cA)\}$.
+For $a,b\in\cA_{\mathrm{sa}}$, we write $a\le b$ (or $b\ge a$) when $b-a\in\cA_+$.
+
+\begin{definition}\label{def:cstar-probes}
+Let $\cA$ be a unital $C^*$-algebra.
+The \emph{state space} of $\cA$ is the set $S_1(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
+We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
+\[
+ \Phi^{(2)}(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
+ \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
+\]
+\end{definition}
+
+Let us note in passing that by a theorem of Choi (see \cite[Theorem~6.1]{Pau02}), the set $S_2(\cA)$ of unital $2$-positive maps into $M_2(\C)$ coincides with the set of all unital completely positive maps $\cA\rightarrow M_2(\C)$; however, our arguments below use only $2$-positivity directly.
+
+Write $\Aff(S_1(\cA))$ and $\Aff_{\R}(S_1(\cA))$ for the spaces of continuous affine functions from $S_1(\cA)$ to $\C$ and $\R$, respectively, equipped with pointwise complex conjugation and the uniform norm $\|f\|_\infty:=\sup_{\varphi\in S_1(\cA)}|f(\varphi)|$.
+Let $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ denote the evaluation map $\Gamma(a)(\varphi):=\varphi(a)$; we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
+
+\begin{lemma}\label{lem:kadison-surjectivity}
+For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S_1(\cA))$ and satisfies $\|\Gamma(a)\|_\infty=\|a\|$ for all $a\in\cA_{\mathrm{sa}}$.
+\end{lemma}
+
+\begin{proof}
+By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II.1.8]{Alf71}, and \cite[Theorem~1.20 and Proposition~2.3]{AS01}), the restriction of $\Gamma$ to $\cA_{\mathrm{sa}}$ is a real-linear isometric bijection onto $\Aff_{\R}(S_1(\cA))$.
+The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S_1(\cA))=\Aff_{\R}(S_1(\cA))\oplus\mathrm{i}\Aff_{\R}(S_1(\cA))$.
+\end{proof}
+
+We also record Choi's $2$-positive operator Schwarz inequality, which will be used in Section~\ref{sec:main-theorem}.
+
+\begin{lemma}[{\cite{Cho74}; \cite[Proposition~3.3]{Pau02}}]\label{lem:choi-schwarz}
+Let $\cA$ be a unital $C^*$-algebra.
+For every $\Phi\in S_2(\cA)$ and every $a\in\cA$, one has $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ in $M_2(\C)$.
+\end{lemma}
+
 \subsection{Compact convex spaces and Bloch-ball pullbacks}\label{subsec:compact-convex-bloch}
 
-Throughout, we write $\Tr_2$ for the unnormalized trace on matrices $M_2(\C)$, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{M^*M\mid M\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
-For $M,N\in M_2(\C)_{\mathrm{sa}}$, we write $M\le N$ when $N-M\in M_2(\C)_+$.
+Throughout, we write $\Tr_2$ for the unnormalized trace on $M_2(\C)$ and set $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
 We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonormal basis of $\C^2$, and equip $M_2(\C)$ with the operator norm $\|\cdot\|$ induced by the Euclidean norm $\|\cdot\|_2$ on $\C^2$.
 
 Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=tx_1+(1-t)x_2$ with $x_1,x_2\in K$ and $t\in(0,1)$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
@@ -44,7 +80,7 @@ Moreover:
 \end{lemma}
 
 \begin{proof}
-Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) applied to the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Lemma~\ref{lem:kadison-surjectivity} applied to $\cA=M_2(\C)$ and the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
 
 (i) Complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$ and $\Theta^\#(\overline{f})=\Theta^\#(f)^*$ follows directly from uniqueness in \eqref{eq:matrix-pullback}.
 
@@ -309,24 +345,10 @@ Hence $\Theta^\#(\cQ_{\cG}(f))\ge\Theta^\#(f)^*\Theta^\#(f)$ in $M_2(\C)$ \cite[
 Therefore $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
 \end{proof}
 
-\subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
+\subsection{The family \texorpdfstring{$\cG(\cA)$}{G(A)} on the state space}\label{subsec:cstar-bloch-family}
 
-Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$ (in particular $1\ne 0$), $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
-We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, its positive cone by $\cA_+:=\{b^*b\mid b\in\cA\}$, and the positive cone of $2\times 2$ matrices over $\cA$ by $M_2(\cA)_+:=\{D^*D\mid D\in M_2(\cA)\}$.
-
-\begin{definition}\label{def:cstar-probes}
-Let $\cA$ be a unital $C^*$-algebra.
-The \emph{state space} of $\cA$ is the set $S_1(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
-We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
-\[
- \Phi^{(2)}(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
- \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
-\]
-\end{definition}
-
-As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$, and $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ denotes point evaluation $\Gamma(a)(\varphi):=\varphi(a)$.
-Let us note in passing that by a theorem of Choi (see \cite[Theorem~6.1]{Pau02}), the set $S_2(\cA)$ of unital $2$-positive maps into $M_2(\C)$ coincides with the set of all unital completely positive maps $\cA\rightarrow M_2(\C)$; however, our arguments below use only $2$-positivity directly.
-We first collect the standard properties of $S_1(\cA)$ and $S_2(\cA)$, and then verify that $(S_1(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
+As in Notation~\ref{not:bloch-probes}, each $\Phi\in S_2(\cA)$ defines $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$, $a\in\cA$), giving $\cG(\cA):=\{\Theta_\Phi\mid\Phi\in S_2(\cA)\}$.
+We now collect the basic properties of $S_1(\cA)$ and $S_2(\cA)$ needed to verify that $(S_1(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
 
 \begin{lemma}\label{lem:cstar-state-and-s2}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -373,21 +395,3 @@ For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\i
 so $\Theta_\Phi(U\,\cdot\,U^*)=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
 Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\varphi(\cdot)I_2\in S_2(\cA)$, and $\Theta_{\varphi(\cdot)I_2}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\varphi(\cdot)I_2}\in\cG(\cA)$.
 \end{proof}
-
-Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
-
-\begin{lemma}\label{lem:kadison-surjectivity}
-For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S_1(\cA))$ and satisfies $\|\Gamma(a)\|_\infty=\|a\|$ for all $a\in\cA_{\mathrm{sa}}$.
-\end{lemma}
-
-\begin{proof}
-By Kadison's function representation theorem (see \cite{Kad51}, \cite[Theorem~II.1.8]{Alf71}, and \cite[Theorem~1.20 and Proposition~2.3]{AS01}), the restriction of $\Gamma$ to $\cA_{\mathrm{sa}}$ is a real-linear isometric bijection onto $\Aff_{\R}(S_1(\cA))$.
-The statement for $\cA$ follows directly by complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ and $\Aff(S_1(\cA))=\Aff_{\R}(S_1(\cA))\oplus\mathrm{i}\Aff_{\R}(S_1(\cA))$.
-\end{proof}
-
-Finally, we record Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.
-
-\begin{lemma}[{\cite{Cho74}; \cite[Proposition~3.3]{Pau02}}]\label{lem:choi-schwarz}
-Let $\cA$ be a unital $C^*$-algebra.
-For every $\Phi\in S_2(\cA)$ and every $a\in\cA$, one has $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ in $M_2(\C)$.
-\end{lemma}
