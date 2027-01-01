@@ -265,6 +265,14 @@ The regular actions of both generators differ from the identity by injective ope
 For every fixed integral matrix of words, the infimum of the omitted logarithm on all torsion-free groups is the infimum over arbitrary markings in this one group.
 Individual finiteness on arbitrary torsion-free groups can be tested on its torsion-free quotients.
 
+[C2965 v2](../claims/Yin_C_A2965_v2.md#decision-reviewed-power-tests) needs just one positive matrix of size \(2k\) with identity augmentation for each size \(k\) and coefficient bound \(c\).
+Use the same two generators and add one relation \(z=s^j\) for each positive odd \(j\), with fixed words \(z,s\).
+The uniform question on all torsion-free groups reduces to the injective evaluations on this sequence, even allowing an eventual bound at each budget.
+Their regular laws can be obtained inside the original group by varying just the power in a fixed expression.
+The finite matrix comparison uses only the original relators and is uniform in the exponent.
+For individual finiteness the sequence suffices for finitely presented groups, while the result for arbitrary torsion-free groups uses the marked limits.
+The proof of uniformity uses a single divergent witness from failure of integer ranks only in the finitely presented case.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
