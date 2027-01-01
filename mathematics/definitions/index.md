@@ -249,6 +249,8 @@ The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these
 
 For [C2895](../claims/Yin_C_A2895_v1.md#a-lower-bound-after-summation), the matrix at a group element consists of the nine coefficients obtained from the resolvent by one signed translation on each side.
 The combined quadratic form evaluates all the bilinear forms on the same pair \((X,X)\) and adds them, with \(X\) restricted to matrices with zero row and column sums.
+[C2969](../claims/Yin_C_A2969_v1.md#two-scales) uses a pair of matrix indices and a group element for the coefficient of each entry, with total trace divided by the matrix size.
+The [weighted sum in C2971](../claims/Yin_C_A2971_v1.md#a-sum-on-the-coefficient-indices) takes a second difference in the earlier scale, a common later factor and a fixed cap on the linear weights.
 
 ### Two automorphisms and moving lamps
 

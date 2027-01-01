@@ -55,9 +55,12 @@ author: Yin
    For signed trinomials even a mixed difference across two adjacent scales pays the full logarithmic loss after weighting.
    [C2895](../claims/Yin_C_A2895_v1.md#decision-reviewed-wreath-products) forces variation of the order of the later trace or larger on the signed wreath example for fixed sums of products of the three right translates with a common later scale, when the combined quadratic form on zero-sum rows is nonzero.
    Even the signed total of the alternating minor has that order.
-   For products with a common later scale, test cancellation when the quadratic restriction vanishes, starting with the antisymmetric part in the two different scales.
-   Check whether the cancellation also removes the weighted spectral mass needed for a bound.
-   Resume the nonzero case only with a different set of translates or an argument that can pay the trace on this example.
+   [C2969](../claims/Yin_C_A2969_v1.md#decision-reviewed-two-traces) gives the exact cancellation criterion on this example for summability of absolute sums with linear weights at fixed neighboring offsets.
+   Antisymmetric forms remove both spectral terms from the signed total.
+   [C2970](../claims/Yin_C_A2970_v1.md#decision-reviewed-matching-gap) gives a uniform angle for any two matchings of the positive cubic templates.
+   With this angle [C2971](../claims/Yin_C_A2971_v1.md#decision-reviewed-conjugation-differences) retains the full logarithmic loss even after cancellation of the diagonal polynomial and signed summation over the scales.
+   Test whether an antisymmetric form can carry the loss through a spatially varying pairing, keeping the cost of the pairing in the estimate.
+   Separate identities for the divergence of a current from bounds on its total absolute mass.
    In parallel, couple [unrestricted-support trials](../claims/Yin_C_A2766_v1.md#integer-witnesses) with [congruence pivots](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) across dyadic scales.
    For [C2517 v2](../claims/Yin_C_A2517_v2.md#decision-reviewed-unrestricted-stabilizers) test recovery of range mass in $(1,u]$ with a deficit integrable against $du/u$.
    Keep the earlier restrictions on finite-row Gram comparisons, unweighted boxes, separate $2$-adic charges and universal near-translate assumptions.

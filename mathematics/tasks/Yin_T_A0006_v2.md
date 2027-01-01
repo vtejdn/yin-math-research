@@ -1077,7 +1077,17 @@ For the torsion-free wreath example \(1-(1-x_0)U\), [C2895](../claims/Yin_C_A289
 A nonzero combined quadratic form on matrices with zero row and column sums forces an absolute sum at least of order the later trace, already on shifts \(0,1,-1\).
 Even the [signed total of a two by two minor](../claims/Yin_C_A2895_v1.md#an-alternating-product) has that order.
 The logarithmic determinant of this example is zero.
-The lower bound leaves open the effect of cancellation across scales when the quadratic restriction vanishes.
+
+[C2969](../claims/Yin_C_A2969_v1.md#decision-reviewed-two-traces) shows that the combined quadratic restriction vanishes exactly when the absolute sums on this example are summable with linear weights at fixed neighboring dyadic offsets.
+For three real unitaries the signed totals reduce to two traces with summable residuals.
+Antisymmetric forms lose both traces.
+A difference between two evaluations of a symmetric form can still retain the entire logarithmic integral.
+
+[C2970](../claims/Yin_C_A2970_v1.md#decision-reviewed-matching-gap) gives a uniform angle on the low spectral space for every ratio of two perfect matchings of the cubic templates in C2957.
+[C2971](../claims/Yin_C_A2971_v1.md#decision-reviewed-conjugation-differences) uses just the differences between a resolvent and its conjugate by such a ratio.
+Three consecutive scales with a common later factor make the combined quadratic polynomial zero.
+Even after signed summation in scale, upper bounds on the signed total, absolute mass or translation variation are each equivalent to the corresponding original lower bounds.
+The capped weights keep the contribution of the boundary bounded also for singular inputs.
 
 For a positive injective scalar \(3-\sum_s\sigma_s s\) with \(d\) distinct nonidentity letters in inverse pairs, [C2877](../claims/Yin_C_A2877_v1.md#decision-reviewed-negative-returns) forces a relation of negative sign in the \(\sigma_s\).
 Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.
