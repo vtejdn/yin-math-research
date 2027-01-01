@@ -362,6 +362,9 @@ This is impossible for a group with trivial amenable radical.
 If after one deletion the remaining labels fail to generate modulo the subgroup of finite conjugacy classes, split the deleted row or column into its \(m\) occupied cosets as there.
 The conditional count above \(1-1/m\) has integrable excess, so the two quantiles detect at least \(1/(m-1)\) of the truncated loss up to bounded additive error.
 Under integral ranks, the supremum of the reversed costs over all group elements for each inverse entry detects at least \(1/m\) of that loss up to bounded error.
+[C2950](../claims/Yin_C_A2950_v1.md#decision-reviewed-separated-row) uses just the prescribed generators for every entry under integral ranks and its separation condition (1) at a single row.
+For instance one can use a common marked quotient with trivial amenable radical when the other rows use only kernel labels and the chosen row uses at least two distinct images.
+This test also works for changing groups with the same marked data, without any determinant bound on the kernels.
 
 ## The signed Brownian integral
 
