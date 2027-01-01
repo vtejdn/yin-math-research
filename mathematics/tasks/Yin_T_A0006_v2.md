@@ -820,6 +820,9 @@ Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.
 For two inverse pairs [C2873](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) gives the lower bound \(-4-2\log(1+\sqrt2)\) when there is any nonempty freely reduced relation through length five, and nonnegativity if the support subgroup has infinite abelianization.
 [C2878](../claims/Yin_C_A2878_v1.md#decision-reviewed-normal-square) gives nonnegativity also when the square of either generator generates a normal cyclic subgroup.
 Here positivity alone forces amenability of the support subgroup.
+For opposite signs and \(a^3=b^3\) or \(aba=bab\), [C2904](../claims/Yin_C_A2904_v1.md#decision-reviewed-opposite-triangles) likewise forces amenability from positivity.
+Thus, if the shortest reduced relation has length six and there is a negative one of that length, the logarithm is nonnegative except possibly for \(a^2 b a=b^2\) or \(a^2 b^2=ba\), up to interchanging or inverting the generators.
+These two possibilities require opposite signs.
 
 ## Subgroup expectations and Fourier coefficients
 
