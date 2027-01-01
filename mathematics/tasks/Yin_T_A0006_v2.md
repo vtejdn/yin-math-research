@@ -944,7 +944,11 @@ It uses finite rows annihilating the **whole Hilbert kernel**.
 The row modules for seven and eight coordinates are finitely generated and are identified by deletion.
 Their coinvariant dimensions are equal, whereas a predecessor would make the sum odd by the first homology of the quotient of all finite rows.
 Identical embeddings may be repeated.
-The argument leaves open general relations among the image groups and different markings of the same image.
+
+[C2888](../claims/Yin_C_A2888_v1.md#decision-reviewed-amalgamated-rows) also excludes a tree of amalgamated placements when each edge group contains at most one whole position at each end.
+For example one may identify the diagonal subgroup across all three positions, even though its projection to each position is onto.
+Varying one side of an edge separates the vertex equations, and two positions outside the edge group suffice to recover finite rows.
+This leaves open the case of two whole positions in an edge group, general relations among the image groups and different markings of the same image.
 
 ## Integral comparisons without a support bound
 

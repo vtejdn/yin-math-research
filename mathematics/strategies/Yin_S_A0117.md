@@ -57,9 +57,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2883](../claims/Yin_C_A2883_v1.md#decision-reviewed-three-marked-copies) excludes all repetition patterns with the individual marked groups in independent direct factors.
    [C2884](../claims/Yin_C_A2884_v1.md#decision-reviewed-support-descent) excludes the two canonical placements in the free product with $z=e$ and gives a support condition over every intermediate group with integral ranks.
    [C2887](../claims/Yin_C_A2887_v1.md#decision-reviewed-finite-rows) excludes separate free factors in **every** overgroup after deleting repeated identical embeddings.
-   Check the finite rows annihilating the common Hilbert kernel when the groups are amalgamated over a subgroup.
-   The two requirements are finite coinvariant dimension and equality of the two dimensions modulo two.
-   Test whether a variation fixing the common subgroup recovers finite rows, since the corresponding variation at a trivial subgroup already separates the factors.
+   [C2888](../claims/Yin_C_A2888_v1.md#decision-reviewed-amalgamated-rows) extends this exclusion to a tree of amalgams if each edge group contains at most one position at each end.
+   Test whether the two row modules still have equal finite coinvariant dimensions when two complete positions lie in a common subgroup.
+   With only one position left, a single difference equation on an edge can leave a nonfinite coefficient.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).
