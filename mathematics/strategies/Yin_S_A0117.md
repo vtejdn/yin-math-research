@@ -56,7 +56,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2942](../claims/Yin_C_A2942_v1.md#decision-reviewed-two-lengths) compares the two lengths and excludes the scaled Gram identity whenever positive-density sets of words give comparable numbers of distinct images, pointwise in the forward invariant intersection.
    This includes cyclic stabilizers and even stabilizers contained in finitely generated infinite-index subgroups.
    The resulting \(o(1/t)\) bound alone does not give determinant class.
-   Test whether averaging the coefficients in a normal subgroup of finite orbits allows the same comparison on the remaining quotient, even when the average has no bounded inverse.
+   [C2943](../claims/Yin_C_A2943_v1.md#decision-reviewed-quotient-normalization) proves the obstruction on a torsion-free quotient with finite quotient support when a finite sum as in (3) is uniformly comparable with its translates.
+   A finite orbit of the identity coset coefficient suffices.
+   Test whether an integrable negative logarithm of this coefficient suffices for a central subgroup when its orbit is infinite.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

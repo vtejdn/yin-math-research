@@ -2908,6 +2908,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2930](Yin_R_A2930_v1.md) | Recovery of the formal parameter at thirteen primes | [v1](Yin_R_A2930_v1.md) |
 | [Yin_R_A2931](Yin_R_A2931_v1.md) | Moving abelian subgroups under the two order inequalities | [v1](Yin_R_A2931_v1.md) |
 | [Yin_R_A2932](Yin_R_A2932_v1.md) | Independent review of the two word lengths in C2942 v1 | [v1](Yin_R_A2932_v1.md) |
+| [Yin_R_A2933](Yin_R_A2933_v1.md) | Independent review of the quotient support and normalization argument in C2943 | [v1](Yin_R_A2933_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

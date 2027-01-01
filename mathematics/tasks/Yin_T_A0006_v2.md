@@ -1283,6 +1283,9 @@ After passing to a class of minimal rank in the indicated family, different clas
 It is enough that for each fixed nonidentity element of the forward invariant intersection in C2942 (8), every fixed positive fraction of the \(2^n\) words gives at least a positive multiple of \(2^n\) distinct images, with constants allowed to depend on the element and fraction.
 This holds in particular if each such stabilizer is contained in a finitely generated infinite-index subgroup of the acting free group.
 Under this condition on the support group for the two order inequalities, the small spectral mass is \(o(1/t)\), which need not be integrable.
+[C2943](../claims/Yin_C_A2943_v1.md#decision-reviewed-quotient-normalization) extends the test to a torsion-free quotient by an invariant normal subgroup, with finite support of \(AA^*\) required only in that quotient.
+The scaled Gram identity is impossible if a finite sum of translates of the identity coset coefficient, including that coefficient, is uniformly comparable with all its positive translates.
+A finite orbit of the coefficient suffices, even without a bounded inverse.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

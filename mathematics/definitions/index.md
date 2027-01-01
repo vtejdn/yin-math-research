@@ -248,6 +248,7 @@ For [C2898](../claims/Yin_C_A2898_v1.md#the-classes-and-cosets-seen-by-the-actio
 The tuple for each selected label records an abelian commensurability class, a left coset of this subgroup, and the class conjugated by the same basepoint.
 [C2941](../claims/Yin_C_A2941_v1.md#norms-at-a-fixed-word-length) uses strong irreducibility on a real quotient in the sense of [BQ16, Remarks 4.3](../literature/pdf/BQ16--arxiv-v1.pdf#page=20), excluding invariant finite unions of nonzero proper subspaces.
 The [point condition of C2942](../claims/Yin_C_A2942_v1.md#large-sets-of-words) counts distinct images on arbitrary subsets of positive density, equivalently testing the multiplicity at the image of a uniformly sampled word.
+The [support in a quotient in C2943](../claims/Yin_C_A2943_v1.md#testing-quotient-labels) records occupied cosets even for a bounded operator with infinitely many nonzero Fourier coefficients in one coset.
 
 ### Twists and the two reductions
 
