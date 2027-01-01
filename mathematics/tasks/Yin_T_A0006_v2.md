@@ -253,6 +253,18 @@ At any fixed tensor order this difference can be arbitrarily small for all words
 The approximation holds in operator norm by concentrating each generator's denominator in a cyclic group.
 With different rational choices at the tensor positions one can even make the sum lattices equal using disjoint denominator primes.
 
+## A fixed pair of generators and finite matrix tests
+
+[C2963](../claims/Yin_C_A2963_v1.md#decision-reviewed-all-scales) controls all concave costs of squared distances to the identity for a finite list generating a subgroup with finite abelianization killed by every tracial matrix ultraproduct representation.
+The estimate uses the same costs of the relators of a fixed presentation.
+It gives a comparison of the log singular values of rectangular word matrices at every positive shift.
+
+[C2964](../claims/Yin_C_A2964_v1.md#decision-reviewed-universal-matrix-tests) supplies one finitely presented torsion-free group on two generators in which these estimates hold for the generators themselves.
+There is also a rank bound for arbitrary invertible pairs over every field of each fixed characteristic.
+The regular actions of both generators differ from the identity by injective operators.
+For every fixed integral matrix of words, the infimum of the omitted logarithm on all torsion-free groups is the infimum over arbitrary markings in this one group.
+Individual finiteness on arbitrary torsion-free groups can be tested on its torsion-free quotients.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
