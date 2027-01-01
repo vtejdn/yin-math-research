@@ -1014,3 +1014,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CDT25b unaudited discovery overview](CDT25b/readme.md#unaudited-discovery-overview) | Quantitative arithmetic holonomy, local analytic maps and denominator growth. |
 | [Tia16 unaudited discovery overview](Tia16/readme.md#unaudited-discovery-overview) | Rigid geometry, Tate algebras and the unit condition for division in the last variable. |
 | [BQ16 unaudited discovery overview](BQ16/readme.md#unaudited-discovery-overview) | Central limit theorem for linear groups, norm cocycles, strong irreducibility and projective unboundedness. |
+| [Wil04 unaudited discovery overview](Wil04/readme.md#unaudited-discovery-overview) | Scale of an automorphism, common tidy subgroups and simultaneous choices of compact open subgroups. |
