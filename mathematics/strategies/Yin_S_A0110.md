@@ -53,8 +53,11 @@ author: Yin
 1. **Signed cross-scale right-translation-equivariant bounds on full-inverse $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and walk-delay coupling (`L169`, `C2013`, `C2164`, `C2167 v2`, `C2269`, `C2517 v2`, `C2766`).**
    [C2867](../claims/Yin_C_A2867_v1.md#statement) bounds the variation of a product of two real columns from below by its absolute mass up to the residuals of the two equations.
    For signed trinomials even a mixed difference across two adjacent scales pays the full logarithmic loss after weighting.
-   Look for cancellation between several products before taking absolute values, keeping the complete group coordinates and the common inverse.
-   Test whether the resulting signed sums control the weighted masses on the wreath example and survive the two-column lower bound.
+   [C2895](../claims/Yin_C_A2895_v1.md#decision-reviewed-wreath-products) forces variation of the order of the later trace or larger on the signed wreath example for fixed sums of products of the three right translates with a common later scale, when the combined quadratic form on zero-sum rows is nonzero.
+   Even the signed total of the alternating minor has that order.
+   For products with a common later scale, test cancellation when the quadratic restriction vanishes, starting with the antisymmetric part in the two different scales.
+   Check whether the cancellation also removes the weighted spectral mass needed for a bound.
+   Resume the nonzero case only with a different set of translates or an argument that can pay the trace on this example.
    In parallel, couple [unrestricted-support trials](../claims/Yin_C_A2766_v1.md#integer-witnesses) with [congruence pivots](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) across dyadic scales.
    For [C2517 v2](../claims/Yin_C_A2517_v2.md#decision-reviewed-unrestricted-stabilizers) test recovery of range mass in $(1,u]$ with a deficit integrable against $du/u$.
    Keep the earlier restrictions on finite-row Gram comparisons, unweighted boxes, separate $2$-adic charges and universal near-translate assumptions.

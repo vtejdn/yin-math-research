@@ -809,7 +809,11 @@ At order one, \(D+2\) relative digits at two with no sign changes on the entries
 Positivity already forces the required sign for three distinct inverse pairs forming a triangle.
 The full class includes examples outside the squares.
 For signed trinomials [C2867](../claims/Yin_C_A2867_v1.md#statement) shows that the translation variation of adjacent resolvent differences multiplied pointwise retains the full logarithmic loss after weighting.
-This leaves open the effect of summing several products with signs before taking absolute values.
+For the torsion-free wreath example \(1-(1-x_0)U\), [C2895](../claims/Yin_C_A2895_v1.md#decision-reviewed-wreath-products) treats signed sums of products of left and right translates of the full resolvent, all with the same later scale.
+A nonzero combined quadratic form on matrices with zero row and column sums forces an absolute sum at least of order the later trace, already on shifts \(0,1,-1\).
+Even the [signed total of a two by two minor](../claims/Yin_C_A2895_v1.md#an-alternating-product) has that order.
+The logarithmic determinant of this example is zero.
+The lower bound leaves open the effect of cancellation across scales when the quadratic restriction vanishes.
 
 For a positive injective scalar \(3-\sum_s\sigma_s s\) with \(d\) distinct nonidentity letters in inverse pairs, [C2877](../claims/Yin_C_A2877_v1.md#decision-reviewed-negative-returns) forces a relation of negative sign in the \(\sigma_s\).
 Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.

@@ -227,6 +227,11 @@ The [integral ring and admissible subspaces of C2534](../claims/Yin_C_A2534_v1.m
 [C2521](../claims/Yin_C_A2521_v1.md#statement) defines the projection by the lattice minima of inverse compressions.
 The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these projections with the [fixed-position subgroups of C2524](../claims/Yin_C_A2524_v1.md#statement).
 
+### Signed products of resolvent coefficients
+
+For [C2895](../claims/Yin_C_A2895_v1.md#a-lower-bound-after-summation), the matrix at a group element consists of the nine coefficients obtained from the resolvent by one signed translation on each side.
+The combined quadratic form evaluates all the bilinear forms on the same pair \((X,X)\) and adds them, with \(X\) restricted to matrices with zero row and column sums.
+
 ### Stationary selections and repeated Gram identities
 
 The [stationary projections of C2525](../claims/Yin_C_A2525_v1.md#statement) have density measured in expectation, with the normalized trace on the site coordinates.
