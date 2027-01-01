@@ -169,7 +169,7 @@ Using the positivity of $\Delta(b+\lambda a^*)$ and $e_1^*\Delta(b)e_1=0$, we th
  =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)
   +|\lambda|^2 e_1^*\Delta(a^*)e_1.
 \]
-Since this inequality holds for all $\lambda\in\C$, the linear term must vanish.
+Since this inequality holds for all $\lambda\in\C$, the term $e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1$ must vanish.
 Hence
 \[
  \varphi(b^*a^*)
@@ -177,10 +177,16 @@ Hence
  =e_1^*\Phi(b)^*\Phi(a^*)e_1.
 \]
 
-Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints gives $\varphi(ab)=e_1^*\Phi(a)\Phi(b)e_1$.
-Using Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{e_1,e_2\}$ of $\C^2$, we obtain
+Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints yields
+\begin{equation}\label{eq:single-vector-multiplicative}
+ \varphi(ab)
+ =e_1^*\Phi(ab)e_1
+ =e_1^*\Phi(a)\Phi(b)e_1.
+\end{equation}
+Using Theorem~\ref{thm:main}, \eqref{eq:single-vector-multiplicative}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{e_1,e_2\}$ of $\C^2$, we obtain
 \begin{align*}
  (f\star g)(\varphi)
+ &=\Gamma(ab)(\varphi)\\
  &=\varphi(ab)\\
  &=e_1^*\Phi(a)\Phi(b)e_1\\
  &=e_1^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)e_1\\
@@ -191,9 +197,11 @@ The last equality uses $e_1^*\Theta_\Phi^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta_\
 This proves \eqref{eq:single-map-product}.
 \end{proof}
 
-\begin{remark}[Localization of the multiplicative domain]\label{rem:multiplicative-domain}
-In Proposition~\ref{prop:single-map-product}, any $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) attaining $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ satisfies $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$.
-This is a single-vector localization of Choi's multiplicative-domain criterion \cite{Cho74} (see \cite[Theorem~3.18]{Pau02}): without requiring the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on all of $\C^2$, vanishing at $e_1$ already forces $e_1^*\Phi(ab)e_1=e_1^*\Phi(a)\Phi(b)e_1$ for every $a\in\cA$, yielding \eqref{eq:single-map-product}.
+\begin{remark}[Relation to Choi's multiplicative domain]\label{rem:multiplicative-domain}
+Recall Choi's multiplicative-domain criterion \cite{Cho74} (see \cite[Theorem~3.18]{Pau02}): for any unital completely positive map $\Phi\colon\cA\rightarrow\mathcal{B}$ between unital $C^*$-algebras and any $b\in\cA$, the identity $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ holds if and only if $\Phi(ab)=\Phi(a)\Phi(b)$ for all $a\in\cA$; similarly, $\Phi(bb^*)=\Phi(b)\Phi(b)^*$ holds if and only if $\Phi(ba)=\Phi(b)\Phi(a)$ for all $a\in\cA$.
+In particular, the multiplicative domain $\{b\in\cA\mid\Phi(b^*b)=\Phi(b)^*\Phi(b)\text{ and }\Phi(bb^*)=\Phi(b)\Phi(b)^*\}$ is a $C^*$-subalgebra of $\cA$ on which $\Phi$ is a $*$-homomorphism.
+In Proposition~\ref{prop:single-map-product}, by contrast, a maximizer $\Theta_\Phi\in\cG(\cA)$ (with $\Phi\in S_2(\cA)$) for $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ satisfying $\Theta_\Phi(e_1 e_1^*)=\varphi$ need not satisfy the full matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on $\C^2$, but only the scalar equality $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$ at $e_1$.
+As the proof shows, this weaker condition at the single vector $e_1$ already implies \eqref{eq:single-vector-multiplicative} for every $a\in\cA$, which in turn yields \eqref{eq:single-map-product}.
 \end{remark}
 
 To conclude, we examine what happens to the representation of Theorem~\ref{thm:main} when $\cA$ is commutative.
