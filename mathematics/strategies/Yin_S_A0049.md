@@ -87,7 +87,7 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    Almost all columns can nearly maximize their absolute norm ratios while still approaching the worst mean Hilbert logarithm.
    [C2875](../claims/Yin_C_A2875_v1.md#decision-reviewed-lift-counts) and [C2879](../claims/Yin_C_A2879_v1.md#decision-reviewed-weighted-lifts) exclude estimates by agreement of two lifts within a signed fiber, sampled uniformly or by magnitude.
    [C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity on balanced choices and control of the absolute dyadic height by taking more translates.
-   Test whether one can control the loss after each four-coordinate reflection by an additive quantity that cancels on composition.
+   Test whether one can control the mean entropy increase after each four-coordinate reflection by an additive quantity that cancels on composition.
    A cost proportional to the number of reflections would still depend on the input word used to approximate the spectrum.
    [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information) gives a second test with one fixed field of bounded integer parts on injective inputs.
    Bound the conditional information about the next residue by the earlier integer parts, uniformly over precision and finite pasts.
@@ -116,6 +116,13 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
 3. **Heisenberg Weyl encodings, top-layer-$2L$ carries, guarded/commuting interval markers, and one-sided unweighted perfect-group coset cuts (`L173 v3`, `C2170 v2(3)`, `C2179`, `C2214`–`C2250`, `C2288`, `C2653`).**
    *Downstream barrier:* Right-orderability on Heisenberg factors forces $\mathcal P\ge 0$ on simple cubic Weyl encodings ([L173 v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees)), top-layer carry erasure holds on `C1114`'s involution counterexample ([C2170 v2 (3)](../claims/Yin_C_A2170_v2.md#statement)), guarded or commuting infinite-order interval replacements have finite/nonnegative logarithms (`C2214`, `C2243`, `C2249`, `C2288`), and perfect-group bypasses defeat one-sided abelian-coset cuts (`C2653`).
    *Reconsideration condition:* Revisit carries only at interior Poisson layers coupled to torsion-freeness; infinite-support diagonal replacements and multi-prime circuits are governed by their paused roots [Yin_S_A0101](Yin_S_A0101.md#route) and [Yin_S_A0025](Yin_S_A0025.md#route).
+4. **Scored bases and values at prescribed finite places.**
+   [C2881](../claims/Yin_C_A2881_v1.md#decision-reviewed-scored-bases) matches all translated minors through any prescribed order in their zero patterns, valuations and relative unit residues at any prescribed finite set of primes.
+   The same input admits two such words whose real means separate without bound along a family of increasing sizes.
+   [C2885](../claims/Yin_C_A2885_v1.md#decision-reviewed-oscillation) shows that matching these data at fixed input and multiplicity leaves the entire range of the mean of a concave function of the column energies.
+   The corrected range over all multiplicities recovers the original logarithm.
+   Set aside improvements to this range based only on the common data.
+   Revisit when the estimate uses real sizes, genuinely simultaneous control of all primes or orders adapted to the resulting denominator.
 
 ## Evidence Pointers
 

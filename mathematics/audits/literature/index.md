@@ -995,6 +995,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BCG14 unaudited discovery overview](BCG14/readme.md#unaudited-discovery-overview) | Standardized sums, Fisher information, the entropy comparison and the expansion in Theorem 1.1 and Corollary 1.2. |
 | [DCT91 unaudited discovery overview](DCT91/readme.md#unaudited-discovery-overview) | Entropy power, Fisher information and the isoperimetric inequality for entropies in Theorem 16, equation (34). |
 | [Sko26 unaudited discovery overview](Sko26/readme.md#unaudited-discovery-overview) | Volume under Minkowski addition, unimodular generators and the four-dimensional zonotope in Theorem 3.1. |
+| [AGR20 unaudited discovery overview](AGR20/readme.md#unaudited-discovery-overview) | Dyadic orthogonal matrices, four-coordinate Hadamard operations and the reduction of columns in Theorem 5.5. |
+| [LRS21 unaudited discovery overview](LRS21/readme.md#unaudited-discovery-overview) | Presentations of orthogonal groups over dyadic rationals and the synthesis algorithm in §3. |
+| [Loh19 unaudited discovery overview](Loh19/readme.md#unaudited-discovery-overview) | Group homology, the Shapiro isomorphism, balanced Tor and the algebraic Künneth formula over a principal ideal domain. |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

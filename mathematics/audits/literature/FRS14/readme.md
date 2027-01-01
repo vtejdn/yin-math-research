@@ -18,3 +18,9 @@ Reversing the bases in both spaces interchanges the arrows of the rectangular bl
 The statement attributes the canonical form to Kronecker and refers to its reference [11], Section XII.
 This comparison identifies the classical finite-dimensional theorem.
 I did not audit the cited book or the topological classification.
+
+For [C2883](../../../claims/Yin_C_A2883_v1.md#the-three-column-relation-in-one-position) I checked [the rectangular blocks on p. 3](../../../literature/pdf/FRS14--arxiv-v2.pdf#page=3).
+When every nonzero complex linear combination is injective, the square blocks are excluded by a complex eigenvalue or the singular member of the pencil.
+The wide blocks are excluded by dimension.
+The transposes give the two multiplication maps between consecutive homogeneous degrees used there, including a zero-dimensional input.
+The finite chain construction in C2883 proves this case directly.

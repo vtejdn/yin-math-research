@@ -2845,6 +2845,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2867](Yin_R_A2867_v1.md) | Independent review of the normal square criterion in C2878 | [v1](Yin_R_A2867_v1.md) |
 | [Yin_R_A2868](Yin_R_A2868_v1.md) | Independent review of sampling lifts by the magnitudes of their minors in C2879 | [v1](Yin_R_A2868_v1.md) |
 | [Yin_R_A2869](Yin_R_A2869_v1.md) | Independent review of the exact one-column comparison and the kernel correction in C2880 | [v1](Yin_R_A2869_v1.md) |
+| [Yin_R_A2870](Yin_R_A2870_v1.md) | Independent review of translated minors, relative precision and the two real means in C2881 | [v1](Yin_R_A2870_v1.md) |
+| [Yin_R_A2871](Yin_R_A2871_v1.md) | Independent review of the Euler characteristic obstruction and positive-degree example in C2882 | [v1](Yin_R_A2871_v1.md) |
+| [Yin_R_A2872](Yin_R_A2872_v1.md) | Independent review of three marked copies and their tensor relations in C2883 | [v1](Yin_R_A2872_v1.md) |
+| [Yin_R_A2873](Yin_R_A2873_v1.md) | Independent review of support descent and the free product placements in C2884 | [v1](Yin_R_A2873_v1.md) |
+| [Yin_R_A2874](Yin_R_A2874_v1.md) | Independent review of the fixed-input oscillation on matched words in C2885 | [v1](Yin_R_A2874_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -20,3 +20,7 @@ I also inspected the determinant tensor at the start of [Appendix B, p. 97](../.
 With one color, each input contributes a membership bit, and the coefficient at the selected set is its ordered determinant.
 [C2874 (1)](../../../claims/Yin_C_A2874_v1.md#price-of-a-copied-index) groups and copies that index before applying the archimedean formula.
 This uses the construction before fixing multiplicities and does not invoke the scored limit of Theorem B.1.
+
+For [C2881](../../../claims/Yin_C_A2881_v1.md#consequences-for-real-costs) I read [Theorem B.1 on p. 97](../../../literature/pdf/Ope26j.pdf#page=97).
+The expression on the right of (B.1) depends only on the indexed bases when the scores and placements agree.
+This comparison uses neither the proof of the limit nor its error estimate.
