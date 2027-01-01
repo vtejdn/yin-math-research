@@ -178,7 +178,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2938](../claims/Yin_C_A2938_v1.md#decision-reviewed-twisted-changes) tests a different presentation using one finite-dimensional twist and both orders of reduction at a table prime.
    Each change separately needs many nonintegral coordinates under the indicated character extensions.
    The cyclic example meets the rank scale and cancels all the real loss.
-   For an overgroup without these characters, test whether the algebraic quotient by powers of the central generator restricts the twist degree or forces torsion in the image of the output labels.
+   [C2939](../claims/Yin_C_A2939_v1.md#decision-reviewed-prime-torsion) uses the algebraic kernel after a quotient to force trace-zero torsion at each denominator prime of \(n/D\), without character extensions.
+   The cyclic example allows every such denominator.
+   Return to this transfer if a construction retains the loss with these quotient constraints or if a bound can relate the cost of the changes to the full regular logarithm.
    Keep the separate-depth requirement for the unmodified blocks when the algebraic row cokernels agree.
    Reconsider exact compression with a different module, a controlled cost for larger stabilization or a transfer of small subspaces alone.
    The inverses in [C1620](../claims/Yin_C_A1620_v1.md#size-depth-and-inverse-norm) already act in every unitary representation, so the unitary kernel quotient alone cannot detect those examples.
