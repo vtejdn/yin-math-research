@@ -182,6 +182,18 @@ A single perfect matching carries the variable.
 The determinant and the cofactor at the deleted edge stay nonzero both as polynomials in every prime characteristic and at each point of the complex unit circle.
 This gives bounded inverses for the block and its specified inverse entry at every unitary.
 
+[C2956](../claims/Yin_C_A2956_v1.md#decision-reviewed-pair-gaps) uses this block and two consecutive equations on each new path to obtain \(Z^*Z+s^{-1}Z^*Zs\ge\delta_g I\) in both orientations for every nonidentity \(s\) in the constructed group.
+The bound depends only on the prescribed girth.
+Each pair also has a square selection whose spectral mass below \(t\), divided by the matrix size, is between two positive multiples of \(t\) for \(0<t\le1\).
+The selection and its adjoint have integral left inverses on all finite column restrictions.
+
+[C2957](../claims/Yin_C_A2957_v1.md#decision-reviewed-cubic-gaps) retains the full reductions of C2930 with these uniform gaps and selection tests.
+After adjoining identity coordinates, the first template keeps individual singular values comparable by factors depending only on the chosen parameters, so it preserves the nullity and bounded invertibility.
+The second tests just injective inputs and has bounded left inverses on every coefficient space \(\ell^p\) below two in both orientations.
+On arbitrary finite sets of individual columns all normalized inverse moments of the restricted Gram matrices are bounded, even for products of fixed length with translations between factors.
+These moment bounds may depend on the input.
+Allowing torsion, a single evaluation still has infinite loss.
+
 [C2931](../claims/Yin_C_A2931_v1.md#decision-reviewed-proper-actions) gives one signed template for two groups on the same alphabet, with nonnegative logarithm on the torsion-free side and divergent logarithm on the side with an involution.
 For every proper subset of the letters there is an integral isomorphism on finite vectors and a separate unitary intertwining the full matrices, their adjoints, the layer projections and the right translations from that subset.
 Both maps can depend on the subset.
