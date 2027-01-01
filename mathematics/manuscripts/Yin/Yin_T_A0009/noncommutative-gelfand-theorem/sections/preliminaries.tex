@@ -56,7 +56,9 @@ The \emph{Bloch ball} is the compact convex space
 \end{equation}
 equipped with the subspace topology inherited from the operator-norm topology on $M_2(\C)_{\mathrm{sa}}$.
 
-For a compact convex space $K$, we denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$, and for each $x\in K$ we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
+For a compact convex space $K$, we denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$.
+For each $x\in K$, we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
+For each $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, since $U\rho U^*\in B^3$ for all $\rho\in B^3$, we define $\Theta^U\colon B^3\rightarrow K$ by $\Theta^U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$).
 \end{definition}
 
 \begin{lemma}\label{lem:bloch-pullback}
@@ -75,7 +77,7 @@ Moreover:
 \end{equation}
 \item for every $\Theta\in\Aff(B^3,K)$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$;
 \item $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$ and $f\in\Aff(K)$;
-\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, the map $\Theta^U\colon B^3\rightarrow K$ given by $\Theta^U(\rho):=\Theta(U\rho U^*)$ belongs to $\Aff(B^3,K)$ and satisfies $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
+\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, one has $\Theta^U\in\Aff(B^3,K)$ and $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
 \end{enumerate}
 \end{lemma}
 
@@ -142,10 +144,6 @@ and we define $\star\colon\Aff(K)\times\Aff(K)\rightarrow\C^K$ by
 \begin{equation}\label{eq:polarized-product}
  (f\star g)(x):=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr)(x)
  \qquad\bigl(f,g\in\Aff(K),\ x\in K\bigr).
-\end{equation}
-We also set
-\begin{equation}\label{eq:quadratic-majorant-set}
- \cU_{\cG}(f):=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)\text{ in }M_2(\C)\text{ for all }\Theta\in\cG\bigr\}.
 \end{equation}
 \end{definition}
 
@@ -337,12 +335,16 @@ By Proposition~\ref{prop:probe-norm-and-envelope}\textup{(iii)}, we have $\overl
 Applying Proposition~\ref{prop:probe-norm-and-envelope}\textup{(i)} to $\cQ_{\cG}(f)$ and using part~(i) above yields \eqref{eq:automatic-cstar-identity}.
 \end{proof}
 
-We also record two alternative descriptions of $\cQ_{\cG}(f)$: a direct expression in terms of scalar values of $f\circ\Theta$ (with a simplified form for real-valued functions) and a characterization as the pointwise least element of $\cU_{\cG}(f)$.
+We also record two alternative descriptions of $\cQ_{\cG}(f)$: a direct expression in terms of scalar values of $f\circ\Theta$ (with a simplified form for real-valued functions) and a characterization as a pointwise least majorant.
 For the first description, set
 \[
  \rho_1^\pm:=\frac{1}{2}\begin{pmatrix}1&\pm 1\\\pm 1&1\end{pmatrix}\in B^3,\qquad
  \rho_2^\pm:=\frac{1}{2}\begin{pmatrix}1&\mp\mathrm{i}\\\pm\mathrm{i}&1\end{pmatrix}\in B^3.
 \]
+For the second description, for each $f\in\Aff(K)$ we set
+\begin{equation}\label{eq:quadratic-majorant-set}
+ \cU_{\cG}(f):=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)\text{ in }M_2(\C)\text{ for all }\Theta\in\cG\bigr\}.
+\end{equation}
 
 \begin{proposition}\label{prop:envelope-characterizations}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ be unitarily invariant and contain $\{\Theta_x\mid x\in K\}$.
