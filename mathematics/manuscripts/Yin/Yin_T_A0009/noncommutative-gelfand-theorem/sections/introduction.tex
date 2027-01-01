@@ -60,12 +60,12 @@ is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
 Since Kadison's representation already identifies $\cA$ linearly with $\Aff(S_1(\cA))$ and preserves the involution, the key step is to establish the identity $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for every $a\in\cA$ (Proposition~\ref{prop:cstar-quadratic-envelope}).
 From this identity, polarization via \eqref{eq:intro-polarized-product} directly yields $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
-Finally, taking the supremum over all $\varphi\in S_1(\cA)$ in the definition of $\cQ_{\cG(\cA)}$ recovers $\|\cdot\|_{\cG(\cA)}^2$ (Proposition~\ref{prop:quadratic-envelope}\textup{(ii)}); since $\varphi(a^*a)\ge 0$ for every $\varphi\in S_1(\cA)$, combining $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ with Kadison's isometry on $\cA_{\mathrm{sa}}$ and the $C^*$-identity yields
+Finally, taking the supremum over all $\varphi\in S_1(\cA)$ in the definition of $\cQ_{\cG(\cA)}$ recovers $\|\cdot\|_{\cG(\cA)}^2$ (Proposition~\ref{prop:quadratic-envelope}\textup{(ii)}); combining $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ with Kadison's isometry on $\cA_{\mathrm{sa}}$ yields
 \begin{align*}
  \|\Gamma(a)\|_{\cG(\cA)}^2
  &=\sup_{\varphi\in S_1(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)
-  =\sup_{\varphi\in S_1(\cA)}\varphi(a^*a)\\
- &=\|\Gamma(a^*a)\|_\infty
+  =\sup_{\varphi\in S_1(\cA)}\Gamma(a^*a)(\varphi)\\
+ &=\sup_{\varphi\in S_1(\cA)}\varphi(a^*a)
   =\|a^*a\|
   =\|a\|^2,
 \end{align*}
