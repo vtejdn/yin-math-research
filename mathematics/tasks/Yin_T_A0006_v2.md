@@ -140,6 +140,13 @@ After adjoining it, the paired integral modules, integer regular ranks, formal d
 The two Rayleigh quotients then have exponentially different growth.
 The example still omits some individual translations, including the involution on the divergent side.
 
+## Four generators with free proper subsets
+
+[C2929](../claims/Yin_C_A2929_v1.md#decision-reviewed-positive-alphabet) embeds any finitely generated group by prescribed positive words on four generators, with all proper subsets generating freely.
+It preserves torsion-freeness and gives the original matrix laws on inclusion.
+For any prescribed \(N\) one can require the free ranks and nonnegative omitted logarithms of all integral word matrices with word length \(l\) and smaller size \(r\) satisfying \(4l(r+1)<N\).
+The positive words carrying the original inputs grow with \(N\), so this range does not by itself control the encoded matrices.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
