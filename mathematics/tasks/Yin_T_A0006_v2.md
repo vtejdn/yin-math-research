@@ -817,19 +817,16 @@ The lower bound leaves open the effect of cancellation across scales when the qu
 
 For a positive injective scalar \(3-\sum_s\sigma_s s\) with \(d\) distinct nonidentity letters in inverse pairs, [C2877](../claims/Yin_C_A2877_v1.md#decision-reviewed-negative-returns) forces a relation of negative sign in the \(\sigma_s\).
 Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.
-For two inverse pairs [C2906](../claims/Yin_C_A2906_v1.md#decision-reviewed-seven) improves eight to seven even without injectivity.
-Any nonempty reduced relation through length five then gives a negative one through length five.
-For two inverse pairs [C2873](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) gives the lower bound \(-4-2\log(1+\sqrt2)\) when there is any nonempty freely reduced relation through length five, and nonnegativity if the support subgroup has infinite abelianization.
-[C2878](../claims/Yin_C_A2878_v1.md#decision-reviewed-normal-square) gives nonnegativity also when the square of either generator generates a normal cyclic subgroup.
-Here positivity alone forces amenability of the support subgroup.
-For opposite signs and \(a^3=b^3\) or \(aba=bab\), [C2904](../claims/Yin_C_A2904_v1.md#decision-reviewed-opposite-triangles) likewise forces amenability from positivity.
-Thus, if the shortest reduced relation has length six and there is a negative one of that length, the logarithm is nonnegative except possibly for \(a^2 b a=b^2\) or \(a^2 b^2=ba\), up to interchanging or inverting the generators.
-These two possibilities require opposite signs.
+For two inverse pairs [C2906](../claims/Yin_C_A2906_v1.md#decision-reviewed-seven) reduces the length to seven without injectivity.
+The full form on 161 words leaves [eleven alternatives at length seven](../claims/Yin_C_A2907_v1.md#decision-reviewed-seven-lists).
+[C2908](../claims/Yin_C_A2908_v1.md#decision-reviewed-six) excludes all eleven, giving length at most six, or five for equal signs.
+For this two-pair class the omitted-zero lower bound is \(-4-2\log(1+\sqrt2)\) except possibly on two families, even allowing kernels.
+They require opposite signs, a nonamenable support subgroup with finite abelianization, no nonempty freely reduced relation through length five, and \(a^2 b a=b^2\) or \(a^2 b^2=ba\) up to interchanging or inverting the generators.
+The reduction uses the [short relations](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words), [normal square](../claims/Yin_C_A2878_v1.md#decision-reviewed-normal-square) and [length-six classification](../claims/Yin_C_A2904_v1.md#decision-reviewed-opposite-triangles).
+Outside these exceptions the logarithm is nonnegative if no nonempty reduced relation occurs through length five.
 For either exception [C2905](../claims/Yin_C_A2905_v1.md#decision-reviewed-radius-nine) forces another relation of length at most eighteen, measured in the group defined by that exception alone.
 If the shortest new relation has length eighteen, at least \(48\) sites for \(a^2b^2=ba\), or \(255\) for \(a^2ba=b^2\), must coincide with other sites on the sphere of radius nine in the quotient.
 These counts concern sites, with no assertion of that many independent relations.
-For a first negative relation of length seven, [C2907](../claims/Yin_C_A2907_v1.md#decision-reviewed-seven-lists) reduces the nonamenable case to \(a^5=b^5=(ab)^2\) with both signs negative.
-The full form on 161 words leaves eleven rows, listed up to the marking conventions there.
 
 ## Subgroup expectations and Fourier coefficients
 
