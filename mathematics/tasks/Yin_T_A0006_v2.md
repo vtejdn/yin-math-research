@@ -993,6 +993,12 @@ For \(X=B^D-cI_k\) let \(m\) be its Brown mass at zero.
 If the kernel of \(X^j\) has dimension \(m\), every subsequent power has nonnegative omitted logarithm.
 If two successive powers have equal kernel dimension below \(m\), the second and all later powers have omitted logarithm \(-\infty\).
 
+Outside the disk, [C2921](../claims/Yin_C_A2921_v1.md#decision-reviewed-phase-models) gives a bounded normal operator in the group von Neumann algebra with the absolute value of a fixed integral matrix, its two marginal laws, all joint polynomial ranks, all conditional analytic moments and the mixed moments through any prescribed smaller exponent.
+Its central power difference is injective with logarithm \(-\infty\).
+In a fixed larger size, dyadic matrices with the prescribed absolute value have finite logarithms tending to \(-\infty\) for the corresponding differences.
+Neither construction preserves the integral hypothesis.
+For the phase test alone, the order \(s\log D/D\) in the normalized loss can occur with \(s+1\) terms and all conditional analytic moments, again without integrality.
+
 ## A stationary quadratic law
 
 For the proposed symmetric law \(X^2\sim1-(1-X)^2/8\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) would exclude a selfadjoint matrix over the complex group ring of any group if infinitely many primes obstructed the moment equations.
