@@ -950,6 +950,15 @@ They generate the rational function field but identify three prescribed pairs of
 Infinitely many primes satisfy the order condition.
 Whether infinitely many give obstructions remains open.
 
+## A trace in a completed group ring
+
+An infinite [zero-trace string](../claims/Yin_C_A2531_v1.md#decision-reviewed-scalar-factors) over a torsion-free group would supply a [completed idempotent](../claims/Yin_C_A2616_v1.md#decision-reviewed-completed-kernel) at each denominator prime with nonzero trace on some infinite-order conjugacy class.
+Write \(\ell\) for the valuation of that trace.
+For integral coefficients in the completion, including every odd denominator prime, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) forces a loss of at least \(s+v_p(t)-\ell\) on the paths of any integral approximation modulo \(p^s\), for \(s>\ell\) and sufficiently large odd path length \(t\).
+This loss is unbounded at fixed precision for odd \(p\).
+Separate cyclic examples also require growing denominators at two.
+Neither rational vanishing nor the real norm estimates in that test exclude the string.
+
 ## A real square root in the recurrence for positive Gram matrices
 
 For the specific last link in [C2532 v2](../claims/Yin_C_A2532_v2.md#statement), even one real predecessor in a torsion-free overgroup would yield failure of both lower bounds.

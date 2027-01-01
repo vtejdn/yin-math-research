@@ -245,6 +245,11 @@ For a matrix \(X\) over \(\mathbb CH\), [C2896 (2)](../claims/Yin_C_A2896_v1.md#
 The algebraic row cokernel instead divides by the left span of the rows of \(X\).
 The output count of a serial block is the number of outer positions after all arithmetic repetitions, with the final outputs counted once for the whole depth.
 
+### Denominators in the path test
+
+In [C2899 v2](../claims/Yin_C_A2899_v2.md#paths-and-their-denominators) the lattice is the image of the integral simplex coinvariants in rational coinvariants.
+The loss of a rational primitive \(L\) of the normalized Pfaffian cocycle at \(p\) is the least integer \(d\ge0\) for which \(p^d L\) takes \(p\)-integral values on this lattice.
+
 ### Stationary selections and repeated Gram identities
 
 The [stationary projections of C2525](../claims/Yin_C_A2525_v1.md#statement) have density measured in expectation, with the normalized trace on the site coordinates.

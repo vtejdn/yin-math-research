@@ -81,6 +81,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) forces an invertible skew-adjoint integral scalar after adjoining one free cyclic factor, even for an image with just two pairs satisfying the norm bound.
    Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
+   For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.
+   Test whether truncating by the sum of all step lengths forces more loss than a primitive can have on the resulting components.
+   Keep the dyadic case separate when the completed idempotent has nonintegral coefficients.
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).
 
