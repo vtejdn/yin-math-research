@@ -336,8 +336,16 @@ Setting $g=1$ then gives $(f\star 1)(x)=\overline{(1\star\overline{f})(x)}=f(x)$
 (ii) If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then \eqref{eq:polarized-product} expresses $f\star g$ as a complex linear combination of elements of $\Aff_{\R}(K)$, so $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$.
 
 (iii) Let $f\in\Aff(K)$ satisfy $\cQ_{\cG}(f)\in\Aff_{\R}(K)$.
-By part~(i), we have $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$.
-Applying Proposition~\ref{prop:probe-norm} to $\cQ_{\cG}(f)$ and using Proposition~\ref{prop:quadratic-envelope}\textup{(ii)} yields \eqref{eq:automatic-cstar-identity}.
+By part~(i), we have $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ and $\cQ_{\cG}(f)\ge 0$ on $K$.
+Applying Proposition~\ref{prop:probe-norm} to $\cQ_{\cG}(f)$ and using Proposition~\ref{prop:quadratic-envelope}\textup{(ii)} yields
+\[
+ \|\overline{f}\star f\|_{\cG}
+ =\|\cQ_{\cG}(f)\|_{\cG}
+ =\|\cQ_{\cG}(f)\|_\infty
+ =\sup_{x\in K}\cQ_{\cG}(f)(x)
+ =\|f\|_{\cG}^2,
+\]
+which proves \eqref{eq:automatic-cstar-identity}.
 \end{proof}
 
 When $\cG$ is unitarily invariant, the supremum in \eqref{eq:explicit-envelope} reduces to the fixed basepoint $e_1 e_1^*\in B^3$ and yields explicit expressions for $\cQ_{\cG}(f)$ in terms of scalar values of $f\circ\Theta$.
