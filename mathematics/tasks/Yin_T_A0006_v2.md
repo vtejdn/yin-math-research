@@ -707,6 +707,43 @@ On an ergodic background, [C2863](../claims/Yin_C_A2863_v1.md#statement) gives t
 For a Bernoulli background the strict saving can also be realized without a given environment.
 These implications do not decide whether the savings at one fixed integral matrix can be unbounded on a torsion-free group.
 
+### What the arithmetic tensor comparisons measure
+
+For the proposed use of [the height inequality on ordinary tensor powers](../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=15), the two sites have geometric price equal to the logarithm of ordinary rank at unit separation.
+[C2869](../claims/Yin_C_A2869_v1.md#statement) tests the proposed replacement by regular rank.
+If \(R>0\) is the summed rank, \(A\) the Euclidean coefficient norm and the required rank fraction on the \(m\)-th tensor power is at most \(e^{-m\delta}\), the optimal relative error exponent tends as \(\delta\downarrow0\) to
+\[
+        \log A-\tfrac12\log R-\mathcal P_G(T)/R .
+\]
+An enlargement permits finite support and denominators at one prescribed prime.
+On one fixed torsion-free group the sparse invertible pencils in [C1222](../claims/Yin_C_A1222_v1.md#consequences) violate the proposed height bound as size grows.
+At one fixed \(\delta>0\), qualitative uniformity at all bounded complexities tests continuity of ranks on the marked spaces.
+
+For the finite places [C2868](../claims/Yin_C_A2868_v1.md#statement) expresses [the integral frame formula](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) by the initial slopes of the matrix prices.
+The value differences can be uniformly arbitrarily small even after division by \(\min(1,u^\alpha)\) at scale \(u>0\), for each fixed \(0\le\alpha<1\).
+Every prime contribution to the slope can stay unchanged in this last step.
+[C2865](../claims/Yin_C_A2865_v1.md#statement) preserves the small spectrum with its original trace mass while providing simultaneous signed lifts over every finite modulus.
+Consequently the uniform residues alone leave the real prediction loss undetermined.
+
+[C2870 v2](../claims/Yin_C_A2870_v2.md#decision-reviewed-dyadic-transfer) uses finite words in translations, signs, permutations and a single four-coordinate reflection.
+It recovers the full regular law by coefficient matrices of direct copies and gives exact infima for the omitted-zero logarithm.
+Both rectangular arrays can have only unit Smith factors at every prime.
+For injective tests the remaining quantity is the logarithmic volume ratio per direct copy.
+The [explicit transfer](../claims/Yin_C_A2870_v2.md#transfer-to-the-torsion-free-questions) needs a common bound across the torsion-free class, uniform in the word, the denominator and the number of copies.
+
+On one fixed finitely presented torsion-free group [C2871](../claims/Yin_C_A2871_v1.md#decision-reviewed-equal-heights) compares two integral arrays of equal height obtained from a common word.
+Their finite prices agree and their archimedean prices approach each other uniformly, even after the indicated sublinear weights near zero.
+The difference of initial slopes tends to minus infinity.
+The convolution sizes grow in this example, so these comparisons do not give a counterexample at bounded complexity.
+
+### Two small support tests
+
+[C2866](../claims/Yin_C_A2866_v1.md#statement) characterizes signed trinomial squares in the positive injective class with identity coefficient three and other coefficients in \(\{0,\pm1\}\).
+Positivity already forces the required sign for three distinct inverse pairs forming a triangle.
+The full class includes examples outside the squares.
+For signed trinomials [C2867](../claims/Yin_C_A2867_v1.md#statement) shows that the translation variation of adjacent resolvent differences multiplied pointwise retains the full logarithmic loss after weighting.
+This leaves open the effect of summing several products with signs before taking absolute values.
+
 ## Subgroup expectations and Fourier coefficients
 
 For a locally indicable quotient and a subgroup containing its kernel, [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) computes the support of an expected range projection by a finite join.

@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary positive lower-bound root II for Priority-1 torsion-free `A0006` (promoted from completed Yin_S_A0109 and deduplicated against Yin_S_A0049 via L178): own cross-scale right-translation-equivariant lower bounds on the subordination-collapsed integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and marked-walk delay sum $D(B)$ (`C2269`) beyond the `C2170 v2(4)`, `E6`, `C2514`, `C2548`, and `C2767`–`C2768` barriers; for `A0003` retain the near-scalar cubic-vertex projection test (`C1486`) with Yin_S_A0013. |
+| priority | Primary positive lower-bound route II for Priority-1 torsion-free `A0006`. Coordinate with Yin_S_A0049 on estimates across scales for the full inverse of $M(c)=(1+c)T_0 T_0^*+EE^*$ and the marked-walk delay of `C2269`. Test signed sums of several products after the obstruction for two real columns in `C2867`. For `A0003` retain the near-scalar cubic-vertex projection test of `C1486` with Yin_S_A0013. |
 
 ## Feedback and lineage
 
@@ -51,7 +51,14 @@ author: Yin
 ## Next Discriminating Step and Decision Conditions
 
 1. **Signed cross-scale right-translation-equivariant bounds on full-inverse $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and walk-delay coupling (`L169`, `C2013`, `C2164`, `C2167 v2`, `C2269`, `C2517 v2`, `C2766`).**
-   Keeping the full inverse and complete $\mathbb Z[G]$ coordinates (curtailing finite-row Gram comparisons below $\exp(\eta j^3)$ until unrestricted support costs or inverse-cut losses are controlled, and curtailing unweighted `E6` boxes, separate $2$-adic charges `C2514`, and universal near-translate assumptions `C2548`), test signed cross-scale differences of $\Gamma_{j,k}(b)=z_{t_j}(b)\otimes\overline{z_{t_k}(b)}$ before taking absolute values (incorporating [Yin_S_E0001](Yin_S_E0001.md#route)'s restart condition), couple unrestricted-support integer-root optimizations ([C2766](../claims/Yin_C_A2766_v1.md#integer-witnesses)) with [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) congruence pivots to cancel the `C2514` $2$-adic valuation drift across dyadic scales, and test trial multipliers in [C2517 v2](../claims/Yin_C_A2517_v2.md#decision-reviewed-unrestricted-stabilizers) recovering range mass in $(1,u]$ with $du/u$-integrable deficit (paired with discrete rounded-entropy tests in [Yin_S_A0049](Yin_S_A0049.md#route)).
+   [C2867](../claims/Yin_C_A2867_v1.md#statement) bounds the variation of a product of two real columns from below by its absolute mass up to the residuals of the two equations.
+   For signed trinomials even a mixed difference across two adjacent scales pays the full logarithmic loss after weighting.
+   Look for cancellation between several products before taking absolute values, keeping the complete group coordinates and the common inverse.
+   Test whether the resulting signed sums control the weighted masses on the wreath example and survive the two-column lower bound.
+   In parallel, couple [unrestricted-support trials](../claims/Yin_C_A2766_v1.md#integer-witnesses) with [congruence pivots](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) across dyadic scales.
+   For [C2517 v2](../claims/Yin_C_A2517_v2.md#decision-reviewed-unrestricted-stabilizers) test recovery of range mass in $(1,u]$ with a deficit integrable against $du/u$.
+   Keep the earlier restrictions on finite-row Gram comparisons, unweighted boxes, separate $2$-adic charges and universal near-translate assumptions.
+   Coordinate the signed sums with [Yin_S_E0001](Yin_S_E0001.md#route) and the prediction tests with [Yin_S_A0049](Yin_S_A0049.md#route).
 2. **Test `C1195` finite-list first variations on `C1486` near-scalar cubic-vertex projections (joint with [Yin_S_A0013](Yin_S_A0013.md#route)).**
    Apply [C1195](../claims/Yin_C_A1195_v1.md#decision-reviewed-first-variations) four-reading first variations and [C0131 v4](../claims/Yin_C_A0131_v4.md#statement) $\ker(KK^*)=0$ to $u=q(v)$ ($\lVert q(v)-rI\rVert<\epsilon r$) in [C1486](../claims/Yin_C_A1486_v1.md#statement) alongside [C1852](../claims/Yin_C_A1852_v1.md#statement)'s post-cutoff $t^{-2}$-tail decay test; pause the `A0003` half of this branch if [C1196](../claims/Yin_C_A1196_v1.md#decision-reviewed-cofinality) absorbs $\lVert r^{-1}q(v)-I\rVert<\epsilon$ without finite-graph determining lists.
 

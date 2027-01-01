@@ -983,6 +983,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sew16 unaudited discovery overview](Sew16/readme.md#unaudited-discovery-overview) | Weak containment of joinings and an upper bound for Rokhlin entropy using a randomized past. |
 | [Sew19 unaudited discovery overview](Sew19/readme.md#unaudited-discovery-overview) | Bernoulli shifts, the supremum of finite Rokhlin entropies, and the role of large finite subgroups. |
 | [Bur26b unaudited discovery overview](Bur26b/readme.md#unaudited-discovery-overview) | Algebraic splitting, finite lamp subgroups, and finitary conjugacies of Bernoulli shifts. |
+| [Ope26j unaudited discovery overview](Ope26j/readme.md#unaudited-discovery-overview) | Planar tensor functionals, shared indices and two simultaneous errors in Theorem 1.1. |
+| [Ope26k unaudited discovery overview](Ope26k/readme.md#unaudited-discovery-overview) | Adelic comparison for placed tensors, archimedean direct sums and Frobenius norm in Theorem A.1. |
+| [Ope26v unaudited discovery overview](Ope26v/readme.md#unaudited-discovery-overview) | One law at all scales, Smith factors, and first-order loss for integral tensors in Theorem 1.3 and Corollary 2.2. |
+| [Ope26ae unaudited discovery overview](Ope26ae/readme.md#unaudited-discovery-overview) | Guide to the arithmetic tensor curve series, local prices, harmonic time, lattice modifications, and leading terms. |
+| [Ope26af unaudited discovery overview](Ope26af/readme.md#unaudited-discovery-overview) | Tensor prices, prescribed savings, local elementary divisors and Euler products in Theorems 2.2 and 3.1 and Example 3.2. |
+| [Ope26ag unaudited discovery overview](Ope26ag/readme.md#unaudited-discovery-overview) | Lattice modifications and section quotients at independent positions, Theorem 1.1 of Paper VII.A. |
+| [Ope26ai unaudited discovery overview](Ope26ai/readme.md#unaudited-discovery-overview) | Alternating spectral zeta determinants, normalization, and recovery of a harmonic spectrum in Paper IV, §3 and §19. |
+| [Ope26aj unaudited discovery overview](Ope26aj/readme.md#unaudited-discovery-overview) | Removing stationary forms, leading terms, and integral determinant lines for abelian varieties in Paper XV. |
+| [JOPS12 unaudited discovery overview](JOPS12/readme.md#unaudited-discovery-overview) | Quantum hypothesis testing, the Fenchel–Legendre transform and Hoeffding exponents in Proposition 2.2 and Theorem 6.6. |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

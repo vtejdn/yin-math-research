@@ -186,6 +186,14 @@ The [cyclic comparison](../claims/Yin_C_A2857_v1.md#the-cyclic-test) uses the fu
 The [rounded Gaussian tests](../claims/Yin_C_A2858_v1.md#finite-observations) average conditional entropies over the order after conditioning on the earlier sites for that order.
 A [finite-window decoder](../claims/Yin_C_A2859_v1.md#statement) reads a fixed finite set of translated messages and recovers the input on every configuration of the stated support.
 The [relative supremum](../claims/Yin_C_A2863_v1.md#statement) uses outer Rokhlin entropies of finite partitions on ergodic extensions of the given action.
+The [signed integral lift](../claims/Yin_C_A2865_v1.md#statement) copies a single signed output or zero at each input, with no equivariance requirement.
+The [short-vector criterion](../claims/Yin_C_A2866_v1.md#statement) uses integral pairings with the square-root columns and with the vector's own translates.
+The [two-column variation](../claims/Yin_C_A2867_v1.md#statement) sums three translation differences of the pointwise product in the absolute sum norm.
+The [centered local price](../claims/Yin_C_A2868_v1.md#a-slope-of-the-local-prices) subtracts the logarithm of the ordinary rank at unit distance.
+The [approximation rate](../claims/Yin_C_A2869_v1.md#precision-at-a-prescribed-saving) charges the relative coefficient error on tensor powers at a prescribed exponential saving in regular rank.
+The [coefficient array and its map back to convolution](../claims/Yin_C_A2870_v2.md#collecting-coefficients-and-splitting-the-spectral-law) use the group label \(xy^{-1}\) for the ordinary matrix position with sites \(x,y\).
+The [dyadic word](../claims/Yin_C_A2870_v2.md#statement) is a product of coordinate translations, sign changes, permutations and reflections with normal vector \((1,1,1,1)/2\) in four coordinates.
+The [archimedean matrix price](../claims/Yin_C_A2871_v1.md#statement) at distance one has width \(1+u/2\) at scale \(u\), so its power sum uses the exponent \(u/(1+u/2)\).
 
 ### Approximate groups and the trace norm
 
