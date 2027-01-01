@@ -1047,6 +1047,10 @@ This does not construct an exact predecessor.
 For free factors with compatible real characters [C2910](../claims/Yin_C_A2910_v1.md#decision-reviewed-permuted-factors) shows that neither unit equation can be gained by adjoining the factors with an action permuting them.
 Under the hypotheses of [C394 v1](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), the small projection entries with free cyclic generators suffice for a scalar projection of trace \(1/2\), yet every such projection \(\pi\) in this algebra has \(\|\pi+\bar\pi-1\|=1\).
 This concerns the specified entry algebra and leaves the full original group open.
+[C2911](../claims/Yin_C_A2911_v1.md#decision-reviewed-band-twists) uses all the generators of the original group under the same construction hypotheses, including the sampled voltage supports.
+The lifted band and its conjugate have trace germs \(D^{-1}(1+qs)^{2n+1}\) and \(D^{-1}(1-qs)^{2n+1}\), respectively.
+Their two classes and the unit are linearly independent even in any overgroup admitting a group retraction.
+This excludes their integral span as a source of \(x\) in \([1]=x+\bar x\), despite the matching ordinary trace for \(D/2\) copies of the band.
 
 ## Integral comparisons without a support bound
 

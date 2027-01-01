@@ -82,7 +82,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2909](../claims/Yin_C_A2909_v1.md#decision-reviewed-conjugate-sum) makes the existence of that gap over the torsion-free class equivalent to \([1]=x+\bar x\) in complex \(K_0\), allowing a change of group.
    [C2910](../claims/Yin_C_A2910_v1.md#decision-reviewed-permuted-factors) excludes obtaining the equation from the small band entries and free generators alone, even though trace one half is attainable under the hypotheses of [C394 v1](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison).
    A permutation action preserving the characters leaves both unit equations equivalent to those on the acting group.
-   Test the actual group relations using the original generators.
+   [C2911](../claims/Yin_C_A2911_v1.md#decision-reviewed-band-twists) excludes the span of the band, its conjugate and the unit even with all original generators and in overgroups retracting onto the group.
+   Test whether an assembly class changes this obstruction by comparing the degrees of the traces under the same twists.
+   For products use several pullbacks at once, checking cancellation between the different diagonal embeddings before relying on a degree test.
    A continuous spectral projection alone supplies neither the rational half projection required by [C491](../claims/Yin_C_A0491_v1.md#statement) nor the finite square root in C2532 v2.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
    For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.
