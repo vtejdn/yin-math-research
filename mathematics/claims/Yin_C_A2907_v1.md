@@ -239,7 +239,7 @@ It leaves the case (1) with (2) for a separate test.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-seven-lists)
 
 ## Assessment history
 
@@ -262,3 +262,24 @@ It leaves the case (1) with (2) for a separate test.
 | dependency | [C2873](Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) | Positive fibers over a central cyclic group and the amenable bound for positive injective operators. |
 | dependency | [C2165 v2](Yin_C_A2165_v2.md#decision-reviewed-covolume-entropy) | The entropy lower bound (2) at ranks strictly between zero and one in the rational scalar case. |
 | support | [C2877](Yin_C_A2877_v1.md#decision-reviewed-negative-returns) | Precedent for signed tests in the word metric. |
+
+### Decision reviewed-seven-lists
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-01T11:25 |
+| status | proved |
+| reason | The review checks every surviving row, the period and sign argument on the incidence graph and the omitted-zero bound. Its separate integer elimination reproduces all exclusions in the form test. This gives one possible signed return list for the nonamenable case, without a realization claim. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The remaining marking and full list through nine at first negative length seven, the entropy bound outside that case and the unconditional length scope of (5). |
+| argument | [Argument](#argument) | The search for full lists, exact certificates in J23, reduction of all eleven rows, the central fiber and eight-cycle contradiction, and the rank cases in (3). |
+| dependency | [J23](../computations/programs/Yin_J_A0023/readme.md#outcome) | All eleven local alternatives from (4) and the finite word restrictions. |
+| dependency | [C2906](Yin_C_A2906_v1.md#decision-reviewed-seven) | The absence of shorter relations through five and the validity of path identifications. |
+| dependency | [C2904](Yin_C_A2904_v1.md#decision-reviewed-opposite-triangles) | Amenable extensions, alternating relations and counts of length eight for two order-three generators. |
+| dependency | [C2900](Yin_C_A2900_v1.md#decision-reviewed-total-length) | Cyclicity by lift exponents for finite subgroups of a central cyclic quotient. |
+| dependency | [C2873](Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) | Positive fibers over a central cyclic group and the amenable bound for positive injective operators. |
+| dependency | [C2165 v2](Yin_C_A2165_v2.md#decision-reviewed-covolume-entropy) | The entropy lower bound (2) at ranks strictly between zero and one in the rational scalar case. |
+| support | [C2877](Yin_C_A2877_v1.md#decision-reviewed-negative-returns) | Precedent for signed tests in the word metric. |
+| review | [R2897](../audits/reviews/Yin_R_A2897_v1.md#finding) | Independent review of the entire statement and argument including J23, with a second implementation using exact elimination. |

@@ -101,8 +101,9 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    [C2905](../claims/Yin_C_A2905_v1.md#decision-reviewed-radius-nine) forces an additional relation through length eighteen, with many sites identified on the outer sphere if this is sharp.
    Resume the single-relation tests only with a way to control the forced quotients.
    [C2906](../claims/Yin_C_A2906_v1.md#decision-reviewed-seven) excludes a first negative relation at length eight even without injectivity.
-   At length seven test the full quadratic form through radius four using all simultaneous relations through nine, including the positive ones.
-   If a short central power is forced, use the cyclic quotient with its exact phases as in C2904.
+   [C2907](../claims/Yin_C_A2907_v1.md#decision-reviewed-seven-lists) gives eleven local alternatives at length seven.
+   Test whether the abelian normal subgroup and the order-four quotient cases admit positivity even for amenable groups.
+   On \(a^5=b^5=(ab)^2\), use the form on cosets of the involution at the trivial central character.
    For larger supports start with the forced returns in lengths three to five and test their overlap with the prescribed triangles.
    For trinomial squares use the cross-scale constraints in [Yin_S_A0110](Yin_S_A0110.md#route).
    On [four-entry bipartite matrices](../claims/Yin_C_A2656_v1.md#statement), use simultaneous direction tests, signed returns and [Hankel measurements](../claims/Yin_C_A2087_v1.md#decision-reviewed-hankel-cost) subject to the group quantifiers above.
