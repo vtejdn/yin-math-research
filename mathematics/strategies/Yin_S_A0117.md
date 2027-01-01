@@ -63,7 +63,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2889](../claims/Yin_C_A2889_v1.md#decision-reviewed-orbit-tests) gives index and return conditions on the same support label for all placements.
    [C2892](../claims/Yin_C_A2892_v1.md#decision-reviewed-character-restrictions) uses the first derivative of the intertwining equation at augmentation, requiring many independent character restrictions on one double coset.
    The exclusion for the specified attachments allows arbitrary relations between the two tensor groups.
-   Test whether the same label requires finite index in the free groups of shear generators, since character restrictions alone see only the abelianizations.
+   [C2893](../claims/Yin_C_A2893_v1.md#decision-reviewed-shear-index) requires finite index in seven shear quotients for that same character label and separates this requirement from the earlier tests.
+   Further exclusions by specific intersections will not address the case when every quotient used here is trivial.
+   Resume this part with an obstruction that still applies when the free pairs and shear lists all die in these quotients, or with an actual simultaneous construction of the intertwiner.
    [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) forces an invertible skew-adjoint integral scalar after adjoining one free cyclic factor, even for an image with just two pairs satisfying the norm bound.
    Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).

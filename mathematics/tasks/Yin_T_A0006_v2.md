@@ -967,7 +967,9 @@ An example with singleton orbits still has no predecessor.
 [C2892](../claims/Yin_C_A2892_v1.md#decision-reviewed-character-restrictions) differentiates the intertwining equation on a double coset at augmentation.
 In the specified construction with two independent lists of shear generators, the intersection for some outside label must retain \(2(m-1)\) independent rational character restrictions, where \(m\) is the size of the original Gram input.
 This excludes the indicated amalgams and extensions by a stable letter even if the two embedded tensor groups satisfy arbitrary relations.
-It leaves open overgroups with larger intersections and placements which already identify the shear generators.
+[C2893](../claims/Yin_C_A2893_v1.md#decision-reviewed-shear-index) further requires finite index for the same label in each quotient retaining one or more shear lists and identifying the retained lists entry by entry.
+A torsion-free extension passes both earlier label tests but fails this index requirement at every outside label.
+The conditions give no exclusion when the relevant quotients and character spaces are all trivial.
 
 [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) tests the entire upper spectral interval for sufficiently large \(\ell\).
 A predecessor forces a projection of trace \(15/2\) in the matrix algebra over the reduced group algebra.

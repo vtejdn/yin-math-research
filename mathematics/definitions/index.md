@@ -240,6 +240,7 @@ The [finite row annihilator](../claims/Yin_C_A2887_v1.md#the-predecessor-and-a-t
 In a [tree of placements](../claims/Yin_C_A2888_v1.md#the-placements), a position is one of the three marked direct factors \(P_0\) in a vertex group \(P_0^3\).
 The [three free pairs](../claims/Yin_C_A2889_v1.md#quotients-of-the-group-generated-by-the-three-inputs) are the images of the generators \(u,v\) in the further free direct factor of the negative input.
 For [matched characters](../claims/Yin_C_A2892_v1.md#restrictions-from-the-two-sides) on \(EgE\), the left and right additive characters on \(E\) agree on \(E\cap gEg^{-1}\) after conjugating the argument of the right one by \(g^{-1}\).
+A [shear quotient](../claims/Yin_C_A2893_v1.md#quotients-retaining-the-shear) retains a nonempty selection of the three shear lists, identifies the selected lists entry by entry and kills every other input generator.
 The [real reduced algebra](../claims/Yin_C_A2890_v1.md#reduction-in-odd-sizes) is the operator norm closure of the real group ring in the regular representation.
 
 ### Intertwiners and choices of modules
