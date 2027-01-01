@@ -201,8 +201,15 @@ By \eqref{eq:rank-one-pullback}, we have $e_1^*\Theta^\#(f)e_1=f(x)$, and thus
  =\begin{pmatrix}f(x)\\ e_2^*\Theta^\#(f)e_1\end{pmatrix}.
 \]
 Hence $\|\Theta^\#(f)e_1\|_2^2=|f(x)|^2+|e_2^*\Theta^\#(f)e_1|^2$.
-Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields \eqref{eq:envelope-splitting}.
-Since this index set contains $\Theta_x$ and is non-empty, \eqref{eq:envelope-splitting} immediately gives $|f(x)|^2\le\cQ_{\cG}(f)(x)$, while $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
+Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields
+\begin{align*}
+ \cQ_{\cG}(f)(x)
+ &=\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2\\
+ &=\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\Bigl(|f(x)|^2+\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2\Bigr)\\
+ &=|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2,
+\end{align*}
+which proves \eqref{eq:envelope-splitting}.
+Since the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, \eqref{eq:envelope-splitting} immediately gives $|f(x)|^2\le\cQ_{\cG}(f)(x)$, while $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
 
 (iii) Let $f,g\in\Aff(K)$, $\lambda\in\C$, and $x\in K$.
 For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, we have $\|\Theta^\#(\lambda f)e_1\|_2^2=|\lambda|^2\|\Theta^\#(f)e_1\|_2^2$ and
