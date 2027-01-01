@@ -980,6 +980,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ET26 unaudited discovery overview](ET26/readme.md#unaudited-discovery-overview) | Hierarchies of groups and contractibility of acyclic complexes of projective modules. |
 | [JMBMdlS18 unaudited discovery overview](JMBMdlS18/readme.md#unaudited-discovery-overview) | Extensive amenability, finite subsets, configurations and the inverted orbit in the switch-walk-switch comparison. |
 | [FL19 unaudited discovery overview](FL19/readme.md#unaudited-discovery-overview) | Twisted Euler characteristic and the Thurston norm, local indicability and augmentation on finite free modules. |
+| [Sew16 unaudited discovery overview](Sew16/readme.md#unaudited-discovery-overview) | Weak containment of joinings and an upper bound for Rokhlin entropy using a randomized past. |
+| [Sew19 unaudited discovery overview](Sew19/readme.md#unaudited-discovery-overview) | Bernoulli shifts, the supremum of finite Rokhlin entropies, and the role of large finite subgroups. |
+| [Bur26b unaudited discovery overview](Bur26b/readme.md#unaudited-discovery-overview) | Algebraic splitting, finite lamp subgroups, and finitary conjugacies of Bernoulli shifts. |
 | [Cor16 unaudited discovery overview](Cor16/readme.md#unaudited-discovery-overview) | Commensurating actions, median graphs, property FW and cardinal definite functions on cyclic groups. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Pey08/Yin_U001](Pey08/Yin_U001.md#pey08-u001) | Finite propagation and the continuous spectrum correction on p. 3 of the author manuscript. |

@@ -183,6 +183,9 @@ For the [three affine labels](../claims/Yin_C_A2849_v1.md#finite-matrices), inte
 The [ordinary substitutions](../claims/Yin_C_A2854_v1.md#statement) allow any three complex matrices of a common size, with no group relations imposed.
 The [nine terms](../claims/Yin_C_A2856_v1.md#statement) keep the regular trace on the dyadic affine group and vary the tracial law of the free generators.
 The [cyclic comparison](../claims/Yin_C_A2857_v1.md#the-cyclic-test) uses the full logarithm including zero.
+The [rounded Gaussian tests](../claims/Yin_C_A2858_v1.md#finite-observations) average conditional entropies over the order after conditioning on the earlier sites for that order.
+A [finite-window decoder](../claims/Yin_C_A2859_v1.md#statement) reads a fixed finite set of translated messages and recovers the input on every configuration of the stated support.
+The [relative supremum](../claims/Yin_C_A2863_v1.md#statement) uses outer Rokhlin entropies of finite partitions on ergodic extensions of the given action.
 
 ### Approximate groups and the trace norm
 

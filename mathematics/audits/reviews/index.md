@@ -2823,6 +2823,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2844](Yin_R_A2844_v1.md) | Independent review of short trace prescriptions and analytic tests in C2855 | [v1](Yin_R_A2844_v1.md) |
 | [Yin_R_A2845](Yin_R_A2845_v1.md) | Independent review of the fixed nine terms and nearby faithful traces in C2856 | [v1](Yin_R_A2845_v1.md) |
 | [Yin_R_A2846](Yin_R_A2846_v1.md) | Independent review of factor traces, prescribed subgroups and the cyclic lower bound in C2857 | [v1](Yin_R_A2846_v1.md) |
+| [Yin_R_A2847](Yin_R_A2847_v1.md) | Independent review of the rounded Gaussian entropy criterion in C2858 | [v1](Yin_R_A2847_v1.md) |
+| [Yin_R_A2848](Yin_R_A2848_v1.md) | Independent review of the finite random-past code and local decoder in C2859 | [v1](Yin_R_A2848_v1.md) |
+| [Yin_R_A2849](Yin_R_A2849_v1.md) | Independent review of entropy savings from a negative logarithm in C2860 | [v1](Yin_R_A2849_v1.md) |
+| [Yin_R_A2850](Yin_R_A2850_v1.md) | Independent review of generating observations for exact rational realizations in C2861 | [v1](Yin_R_A2850_v1.md) |
+| [Yin_R_A2851](Yin_R_A2851_v1.md) | Independent review of coding over an orbit relation in C2862 | [v1](Yin_R_A2851_v1.md) |
+| [Yin_R_A2852](Yin_R_A2852_v1.md) | Independent review of the minimum formula for relative Bernoulli entropy in C2863 | [v1](Yin_R_A2852_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

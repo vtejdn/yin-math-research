@@ -686,6 +686,27 @@ In [C2857](../claims/Yin_C_A2857_v1.md#statement) the generated algebra can be a
 The nine terms are then fixed for all ball radii.
 The regular law on one specific cyclic subgroup suffices to prevent divergence, and the full logarithm is nonnegative in every torsion-free regular image where \(x\) survives.
 
+### Entropy tests for the two lower bounds
+
+[C2858](../claims/Yin_C_A2858_v1.md#finite-observations) gives the same infima using clipped observations of a rounded Gaussian field and finitely many earlier sites in an independent random order.
+At precision \(a\), the estimate uses \(J_{1/a}^\circ(B)\), the half trace logarithm of \(B^*B+I/a\) on the complement of the kernel.
+The correction includes \(\tfrac12\dim\ker B\cdot\log a\), with summed traces.
+The error after taking the infimum over finite pasts is at most \(3n/a\) for size \(n\), uniformly in the group.
+Kernel dimension can itself be recovered by a leading limit, which still requires the order of the limits specified there.
+
+[C2859](../claims/Yin_C_A2859_v1.md#statement) gives a finite-window code with a finite-window decoder at expected conditional entropy cost up to arbitrary positive error.
+On a countably infinite group a single negative logarithm of an integral matrix, including a singular one, yields a finite Bernoulli code of strictly smaller one-site entropy by [C2860](../claims/Yin_C_A2860_v1.md#statement).
+A bounded residual cost suffices because powers preserve the kernel.
+A divergent logarithm gives unbounded savings for the same matrix at increasing input scales.
+The encoded field need not be independent.
+
+The [one-sided Schur test](../claims/Yin_C_A2861_v1.md#statement) controls generating observations by the product of the absolute row sums of the pivot.
+A finite entropy bound alone is possible even in a two-generator finitely presented torsion-free overgroup with only trivial sofic images.
+For a [free probability preserving action](../claims/Yin_C_A2862_v1.md#statement), a negative measured determinant logarithm gives a strict entropy drop over that action.
+On an ergodic background, [C2863](../claims/Yin_C_A2863_v1.md#statement) gives the relative minimum formula for every finite Bernoulli alphabet.
+For a Bernoulli background the strict saving can also be realized without a given environment.
+These implications do not decide whether the savings at one fixed integral matrix can be unbounded on a torsion-free group.
+
 ## Subgroup expectations and Fourier coefficients
 
 For a locally indicable quotient and a subgroup containing its kernel, [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) computes the support of an expected range projection by a finite join.
