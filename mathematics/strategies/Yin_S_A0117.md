@@ -82,8 +82,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
    For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.
-   Test whether truncating by the sum of all step lengths forces more loss than a primitive can have on the resulting components.
-   Keep the dyadic case separate when the completed idempotent has nonintegral coefficients.
+   [C2900](../claims/Yin_C_A2900_v1.md#decision-reviewed-total-length) forces loss of order at least \(n\log n\) in every sufficiently large even dimension, without coefficient integrality even at two.
+   A finite action separating the short movements on every component would have to pay this valuation on at least one component.
+   Decide whether this cost can be avoided by controlling the stabilizers of individual simplices or whether the dyadic trace can be constrained before passage to paths.
+   Keep the existence of the separating actions as a separate hypothesis.
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).
 

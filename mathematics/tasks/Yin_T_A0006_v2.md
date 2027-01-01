@@ -959,6 +959,11 @@ This loss is unbounded at fixed precision for odd \(p\).
 Separate cyclic examples also require growing denominators at two.
 Neither rational vanishing nor the real norm estimates in that test exclude the string.
 
+[C2900](../claims/Yin_C_A2900_v1.md#decision-reviewed-total-length) uses the sum of all step lengths and needs only exponential decay of the coefficients together with a nonzero class sum.
+It forces a loss of at least a constant times \(n\log n\) in every sufficiently large even dimension \(n\), including at two without integrality.
+On at least one component, the cardinality of every [finite action that separates the prescribed moves](../claims/Yin_C_A2900_v1.md#a-complex-of-short-total-length) must have at least this much valuation.
+If the centralizer modulo the chosen cyclic group is locally finite, the preimage of that component stabilizer must contain a root of the chosen element of degree at least \(p^{c_0 n\log n}\) for some \(c_0>0\).
+
 ## A real square root in the recurrence for positive Gram matrices
 
 For the specific last link in [C2532 v2](../claims/Yin_C_A2532_v2.md#statement), even one real predecessor in a torsion-free overgroup would yield failure of both lower bounds.
