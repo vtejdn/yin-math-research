@@ -950,6 +950,13 @@ For example one may identify the diagonal subgroup across all three positions, e
 Varying one side of an edge separates the vertex equations, and two positions outside the edge group suffice to recover finite rows.
 This leaves open the case of two whole positions in an edge group, general relations among the image groups and different markings of the same image.
 
+[C2889](../claims/Yin_C_A2889_v1.md#decision-reviewed-orbit-tests) uses the pairs of free generators in the input for arbitrary placements.
+A component of the predecessor on a double coset must mix the two blocks after augmentation.
+Some label in that component gives a finite orbit under all three pairs in one quotient.
+In a larger quotient that retains the tensor groups, one pair at that same label must also pass a random walk test.
+If its orbit there is infinite, the support of the component must have size at least a constant times \(\sqrt\ell\), where \(\ell\) is the power in the input.
+An example with singleton orbits still has no predecessor.
+
 ## Integral comparisons without a support bound
 
 For a fixed \(A\in M_k(\mathbb ZH)\) take an integer \(c\ge\max(1,\|A\|_{\ell^1})\).

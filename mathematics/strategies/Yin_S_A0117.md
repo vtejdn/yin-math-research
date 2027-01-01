@@ -60,6 +60,8 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2888](../claims/Yin_C_A2888_v1.md#decision-reviewed-amalgamated-rows) extends this exclusion to a tree of amalgams if each edge group contains at most one position at each end.
    Test whether the two row modules still have equal finite coinvariant dimensions when two complete positions lie in a common subgroup.
    With only one position left, a single difference equation on an edge can leave a nonfinite coefficient.
+   [C2889](../claims/Yin_C_A2889_v1.md#decision-reviewed-orbit-tests) gives index and return conditions on the same support label for all placements.
+   Test whether the full intertwining equation can hold on such a double coset, since even simultaneous singleton orbits are insufficient.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).
