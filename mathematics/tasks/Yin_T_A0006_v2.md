@@ -1286,6 +1286,10 @@ Under this condition on the support group for the two order inequalities, the sm
 [C2943](../claims/Yin_C_A2943_v1.md#decision-reviewed-quotient-normalization) extends the test to a torsion-free quotient by an invariant normal subgroup, with finite support of \(AA^*\) required only in that quotient.
 The scaled Gram identity is impossible if a finite sum of translates of the identity coset coefficient, including that coefficient, is uniformly comparable with all its positive translates.
 A finite orbit of the coefficient suffices, even without a bounded inverse.
+[C2944](../claims/Yin_C_A2944_v1.md#decision-reviewed-integrable-coefficient) instead uses integrability of the negative logarithm of an average of such translates under its subgroup assumption (2).
+That subgroup assumption holds for any central kernel of the quotient map.
+In particular, for a torsion-free group and \(AA^*\) of finite support, one may take any invariant normal subgroup of elements with finite conjugacy class, provided the quotient is torsion-free and passes the point test on the indicated intersection.
+This applies regardless of the orbits of those elements under the two automorphisms.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
