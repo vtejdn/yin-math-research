@@ -706,6 +706,7 @@ The [finite orbit category](../audits/literature/BLR08/Yin_U001.md#finite-orbit-
 
 [C2909](../claims/Yin_C_A2909_v1.md#classes-and-conjugation) fixes the unit, conjugation, complexification and realification on projective module classes.
 The [integral exact sequence](../claims/Yin_C_A2909_v1.md#the-exact-sequence) specifies the degrees and the generator of \(KO_1(\mathbb R)\) used in the test.
+[C2910](../claims/Yin_C_A2910_v1.md#algebras-and-actions) specifies the reduced crossed product of a free product by a group permuting its factors, with conjugation and compatible characters.
 
 ### Sections in the crossed product and the projective trace lattice
 

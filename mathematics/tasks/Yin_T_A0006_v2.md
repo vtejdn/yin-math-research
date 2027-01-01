@@ -1044,6 +1044,9 @@ The enlargement preserves torsion-freeness.
 Both tests are necessary on the indicated countable images.
 For the existence of the skew-adjoint gap over the torsion-free class, the complex equation already suffices by passing to the direct square and then adjoining a free cyclic factor.
 This does not construct an exact predecessor.
+For free factors with compatible real characters [C2910](../claims/Yin_C_A2910_v1.md#decision-reviewed-permuted-factors) shows that neither unit equation can be gained by adjoining the factors with an action permuting them.
+Under the hypotheses of [C394 v1](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), the small projection entries with free cyclic generators suffice for a scalar projection of trace \(1/2\), yet every such projection \(\pi\) in this algebra has \(\|\pi+\bar\pi-1\|=1\).
+This concerns the specified entry algebra and leaves the full original group open.
 
 ## Integral comparisons without a support bound
 
