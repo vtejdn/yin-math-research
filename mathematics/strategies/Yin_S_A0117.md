@@ -69,7 +69,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2978](../claims/Yin_C_A2978_v1.md#decision-reviewed-acting-count) counts distinct elements of the acting group with small mean on the same projection.
    [C2979](../claims/Yin_C_A2979_v1.md#decision-reviewed-actual-action) requires positive entropy and a large fourth moment at an actual ratio if the selected ratios have finite stabilizers in that group.
    The moving-coordinate exclusion includes arbitrary groups of lamps with a length tending to zero off finite sets and an extra group acting by commuting automorphisms.
-   Test whether an infinite stabilizer can similarly be handled by counting distinct images of each selected ratio, allowing different stabilizers for different ratios.
+   [C2980 v2](../claims/Yin_C_A2980_v2.md#decision-reviewed-coset-count) counts fractions of representatives of each right coset when the stabilizers of subsets of ratios have equal relative indices with each conjugate whenever either index is finite.
+   [C2981 v2](../claims/Yin_C_A2981_v2.md#decision-reviewed-inverse-mass) needs just one sufficiently high power bound on the singular mass to exclude square product factors.
+   For rectangular factors both results account for the loss due to distinct initial projections.
+   [C2982](../claims/Yin_C_A2982_v1.md#decision-reviewed-permutations) verifies the power bound for permutation actions with a finite set of sites determining each relevant function up to finitely many choices.
+   Test whether one inverse word can remove all sites whose stabilizers fail the index condition when the additional action permutes sites.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

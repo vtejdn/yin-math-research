@@ -2946,6 +2946,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2968](Yin_R_A2968_v1.md) | Selected right cosets in the scaled Gram identity | [v1](Yin_R_A2968_v1.md) |
 | [Yin_R_A2969](Yin_R_A2969_v1.md) | Counting acting elements and the entropy of stopped walks | [v1](Yin_R_A2969_v1.md) |
 | [Yin_R_A2970](Yin_R_A2970_v1.md) | Independent review of the obstruction for general actions in C2979 v1 | [v1](Yin_R_A2970_v1.md) |
+| [Yin_R_A2971](Yin_R_A2971_v1.md) | Independent review of the spectral bound and the factor widths in C2980 v1 | [v1](Yin_R_A2971_v1.md) |
+| [Yin_R_A2972](Yin_R_A2972_v1.md) | Independent review of the inverse bound and its product application in C2981 v1 | [v1](Yin_R_A2972_v1.md) |
+| [Yin_R_A2973](Yin_R_A2973_v1.md) | Independent review of orbit averages on a permutation set in C2982 | [v1](Yin_R_A2973_v1.md) |
+| [Yin_R_A2974](Yin_R_A2974_v1.md) | Independent review of the coset count and rectangular loss in C2980 v2 | [v1](Yin_R_A2974_v1.md) |
+| [Yin_R_A2975](Yin_R_A2975_v1.md) | Independent review of the inverse estimate with the polar factors in C2981 v2 | [v1](Yin_R_A2975_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

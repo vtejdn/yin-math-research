@@ -1439,6 +1439,16 @@ If this number times the trace of the projection stays bounded, the number is of
 [C2979](../claims/Yin_C_A2979_v1.md#decision-reviewed-actual-action) obtains this condition from finite stabilizers just at the selected ratios.
 This also requires a large fourth moment on a single orbit, with no period assumptions on the automorphisms.
 It excludes the scaled Gram identity for left shifts on functions decaying off finite sets, even with an additional group of commuting actions.
+
+[C2980 v2](../claims/Yin_C_A2980_v2.md#decision-reviewed-coset-count) permits infinite stabilizers.
+For each stabilizer fixing a subset of ratios pointwise, compare it with a conjugate.
+If their intersection has finite index in the first, the test requires equal indices in both.
+[C2981 v2](../claims/Yin_C_A2981_v2.md#decision-reviewed-inverse-mass) then bounds the spectral tail of the normalized Gram matrix in terms of the singular mass of averages on one orbit.
+For square product factors the scaled identity requires a polynomial lower bound on that mass at every sufficiently large cardinality.
+For rectangular factors one must subtract the actual logarithmic loss of the product of their polar partial isometries from the logarithm of the scale.
+That correction can account for the entire scale already on the trivial group.
+[C2982](../claims/Yin_C_A2982_v1.md#decision-reviewed-permutations) gives all positive logarithmic moments after normalization for permutations of sites satisfying the index test when finitely many sites determine each relevant function up to finitely many choices.
+In this setting the scaled identity for square factors is impossible.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

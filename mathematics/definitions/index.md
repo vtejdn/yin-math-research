@@ -270,6 +270,10 @@ The [subgroup in C2975](../claims/Yin_C_A2975_v1.md#cosets-of-the-finite-orbit-s
 The [selection in C2977](../claims/Yin_C_A2977_v1.md#selecting-positions) compares the orbit averages from a subset of right cosets and from the full list.
 [C2978](../claims/Yin_C_A2978_v1.md#the-set-of-acting-elements) counts distinct elements giving small trace against a common spectral projection.
 [C2979](../claims/Yin_C_A2979_v1.md#testing-the-actual-action) applies this count after restricting to selected ratios.
+[C2980 v2](../claims/Yin_C_A2980_v2.md#two-tests-on-the-ratios) compares the two indices of the intersection of a pointwise stabilizer of ratios with its conjugate.
+For [rectangular factors](../claims/Yin_C_A2980_v2.md#an-exact-identity-and-the-widths-of-its-factors), the loss is the normalized negative logarithmic integral of the product of their polar partial isometries, charging a kernel infinite cost.
+[C2981 v2](../claims/Yin_C_A2981_v2.md#bound-in-terms-of-the-size-of-a-set-of-images) counts the largest set of distinct images on one orbit with prescribed singular mass, with a minimum count of one.
+For [C2982](../claims/Yin_C_A2982_v1.md#singular-mass-on-one-orbit) the pointwise stabilizer of the chosen finite set of sites must have finite orbit on the function.
 
 ### Twists and the two reductions
 
