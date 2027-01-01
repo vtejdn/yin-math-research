@@ -100,6 +100,8 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    [C2917](../claims/Yin_C_A2917_v1.md#decision-reviewed-projected-powers) gives a logarithmic bound for torsion-free groups up to a computable excess over geometric mean diameter four, using linear growth of projected supports through a computable time.
    In [C2918](../claims/Yin_C_A2918_v1.md#decision-reviewed-cycle-costs) the rational changes in the cyclic restriction cancel the leading prime loss.
    For the remaining concentration near \(\lambda^D=z\) test which mixed moments beyond analytic traces, ranks and the two marginal laws are necessary, and whether such moments are forced by the full finite array.
+   [C2920](../claims/Yin_C_A2920_v1.md#decision-reviewed-boundary-weights) controls the closed disk case after removing exact zeros and detects divergence if the kernel dimensions stop growing below the Brown atom.
+   For a general input test whether such a mismatch can be preserved on passing from a bounded scalar in the regular closure to an integral matrix.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.

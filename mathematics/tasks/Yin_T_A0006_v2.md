@@ -985,6 +985,14 @@ This gives zero for \(D>k\) if the first marginal lies in the closed unit disk.
 On injective examples the normalized concentration integral in C2918 (4) detects unbounded loss exactly.
 A sparse relation among the two phases near the singularity with first exponents in \((-D/2,D/2)\) and \(O(D/\log(2D))\) terms bounds this integral uniformly for fixed \(k\).
 
+Under the closed disk hypothesis [C2920](../claims/Yin_C_A2920_v1.md#decision-reviewed-boundary-weights) identifies all boundary atoms in the conditional laws.
+They lie on finitely many primitive relations \(\lambda^r=\xi z^a\) with \(\xi\) a root of unity and have integer multiplicities on each root when the quotient by the central subgroup is torsion-free.
+After removing the exact zeros of \(\lambda^D-z\), the mass within distance \(x\) is at most \(C(k)x\) on torsion-free groups.
+This is a Brown measure estimate.
+For \(X=B^D-cI_k\) let \(m\) be its Brown mass at zero.
+If the kernel of \(X^j\) has dimension \(m\), every subsequent power has nonnegative omitted logarithm.
+If two successive powers have equal kernel dimension below \(m\), the second and all later powers have omitted logarithm \(-\infty\).
+
 ## A stationary quadratic law
 
 For the proposed symmetric law \(X^2\sim1-(1-X)^2/8\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) would exclude a selfadjoint matrix over the complex group ring of any group if infinitely many primes obstructed the moment equations.
