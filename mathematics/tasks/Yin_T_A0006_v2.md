@@ -1136,7 +1136,10 @@ For every odd prime, [C2937](../claims/Yin_C_A2937_v1.md#decision-reviewed-two-d
 On the closed unit disk, \(D\) is transcendental over the corresponding field at every prime except possibly two and seven.
 At the good primes a group realization would give only the open disk condition.
 For analytic changes fixing zero at the complex place and the thirteen primes in [C2936](../claims/Yin_C_A2936_v1.md#decision-reviewed-analytic-changes), algebraicity of the pullbacks over the meromorphic fields on the open disks forces the product of the absolute derivatives at zero below \(15/140\).
-This leaves open the use of a formal change of variable that fails to converge on some of these disks.
+For a formal change \(Z\), [C2940](../claims/Yin_C_A2940_v1.md#decision-reviewed-formal-recovery) recovers convergence and the same bounds on \(Z\) at those primes if a nonconstant rational function of \(Z\) is meromorphic and either \(F(Z)-1\) or \(-\log D(Z)\) is analytic there, with \(F(z)=\sum_{n\ge0}(\mathbb E X^{2n})z^n\).
+The second condition holds for an integral expansion of any nonzero power of \(D(Z)\).
+For \(Z=c\chi\) with \(c\in\mathbb Q^\times\), \(\chi\in t+t^2\mathbb Q[[t]]\), a nonzero integer \(k\) and a simultaneous integral expansion of a nonconstant rational function of \(\chi\) and either \(k F(c\chi)\) or \(D(c\chi)^k\), this excludes the large complex derivative in [CDT25, Theorem 2.0.1](../literature/pdf/CDT25--author.pdf#page=9) if the part of \(|k|\) away from these primes is at most \(3\cdot5513062036097587007546911/35\).
+In particular this excludes direct use with \(k=1\), without an assumption of convergence of \(\chi\).
 
 ## A trace in a completed group ring
 

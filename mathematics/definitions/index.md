@@ -12,6 +12,7 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 The [Gauss norm at a radius](../claims/Yin_C_A2936_v1.md#coefficient-norms-under-substitution) is used for multiplication and analytic composition in C2936.
 The [two disk conventions](../claims/Yin_C_A2937_v1.md#two-disks) distinguish the analytic rings and their fraction fields in the open and closed cases, with the comparison to restricted series in [Ber21b](../audits/literature/Ber21b/readme.md#yin).
 C2937 uses these fields in the tests for algebraic continuation and in the finite extension under substitution.
+[C2940](../claims/Yin_C_A2940_v1.md#a-local-inverse-using-two-functions) uses the same disk fields over \(\mathbb Q_p\) and [weighted norms on bidisks](../claims/Yin_C_A2940_v1.md#a-polynomial-common-to-the-two-fiber-equations) to recover a formal change of variable.
 
 ### Heights of stationary arrays and mass of small intervals
 

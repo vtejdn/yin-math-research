@@ -66,7 +66,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    I tested instead the formal and complex changes in [CDT25, Theorem 2.0.1](../literature/pdf/CDT25--author.pdf#page=9) and the separate local maps in [CDT25b, pp. 5–6](../literature/pdf/CDT25b.pdf#page=5).
    [C2936](../claims/Yin_C_A2936_v1.md#decision-reviewed-analytic-changes) rules out the direct comparison for a formal change converging on all thirteen indicated open disks.
    [C2937](../claims/Yin_C_A2937_v1.md#decision-reviewed-two-disks) limits the remaining analytic maps but distinguishes convergence on the open disk from algebraic continuation on the closed disk.
-   Set aside the direct comparison unless a restriction on the formal change at a bad prime can be proved.
+   [C2940](../claims/Yin_C_A2940_v1.md#decision-reviewed-formal-recovery) recovers the formal change from the rational auxiliary function and the indicated analytic series at every one of these primes.
+   This rules out the direct comparison for \(F,D\) even without the convergence hypothesis, and covers the stated range of multiples or powers.
+   Set aside this application unless a different arithmetic input can turn integrality away from finitely many primes into a contradiction without requiring these simultaneous expansions.
    The extra row of C2894 still tests the moment obstruction without a convergence assumption.
    Pause further finite scans in the absence of a structural argument.
    For the one-sided pairs, test non-locally-indicable two-product realizations of `C2173` satisfying the \(2^m\)-coset doubling condition of [C2313](../claims/Yin_C_A2313_v1.md#decision-reviewed-doubled-cuts).
