@@ -151,6 +151,7 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 [Relative logarithmic costs](../claims/Yin_C_A2779_v1.md#statement) use the hyperbolic cosine of logarithmic singular values.
 [The signed subgroup comparison](../claims/Yin_C_A2780_v1.md#conditional-expectation) adds the kernel projection to each form separately.
 [Clipped costs](../claims/Yin_C_A2781_v1.md#truncated-costs) use one normalization at all heights.
+[Joint column logarithms](../claims/Yin_C_A2915_v1.md#a-finite-supremum-for-joint-columns) measure the increment from adjoining more columns after one common cutoff.
 For [approximation on subgroups](../claims/Yin_C_A2785_v1.md#trials-and-conventions), the trial space is closed in measure.
 In [binary lists](../claims/Yin_C_A2789_v2.md#setup-and-initial-positions), the mass of a prefix includes the full target weight of each distinct coset representative it contains.
 The [kernel on the base](../claims/Yin_C_A2791_v1.md#a-single-output-with-a-shared-input) uses both the target and the shared input as unknowns.

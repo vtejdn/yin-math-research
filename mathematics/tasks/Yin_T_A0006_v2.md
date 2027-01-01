@@ -1104,6 +1104,12 @@ Here the coset parts are translated into the subgroup before stacking.
 For conjugation by generators with a spectral gap off the invariant vectors, the subgroup of finite conjugacy classes gives a nonnegative first term.
 The comparison works even when the kernel is nonzero.
 [C2781](../claims/Yin_C_A2781_v1.md#minimal-failures) gives a separate test on every column of the generalized inverse in a minimal failure, at every finite logarithmic height.
+[C2915](../claims/Yin_C_A2915_v1.md#decision-reviewed-joint-translations) gives detection without the conjugation gap or an integral rank hypothesis.
+For each fixed marking, the truncated positive logarithm of any inverse column is comparable, after adding one, to the largest such cost of its commutators with the generators and their inverses.
+The comparison with the full inverse then holds for every column at a minimal failure.
+For the full inverse the equivalent test uses \(P^{1/2}sP^{-1/2}\) in the notation here.
+Over arbitrary varying groups one can take the supremum over all group elements \(s\) with constants depending only on size and coefficient sum.
+The underlying joint estimate needs only a bounded number of translations, chosen separately at each input and cutoff in this last case.
 Controlling the generator costs or exhibiting a divergent integral input on a torsion-free group remains open.
 
 For two subgroups with locally indicable subgroups of bounded index, [C2785](../claims/Yin_C_A2785_v1.md#the-same-cutoff-for-the-column-and-the-error) measures the part of an inverse column left after approximation on the subgroups, with integral multipliers of bounded format.
