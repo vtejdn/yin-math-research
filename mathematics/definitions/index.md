@@ -218,6 +218,8 @@ The [clearing exponent](../claims/Yin_C_A2886_v1.md#statement) is the least nonn
 The [relative index in C2951](../claims/Yin_C_A2951_v1.md#two-ordinary-lattices) is the index of the second lattice in the sum of the two, allowing infinity.
 The [relative Gram volume](../claims/Yin_C_A2951_v1.md#comparing-the-volumes) subtracts the first half log determinant per column from that of the sum.
 The [tests in C2952](../claims/Yin_C_A2952_v1.md#testing-individual-columns) compare two such volumes with the same total weight while measuring paired angles on each array.
+For [a list of lattice images](../claims/Yin_C_A2959_v1.md#commuting-lists), the relative index uses the sum of all the images, including the original lattice.
+The [normalized width in C2960](../claims/Yin_C_A2960_v1.md#lattices-on-the-full-product) is the expected support function on independent signed coordinates divided by the number of factors.
 
 ### Approximate groups and the trace norm
 

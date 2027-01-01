@@ -2924,6 +2924,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2946](Yin_R_A2946_v1.md) | Uniform lower bounds for pairs of translates in C2956 | [v1](Yin_R_A2946_v1.md) |
 | [Yin_R_A2947](Yin_R_A2947_v1.md) | Independent review of the two cubic templates in C2957 | [v1](Yin_R_A2947_v1.md) |
 | [Yin_R_A2948](Yin_R_A2948_v1.md) | Independent review of the simultaneous logarithmic lists in C2958 | [v1](Yin_R_A2948_v1.md) |
+| [Yin_R_A2949](Yin_R_A2949_v1.md) | Independent review of the minimum index of a sum of lattice images | [v1](Yin_R_A2949_v1.md) |
+| [Yin_R_A2950](Yin_R_A2950_v1.md) | Independent review of the width bounds for tensor products in C2960 v1 | [v1](Yin_R_A2950_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -232,6 +232,16 @@ They recover all joint moments and all finite sums of Gram matrices in log volum
 For every nonzero input a finite set of relative volumes already prevents adding vanishing mean squared sines for paired individual columns.
 The obstruction is uniform over the precisions when the log volume of the mean stays bounded below.
 
+[C2959](../claims/Yin_C_A2959_v1.md#decision-reviewed-minimum-index) computes the least index of a full lattice in the sum of its images under commuting orthogonals \(M_i\) including the identity.
+It is the least common denominator of the coefficients of \(\det(\sum_i z_i M_i)\), with infinite value for a nonrational polynomial.
+For several lists with a common rational form, a mixed trace condition tests when a single lattice attains all those denominators, even without commutativity.
+The separate minima for two reflections can be one while the product of indices on any common lattice is arbitrarily large.
+
+[C2960](../claims/Yin_C_A2960_v1.md#decision-reviewed-tensor-width) applies this minimum to binary choices of matrix products across tensor factors.
+The index per dimension and factor controls a normalized Rademacher width of the multiplication error ranks times the logarithm of the inverse metric error.
+For identical orthogonals the optimal leading coefficient is two if any allowed path has odd weight and one if all weights are even.
+Both coefficients are attained to leading order by plane rotations.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
