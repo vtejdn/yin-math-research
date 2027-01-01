@@ -69,6 +69,24 @@ Individual determinant class on the finitely presented torsion-free universal gr
 Neither implication decides the torsion-free questions when the corresponding integrality assertion holds.
 The Task remains active.
 
+## A Brown radius criterion for both levels
+
+For \(B\) of size \(k\) and coefficient sum at most \(b\), [C2922](../claims/Yin_C_A2922_v1.md#decision-reviewed-radius-thresholds) uses integral matrices \(T_m\) of size \(k^2+1\) on \(G\wr\mathbb Z\).
+For \(B\ne0\) and integers \(m\ge b^4+b^2\) it proves
+\[
+  \operatorname{supp}\mu_{T_m}\subseteq\{|z|\le m\}
+  \quad\Longleftrightarrow\quad
+  m\ge \exp\big(\mathrm t\log(I+B^*B)-2\mathcal P_G(B)\big).
+\]
+Here \(\mu_{T_m}\) is the Brown measure.
+Every positive power trace agrees with that of a positive matrix bounded by \(mI\), even in the case of excess radius.
+In a second integral family only one integer coefficient changes, and the test is eventual exclusion of the open segment \((-1,0)\) from the Brown support.
+Both equivalences hold with kernels and preserve torsion-freeness.
+The individual problem asks for some allowed threshold for each input.
+The uniform problem requires a common one at fixed \(k,b\), with explicit bounds transferable in both directions.
+A scalar in the regular closure has Brown probability concentrated at zero exactly at individual divergence.
+It remains to establish eventual containment or exhibit failure for the integral tests on torsion-free groups.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

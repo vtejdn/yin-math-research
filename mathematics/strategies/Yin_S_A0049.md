@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary positive lower-bound route I for Priority-1 torsion-free `A0006`. Following L178, coordinate with Yin_S_A0110 on resolvents, Yin_S_A0117 on scaled commutation and Yin_S_A0003 on minimal failure. Test whether the group-ring equations of dyadic orthogonal matrices control the logarithmic volume loss in finite arrays. Keep real prediction at increasing precision and the coefficient-three and four-entry cases as separate tests. |
+| priority | Primary positive lower-bound route I for Priority-1 torsion-free `A0006`. Following L178, coordinate with Yin_S_A0110 on resolvents, Yin_S_A0117 on scaled commutation and Yin_S_A0003 on minimal failure. Prioritize the Brown radius test in C2922, which handles both original quantifiers. By C2919, a uniform additive error in the simultaneous approximation of three volumes already requires the desired bound. Keep real prediction at increasing precision and the coefficient-three and four-entry cases as separate tests. |
 
 ## Feedback and lineage
 
@@ -35,7 +35,8 @@ author: Yin
 <a id="current-question-and-mechanism"></a>
 ## Breakthrough Target and Mechanism
 
-This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P_G$ on arbitrary torsion-free discrete groups $G$ (requiring no finite-quotient, amenability, or class-$\mathcal X$ approximation) through three group-intrinsic positive mechanisms synthesized in [L178](../ledger/Yin_L_A0178_v1.md#capacity-identity-determinant-mahler-measure-and-discrete-rounded-entropy-compressions):
+This route studies the omitted-zero Fuglede–Kadison logarithm \(\mathcal P_G\) on arbitrary torsion-free discrete groups \(G\), without requiring finite-quotient, amenable or class-\(\mathcal X\) approximation.
+The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#capacity-identity-determinant-mahler-measure-and-discrete-rounded-entropy-compressions).
 
 1. **Right-invariant random-order rounded-Gaussian conditional Shannon entropy and Bernoulli coding (`C1414`, `C1646`, `C2102`, `C2858`–`C2863`).**
    Under right-invariant uniform site priorities $U_x\in(0,1)$, [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses $-\mathrm t\log(X^*X)$ on injective contractions as $\sum_{i=1}^n\mathbb E[-\log d_{o_i}^2]$, while projections at trace distance $a$ from $\mathbb Z$ on torsion-free groups carry determinantal sample entropy at least $-a\log a+10^{-6}a$ ([C1646](../claims/Yin_C_A1646_v1.md#statement)) and stationary incidence-forest cutting bounds small cycle-space cutting losses ([C2102](../claims/Yin_C_A2102_v1.md#decision-reviewed-incidence-forest)).
@@ -52,6 +53,10 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    [C2590 (2)](../claims/Yin_C_A2590_v1.md#decision-reviewed-two-letters) preserves the infimum of each template on $V_0$.
    For [the four-entry bipartite tests](../claims/Yin_C_A2658_v1.md#reductions), $V_0$ alone suffices for uniformity and for individual finiteness on finitely presented groups.
    The unrestricted individual test there permits varying two-generator groups.
+4. **Detect the logarithm by the Brown support of an integral matrix.**
+   [C2922](../claims/Yin_C_A2922_v1.md#decision-reviewed-radius-thresholds) gives an integral matrix \(T_m\) over the wreath product by the integers for which eventual containment in the disk of radius \(m\) detects individual finiteness.
+   A common threshold detects uniform bounds, even allowing kernels.
+   All positive power traces agree with those of a positive matrix bounded by \(mI\), so use the singular values of powers or the shift degree in the resolvent.
 
 ## Central Obstruction and Key Open Points
 
@@ -103,7 +108,10 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    It attains the order \(s\log D/D\) in the sparse phase test with \(s+1\) terms in that larger class.
    Further work on concentration near \(\lambda^D=z\) requires a consequence of the full integral presentation beyond these data.
    [C2920](../claims/Yin_C_A2920_v1.md#decision-reviewed-boundary-weights) controls the closed disk case after removing exact zeros and detects divergence if the kernel dimensions stop growing below the Brown atom.
-   For a general input test whether such a mismatch can be preserved on passing from a bounded scalar in the regular closure to an integral matrix.
+   In C2922 the corresponding scalar in the regular closure can be replaced by an exact threshold on integral matrices.
+   Test whether growth in a fixed positive trace moment of powers is too strong for that threshold.
+   Then seek an estimate on the actual finite group-ring powers with the exponent allowed to tend to zero.
+   Separate a uniform estimate on these powers from one determined only by a fixed input.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.
@@ -112,7 +120,7 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    [C2905](../claims/Yin_C_A2905_v1.md#decision-reviewed-radius-nine) forces an additional relation through length eighteen, with many sites identified on the outer sphere if this is sharp.
    Resume this two-pair test only with a way to control the forced quotients.
    The reduction does not bound the number of inverse pairs at larger coefficient sums.
-   For the unrestricted questions prioritize the dependence estimate in part 1 and the simultaneous construction or obstruction in S0117.
+   For unrestricted inputs prioritize the power test in part 1, retaining the conditional dependence question and the simultaneous construction or obstruction in S0117.
    For larger supports start with the forced returns in lengths three to five and test their overlap with the prescribed triangles.
    For trinomial squares use the cross-scale constraints in [Yin_S_A0110](Yin_S_A0110.md#route).
    On [four-entry bipartite matrices](../claims/Yin_C_A2656_v1.md#statement), use simultaneous direction tests, signed returns and [Hankel measurements](../claims/Yin_C_A2087_v1.md#decision-reviewed-hankel-cost) subject to the group quantifiers above.
