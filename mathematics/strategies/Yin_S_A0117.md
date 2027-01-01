@@ -53,9 +53,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    It excludes the two shears on moving lamps despite the invariant translation group.
    [C2898](../claims/Yin_C_A2898_v1.md#decision-reviewed-abelian-cosets) requires simultaneous abelian cosets of rank at least two on one set of words for labels generating a group that is not virtually abelian.
    [C2941](../claims/Yin_C_A2941_v1.md#decision-reviewed-moving-classes) excludes the single-class case and forces disjoint iterates for both abelian classes in each triple.
-   Compare two lengths differing by a bounded amount on words with a common prefix.
-   Test whether the two averages can both approximate the small projection while the classes at the two lengths are disjoint.
-   The little-oh bound alone would not give determinant class.
+   [C2942](../claims/Yin_C_A2942_v1.md#decision-reviewed-two-lengths) compares the two lengths and excludes the scaled Gram identity whenever positive-density sets of words give comparable numbers of distinct images, pointwise in the forward invariant intersection.
+   This includes cyclic stabilizers and even stabilizers contained in finitely generated infinite-index subgroups.
+   The resulting \(o(1/t)\) bound alone does not give determinant class.
+   Test whether averaging the coefficients in a normal subgroup of finite orbits allows the same comparison on the remaining quotient, even when the average has no bounded inverse.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

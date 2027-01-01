@@ -1279,6 +1279,10 @@ At unbounded lengths a positive fraction of the same words must carry each selec
 In fact the two classes coming from the left and right differences in C2898 must both have infinite orbit under the full free group.
 Each finite \(\Lambda\)-orbit in these triples moves through pairwise disjoint sets under iteration, with both generators acting by the same shift of sets.
 After passing to a class of minimal rank in the indicated family, different classes in the sequence have representatives with pairwise trivial intersection.
+[C2942](../claims/Yin_C_A2942_v1.md#decision-reviewed-two-lengths) compares two word lengths with a bounded difference and rules out the scaled Gram identity even when these classes move.
+It is enough that for each fixed nonidentity element of the forward invariant intersection in C2942 (8), every fixed positive fraction of the \(2^n\) words gives at least a positive multiple of \(2^n\) distinct images, with constants allowed to depend on the element and fraction.
+This holds in particular if each such stabilizer is contained in a finitely generated infinite-index subgroup of the acting free group.
+Under this condition on the support group for the two order inequalities, the small spectral mass is \(o(1/t)\), which need not be integrable.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
