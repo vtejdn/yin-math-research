@@ -931,6 +931,15 @@ Setting all central labels to the identity would retain divergence on the other 
 [C2758](../claims/Yin_C_A2758_v1.md#decision-reviewed-repeated-restriction) imposes a simultaneous condition on finite intersections of conjugates, which [C2759](../claims/Yin_C_A2759_v1.md#decision-reviewed-orbit-cycles) uses to exclude the stated noncentral translation examples.
 Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
 
+## A stationary quadratic law
+
+For the proposed symmetric law \(X^2\sim1-(1-X)^2/8\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) would exclude a selfadjoint matrix over the complex group ring of any group if infinitely many primes obstructed the moment equations.
+At a prime where \(q=-8\) has order \(3\le r\le(p-1)/2\), absence of an obstruction through degree \(p+r-1\) requires [two polynomial solutions](../claims/Yin_C_A2894_v1.md#the-two-polynomials) of the same averaging equation.
+They generate the rational function field but identify three prescribed pairs of parameters.
+[C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) also gives an equivalent cyclic difference test at each degree \(p^e-1\) and a single additional equation to extend it through degree \(p^e+r-1\).
+Infinitely many primes satisfy the order condition.
+Whether infinitely many give obstructions remains open.
+
 ## A real square root in the recurrence for positive Gram matrices
 
 For the specific last link in [C2532 v2](../claims/Yin_C_A2532_v2.md#statement), even one real predecessor in a torsion-free overgroup would yield failure of both lower bounds.

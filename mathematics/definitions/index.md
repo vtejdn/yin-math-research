@@ -230,6 +230,8 @@ The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these
 ### Stationary selections and repeated Gram identities
 
 The [stationary projections of C2525](../claims/Yin_C_A2525_v1.md#statement) have density measured in expectation, with the normalized trace on the site coordinates.
+For the symmetric law \(X^2\sim1-c(1-X)^2\) of [C2218](../claims/Yin_C_A2218_v1.md#statement), an obstruction through degree \(j\) is a polynomial of degree at most \(j\) sent to the constant one by \(A-B\) in the prime field, with \(q=-1/c\).
+The [cyclic coordinates](../claims/Yin_C_A2894_v1.md#a-cyclic-test-at-every-power-of-the-characteristic) of a normalized functional at \(Q=p^e\) are its values on powers of the root of \(t(t-1)=(y-1)/4\) with constant term one, expanded modulo \((y-1)^Q\).
 The [signed recursion of C2074](../claims/Yin_C_A2074_v1.md#a-fixed-negative-factor-at-every-step) and the [integral condition of C2529](../claims/Yin_C_A2529_v1.md#an-ungraded-construction-test) have different hypotheses on their supports.
 [C2532 v2](../claims/Yin_C_A2532_v2.md#statement) fixes a last link and [C2533](../claims/Yin_C_A2533_v1.md#statement) gives the finite constructions at growing width.
 The [three placements](../claims/Yin_C_A2882_v1.md#setup) are the embeddings of the subgroup controlling the highest eigenspace for the three conjugated or original matrices.
