@@ -248,20 +248,34 @@ and
 \end{aligned}
 \end{equation}
 As $x\in K$ is arbitrary, \eqref{eq:q-scaling}--\eqref{eq:q-shift} hold pointwise on $K$.
-Substituting $(\overline{f},f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} gives
-\[
+Substituting $(\overline{f},f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} with $\lambda=1+\mathrm{i}^k$ gives
+\begin{align*}
  \overline{f}\star f
- =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k|1+\mathrm{i}^k|^2\cQ_{\cG}(f)
- =\cQ_{\cG}(f)\ge 0.
-\]
+ &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG}\bigl((1+\mathrm{i}^k)f\bigr)
+  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k|1+\mathrm{i}^k|^2\,\cQ_{\cG}(f)\\
+ &=\frac{1}{4}(4+2\mathrm{i}+0-2\mathrm{i})\,\cQ_{\cG}(f)
+  =\cQ_{\cG}(f)\ge 0.
+\end{align*}
 Applying \eqref{eq:q-shift} with $\lambda=\mathrm{i}^k$ in \eqref{eq:polarized-product} gives
 \[
  1\star f
  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(\cQ_{\cG}(f)+\mathrm{i}^{-k}f+\mathrm{i}^k\overline{f}+1\bigr)
  =f.
 \]
-Since $\cQ_{\cG}$ is real-valued and $|\mathrm{i}^{-k}|=1$, identity \eqref{eq:q-scaling} gives $\cQ_{\cG}(g+\mathrm{i}^k\overline{f})=\cQ_{\cG}(\overline{f}+\mathrm{i}^{-k}g)$.
-Taking complex conjugates in \eqref{eq:polarized-product} and re-indexing $m\equiv -k\pmod{4}$ yields $\overline{(f\star g)(x)}=(\overline{g}\star\overline{f})(x)$ for all $x\in K$.
+Since $\overline{f}+\mathrm{i}^{-k}g=\mathrm{i}^{-k}(g+\mathrm{i}^k\overline{f})$ and $|\mathrm{i}^{-k}|=1$, applying \eqref{eq:q-scaling} with $\lambda=\mathrm{i}^{-k}$ gives
+\[
+ \cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^{-k}g\bigr)
+ =\cQ_{\cG}\bigl(\mathrm{i}^{-k}(g+\mathrm{i}^k\overline{f})\bigr)
+ =\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr).
+\]
+Because $\cQ_{\cG}$ is real-valued, taking complex conjugates in \eqref{eq:polarized-product} and re-indexing $m\equiv -k\pmod{4}$ yields, for every $x\in K$,
+\begin{align*}
+ \overline{(f\star g)(x)}
+ &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr)(x)
+  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^{-k}g\bigr)(x)\\
+ &=\frac{1}{4}\sum_{m=0}^3\mathrm{i}^m\,\cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^m\overline{\overline{g}}\bigr)(x)
+  =(\overline{g}\star\overline{f})(x).
+\end{align*}
 Setting $g=1$ then gives $(f\star 1)(x)=\overline{(1\star\overline{f})(x)}=f(x)$, proving \eqref{eq:star-basic-identities}.
 \end{proof}
 
