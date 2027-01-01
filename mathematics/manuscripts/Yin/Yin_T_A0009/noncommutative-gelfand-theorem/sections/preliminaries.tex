@@ -150,7 +150,7 @@ We also set
 \end{definition}
 
 Note that for every $x\in K$ the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, while $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ (Lemma~\ref{lem:bloch-pullback}\textup{(iii)}) ensures that \eqref{eq:probe-norm}--\eqref{eq:explicit-envelope} are finite.
-The next proposition records the basic norm, splitting, and algebraic properties of $\|\cdot\|_{\cG}$, $\cQ_{\cG}$, and $\star$.
+The next proposition records the basic properties of $\|\cdot\|_{\cG}$, $\cQ_{\cG}$, and $\star$.
 
 \begin{proposition}\label{prop:probe-norm-and-envelope}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ contain $\{\Theta_x\mid x\in K\}$.
@@ -209,12 +209,14 @@ Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields
  &=|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2,
 \end{align*}
 which proves \eqref{eq:envelope-splitting}.
-Since the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, \eqref{eq:envelope-splitting} immediately gives $|f(x)|^2\le\cQ_{\cG}(f)(x)$, while $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
+Since the set $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ contains $\Theta_x$ and is non-empty, \eqref{eq:envelope-splitting} immediately gives $|f(x)|^2\le\cQ_{\cG}(f)(x)$.
+Moreover, $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
 
 (iii) Let $f,g\in\Aff(K)$, $\lambda\in\C$, and $x\in K$.
-For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, we have $\|\Theta^\#(\lambda f)e_1\|_2^2=|\lambda|^2\|\Theta^\#(f)e_1\|_2^2$ and
+For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, Lemma~\ref{lem:bloch-pullback}\textup{(i)} gives $\|\Theta^\#(\lambda f)e_1\|_2^2=|\lambda|^2\|\Theta^\#(f)e_1\|_2^2$ and
 \[
  \Theta^\#(g+\lambda 1)e_1
+ =\Theta^\#(g)e_1+\lambda e_1
  =\begin{pmatrix}g(x)+\lambda\\ e_2^*\Theta^\#(g)e_1\end{pmatrix}.
 \]
 Expanding the squared norm gives
