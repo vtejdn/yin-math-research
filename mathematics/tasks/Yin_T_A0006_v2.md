@@ -1040,6 +1040,10 @@ After adjoining one infinite cyclic free factor, there must even be an integral 
 Equivalently the enlarged reduced algebra must contain a scalar projection taken to its complement by coefficientwise conjugation.
 Its trace is \(1/2\).
 The enlargement preserves torsion-freeness.
+[C2909](../claims/Yin_C_A2909_v1.md#decision-reviewed-conjugate-sum) tests the stable class of \(-1\) in real \(KO_1\) and the equation \([1]=x+\bar x\) in complex \(K_0\).
+Both tests are necessary on the indicated countable images.
+For the existence of the skew-adjoint gap over the torsion-free class, the complex equation already suffices by passing to the direct square and then adjoining a free cyclic factor.
+This does not construct an exact predecessor.
 
 ## Integral comparisons without a support bound
 

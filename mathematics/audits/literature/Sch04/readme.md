@@ -25,3 +25,5 @@ The map into real degree zero from complex degree two is realification after inv
 The map from real degree zero to real degree one multiplies by \(\eta\), the nonzero class of \(KO_1(\mathbb R)\), and multiplication by \(\eta\) three times vanishes.
 The realification convention is the inclusion of the complexification into two by two real matrices followed by matrix stability.
 This use concerns the exact sequence and its natural maps, without an assertion of assembly for the coefficient algebra or a proof audit.
+On 1 January 2027 UTC I compared the local PDF with the file served at [arXiv v3](https://arxiv.org/pdf/math/0311295v3).
+They agreed byte for byte, and the text of all fourteen pages also agreed.

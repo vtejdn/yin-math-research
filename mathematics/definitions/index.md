@@ -702,6 +702,11 @@ The [assembly for the virtually cyclic family](../audits/literature/Weg12/Yin_U0
 The [finite orbit category](../audits/literature/BLR08/Yin_U001.md#finite-orbit-category) gives the conjugation direction for [induction in degree zero](../audits/literature/LR05/Yin_U001.md#lr05-u001).
 [Flag links in cube complexes](../audits/literature/Lea13/Yin_U001.md#lea13-u001) give a geometric criterion for passing to a CAT(0) universal cover.
 
+### Real and complex projection classes
+
+[C2909](../claims/Yin_C_A2909_v1.md#classes-and-conjugation) fixes the unit, conjugation, complexification and realification on projective module classes.
+The [integral exact sequence](../claims/Yin_C_A2909_v1.md#the-exact-sequence) specifies the degrees and the generator of \(KO_1(\mathbb R)\) used in the test.
+
 ### Sections in the crossed product and the projective trace lattice
 
 [Homogeneous sections of a fixed size](../claims/Yin_C_A0639_v1.md#homogeneous-units) use matrices over the actual division ring of a torsion-free finite-index subgroup and a specified coset representative in each degree.

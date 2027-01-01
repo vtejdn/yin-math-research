@@ -79,7 +79,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    Further exclusions by specific intersections will not address the case when every quotient used here is trivial.
    Resume this part with an obstruction that still applies when the free pairs and shear lists all die in these quotients, or with an actual simultaneous construction of the intertwiner.
    [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) forces an invertible skew-adjoint integral scalar after adjoining one free cyclic factor, even for an image with just two pairs satisfying the norm bound.
-   Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
+   [C2909](../claims/Yin_C_A2909_v1.md#decision-reviewed-conjugate-sum) makes the existence of that gap over the torsion-free class equivalent to \([1]=x+\bar x\) in complex \(K_0\), allowing a change of group.
+   Test whether the small band in C394 v1 or its translates can realize that equality.
+   Distinguish the algebra of the entries with free generators from the whole group algebra with its original relations.
+   A class of trace one half is necessary, but comparison by strictly different traces does not give the equality.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
    For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.
    [C2900](../claims/Yin_C_A2900_v1.md#decision-reviewed-total-length) forces loss of order at least \(n\log n\) in every sufficiently large even dimension, without coefficient integrality even at two.
