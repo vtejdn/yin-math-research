@@ -964,6 +964,20 @@ It forces a loss of at least a constant times \(n\log n\) in every sufficiently 
 On at least one component, the cardinality of every [finite action that separates the prescribed moves](../claims/Yin_C_A2900_v1.md#a-complex-of-short-total-length) must have at least this much valuation.
 If the centralizer modulo the chosen cyclic group is locally finite, the preimage of that component stabilizer must contain a root of the chosen element of degree at least \(p^{c_0 n\log n}\) for some \(c_0>0\).
 
+## Successive squares in a zero-trace string
+
+Put \(X_i=I-T_i^2\) in the same string, with \(c=a/b\) in lowest terms, \(\delta=4\) for even \(b\) and \(\delta=1\) for odd \(b\).
+For a common bound \(K\) on the absolute coefficient sums, [C2901](../claims/Yin_C_A2901_v1.md#decision-reviewed-independent-neighbors) gives
+\[
+             4\delta b^4\le\liminf_i\|X_i\|\le c(1+K)^2.
+\]
+At \(c=1/8\) this requires \(K\ge724\) for integral \(K\).
+Consecutive \(X_i\) commute.
+If \(4\delta b^{r+3}>c(1+K)^2\), every sufficiently late block of \(r\ge1\) steps contains an algebraically independent pair.
+At that same step the powers starting at the identity remain linearly independent modulo the [specified left ideal](../claims/Yin_C_A2901_v1.md#a-stronger-test-with-a-left-ideal).
+The corresponding finite-string conclusion excludes relations through any degree fixed in advance, sufficiently far from both ends.
+Whether independent pairs can sustain an infinite string remains open.
+
 ## A real square root in the recurrence for positive Gram matrices
 
 For the specific last link in [C2532 v2](../claims/Yin_C_A2532_v2.md#statement), even one real predecessor in a torsion-free overgroup would yield failure of both lower bounds.

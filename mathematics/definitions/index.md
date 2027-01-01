@@ -267,6 +267,9 @@ The [three free pairs](../claims/Yin_C_A2889_v1.md#quotients-of-the-group-genera
 For [matched characters](../claims/Yin_C_A2892_v1.md#restrictions-from-the-two-sides) on \(EgE\), the left and right additive characters on \(E\) agree on \(E\cap gEg^{-1}\) after conjugating the argument of the right one by \(g^{-1}\).
 A [shear quotient](../claims/Yin_C_A2893_v1.md#quotients-retaining-the-shear) retains a nonempty selection of the three shear lists, identifies the selected lists entry by entry and kills every other input generator.
 The [real reduced algebra](../claims/Yin_C_A2890_v1.md#reduction-in-odd-sizes) is the operator norm closure of the real group ring in the regular representation.
+For the scalar string, [C2901](../claims/Yin_C_A2901_v1.md#two-lower-bounds) calls the adjacent commuting pair \(X_{i-1},X_i\) dependent if a nonzero polynomial in two variables vanishes there.
+The Chebyshev constant \(C_i\) is the infimum of \(\|f(X_i)\|^{1/\deg f}\) over monic polynomials of positive degree.
+The [rate at a prime](../claims/Yin_C_A2901_v1.md#fixed-operators-and-rates) is the lower limit of the minimum coefficient valuation divided by the exponent.
 
 ### Intertwiners and choices of modules
 
