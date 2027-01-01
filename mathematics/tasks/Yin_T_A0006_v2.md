@@ -1449,6 +1449,14 @@ For rectangular factors one must subtract the actual logarithmic loss of the pro
 That correction can account for the entire scale already on the trivial group.
 [C2982](../claims/Yin_C_A2982_v1.md#decision-reviewed-permutations) gives all positive logarithmic moments after normalization for permutations of sites satisfying the index test when finitely many sites determine each relevant function up to finitely many choices.
 In this setting the scaled identity for square factors is impossible.
+
+[C2983](../claims/Yin_C_A2983_v1.md#decision-reviewed-inverse-word) compares the nonzero spectral tails in both directions and proves equality of kernel projections when a single inverse word moves all unwanted labels outside the original subgroup.
+[C2984](../claims/Yin_C_A2984_v1.md#decision-reviewed-exact-stabilizers) can count exact stabilizers when the periodic coefficient labels are fixed by a finite-index normal subgroup.
+It suffices that none of the listed stabilizers contain a proper conjugate.
+An affine example has relative indices \(2^n\) and \(3^n\).
+[C2985](../claims/Yin_C_A2985_v1.md#decision-reviewed-site-tail) handles arbitrary permutations of sites in a restricted direct sum when the additional action preserves the partition by site stabilizers.
+This includes all commuting automorphisms if the lamp group admits no nontrivial homomorphism to its center.
+The normalized tail bound is explicit in the number of occupied sites and the other presentation parameters.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

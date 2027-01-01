@@ -73,7 +73,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2981 v2](../claims/Yin_C_A2981_v2.md#decision-reviewed-inverse-mass) needs just one sufficiently high power bound on the singular mass to exclude square product factors.
    For rectangular factors both results account for the loss due to distinct initial projections.
    [C2982](../claims/Yin_C_A2982_v1.md#decision-reviewed-permutations) verifies the power bound for permutation actions with a finite set of sites determining each relevant function up to finitely many choices.
-   Test whether one inverse word can remove all sites whose stabilizers fail the index condition when the additional action permutes sites.
+   [C2983](../claims/Yin_C_A2983_v1.md#decision-reviewed-inverse-word) compares spectral cuts when one inverse word simultaneously removes all unwanted labels.
+   [C2984](../claims/Yin_C_A2984_v1.md#decision-reviewed-exact-stabilizers) replaces the relative index test by absence of strict containment of a conjugate when coefficient labels are fixed pointwise by a finite-index kernel.
+   [C2985](../claims/Yin_C_A2985_v1.md#decision-reviewed-site-tail) obtains an explicit tail bound for arbitrary permutations of finitely occupied sites when the additional action preserves the partition by site stabilizers.
+   Test whether the resulting control of the normalized determinant transfers to the original matrix with its zero spectral mass omitted, and separate the loss over the periodic subgroup.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

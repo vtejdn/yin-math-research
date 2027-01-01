@@ -274,6 +274,9 @@ The [selection in C2977](../claims/Yin_C_A2977_v1.md#selecting-positions) compar
 For [rectangular factors](../claims/Yin_C_A2980_v2.md#an-exact-identity-and-the-widths-of-its-factors), the loss is the normalized negative logarithmic integral of the product of their polar partial isometries, charging a kernel infinite cost.
 [C2981 v2](../claims/Yin_C_A2981_v2.md#bound-in-terms-of-the-size-of-a-set-of-images) counts the largest set of distinct images on one orbit with prescribed singular mass, with a minimum count of one.
 For [C2982](../claims/Yin_C_A2982_v1.md#singular-mass-on-one-orbit) the pointwise stabilizer of the chosen finite set of sites must have finite orbit on the function.
+The [support map in C2983](../claims/Yin_C_A2983_v1.md#how-to-choose-the-word) takes products into unions and respects inversion and the action.
+[C2984](../claims/Yin_C_A2984_v1.md#a-condition-on-the-pointwise-stabilizers) counts every proper inclusion in the subgroup chain, including finite indices.
+For [C2985](../claims/Yin_C_A2985_v1.md#permutation-actions-and-an-additional-group-of-automorphisms) two sites have the same stabilizer when the very same elements of the acting group fix them.
 
 ### Twists and the two reductions
 
