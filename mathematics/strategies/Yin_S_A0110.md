@@ -29,7 +29,7 @@ author: Yin
 | feedback | [Yin_S_A0049](Yin_S_A0049.md#route) | Consolidates active ownership of `L169 Proposition 1` $M(c)$ resolvent conductance and `C2516 v2`–`C2517 v2` / `C2547`–`C2548` translate comparisons here while Yin_S_A0049 owns discrete rounded-Gaussian conditional entropy (`C2858`) and $\det(X_e)=3$ / $V_0$ capacity reductions ([L178](../ledger/Yin_L_A0178_v1.md)). |
 | feedback | [Yin_S_E0001](Yin_S_E0001.md#route) | Incorporates the `E6` obstruction excluding unweighted two-scale Hopf-Hadamard resolvent box upper bounds without signed group-relation cancellation. |
 | feedback | [Yin_S_E0002](Yin_S_E0002.md#route) | Incorporates the `C2514` free-trinomial obstruction excluding full finite-space log-determinant differences and separate $2$-adic valuation telescoping across dyadic scales. |
-| feedback | [Yin_S_E0004](Yin_S_E0004.md#route) | Incorporates the `C_E0006` bounded-order spatial-test impossibility theorem requiring signed relations at excluded exponents or unbounded full-inverse supports. |
+| feedback | [Yin_S_E0004](Yin_S_E0004.md#route) | Incorporates the [E6](../claims/Yin_C_E0006_v1.md#decision-reviewed-separation) bounded-order spatial-test impossibility theorem requiring signed relations at excluded exponents or unbounded full-inverse supports. |
 | feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Supplies the `A0003`/`A0001` gap between rank-closure equality $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ ([C830](../claims/Yin_C_A0830_v1.md#statement)) and exact $D_G=R_G$, the finite-list first-variation characterization ([C1195](../claims/Yin_C_A1195_v1.md#statement)), and continuum cofinality ([C1196](../claims/Yin_C_A1196_v1.md#decision-reviewed-cofinality)). |
 
 ## Breakthrough Target and Mechanism

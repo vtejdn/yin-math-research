@@ -43,7 +43,7 @@ Without a concrete target group in `A0005`, `A0007`, or `A0008` whose sofic radi
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep this subroute paused with no subroutes while active height work concentrates in [Yin_S_A0041](Yin_S_A0041.md#route) and [Yin_S_A0042](Yin_S_A0042.md#route).
+Keep this root route paused with no subroutes while active height work concentrates in [Yin_S_A0041](Yin_S_A0041.md#route) and [Yin_S_A0042](Yin_S_A0042.md#route).
 Reopen only when a concrete candidate group presents a nonabelian locally virtually abelian edge or subgroup inside $S(G)$.
 
 ## Evidence Pointers

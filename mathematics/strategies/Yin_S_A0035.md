@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused (with no subroutes; positive-time liberation drift on $[t_0,\infty)$ and short-time free-rank calibrations completed via C885, C907, and Yin_S_A0063) while static $t=0$ arithmetic and Gaussian-covariance singular-tail control proceeds in independent root routes Yin_S_A0049 and Yin_S_A0025; reopen only if an arithmetic discrete-group identity directly couples $t\downarrow 0^+$ free-Itô drift terms across excess initial nullities. |
+| priority | Paused (with no subroutes; positive-time liberation drift on $[t_0,\infty)$ and short-time free-rank calibrations completed via C885, C907, and Yin_S_A0063) while static $t=0$ arithmetic, Gaussian-covariance, and resolvent singular-tail control proceeds in independent root routes Yin_S_A0049 and Yin_S_A0110 (with multi-prime circuit compression paused in Yin_S_A0025); reopen only if an arithmetic discrete-group identity directly couples $t\downarrow 0^+$ free-Itô drift terms across excess initial nullities. |
 
 ## Breakthrough Target and Mechanism
 
@@ -40,7 +40,7 @@ For a fixed initial kernel of the free dimension, [C907](../claims/Yin_C_A0907_v
 See [S63](Yin_S_A0063.md#route) and [L118](../ledger/Yin_L_A0118_v1.md#calibrations-at-zero) for the calculation and its limits.
 These results concern the positive-time and calibration questions taken up under A0009.
 
-Keep this route paused (with no subroutes) now that the positive-time liberation estimates and short-time free-rank calibrations are established (`C885`, `C907`, and completed [S63](Yin_S_A0063.md#route)), and consolidate all static $t=0$ arithmetic singular-tail, integral-frame, and Gaussian-covariance obligations in independent root routes [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0025](Yin_S_A0025.md#route).
+Keep this route paused (with no subroutes) now that the positive-time liberation estimates and short-time free-rank calibrations are established (`C885`, `C907`, and completed [S63](Yin_S_A0063.md#route)), and consolidate all static $t=0$ arithmetic singular-tail, integral-frame, Gaussian-covariance, and subordination-collapsed resolvent obligations in independent active root routes [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route) (while multi-prime circuit compression remains paused in [Yin_S_A0025](Yin_S_A0025.md#route)).
 Reopen only if a specifically arithmetic group-ring identity directly controls the $t\downarrow 0^+$ free-Itô drift integral after subtracting excess initial nullity beyond `C883` and `C907`.
 
 ## Evidence Pointers
