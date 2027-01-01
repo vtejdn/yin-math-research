@@ -1061,6 +1061,10 @@ A solution assigns one to every unit class and is invariant under group embeddin
 Its value on any ordinary assembly class is the trace modulo two, since (6) reduces that class integrally to its trace on enough diagonal copies.
 When arbitrary torsion-free overgroups are allowed, killing the difference from the unit for any one of the alternating candidates is equivalent to killing it for the original single copy.
 This existence problem and the compatibility equations remain open.
+[C2914](../claims/Yin_C_A2914_v1.md#decision-reviewed-scalar-jump) tests the two torus conclusions of [Ope26ak, Theorem 1.1](../literature/pdf/Ope26ak.pdf#page=1).
+If the embedded Bott class vanishes, a single scalar sum of integral squares has an upper spectral tail of mass at least \(\gamma\|t\|_{\mathbb T}\) beyond twice the untwisted norm whenever the two distinguished unitaries commute up to \(e^{2\pi i t}\).
+The primitive detector then gives exponential central distortion and an injective integral element whose logarithmic determinant in the central fibers is continuous and fails to be differentiable at zero.
+This comparison gives a positive excess over the untwisted value, with no negative divergence.
 
 ## Integral comparisons without a support bound
 

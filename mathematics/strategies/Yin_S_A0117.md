@@ -89,7 +89,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    They must reduce the trace on the assembly image modulo two, and one can also require external multiplicativity if the field is allowed to vary.
    With arbitrary overgroups the alternating construction reduces to a single copy and all scalar two-cocycles may restrict trivially.
    Pause changes of the number of copies and of the scalar twist alone.
-   Test whether an odd-trace assembly class can be made a sum of the terms in C2913 condition 4, or construct compatible values through the actual group-algebra relations.
+   [C2914](../claims/Yin_C_A2914_v1.md#decision-reviewed-scalar-jump) obtains exponential central displacement and a scalar norm jump from the two torus conclusions of Ope26ak.
+   The killed Bott class has rank zero and the resulting change in the logarithmic determinant is positive.
+   Pause this use of the torus until there is an odd-trace relation of the form excluded by C2913 condition 4, a candidate for compatible values through the actual group-algebra relations or a way of forcing a negative logarithmic tail.
    A continuous spectral projection alone supplies neither the rational half projection required by [C491](../claims/Yin_C_A0491_v1.md#statement) nor the finite square root in C2532 v2.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
    For an infinite zero-trace string, [C2899 v2](../claims/Yin_C_A2899_v2.md#decision-reviewed-pfaffian-loss) shows why the real norm bounds and rational vanishing on finite paths leave a denominator problem.
