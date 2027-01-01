@@ -281,6 +281,17 @@ If the finite support hypothesis fails, the conditional supports are infinite al
 These inequalities alone do not control the mass near zero.
 For finite conditional Brown laws of a nonnormal input, the comparison for an integral matrix polynomial requires equality of the regular and integrated ranks.
 
+For torsion-free \(G\), [C2917 (5)](../claims/Yin_C_A2917_v1.md#decision-reviewed-projected-powers) gives
+\[
+             \mathcal P_G(B)\ge -A(k)\log(2+\|B\|_{\ell^1})
+\]
+when the geometric mean of the conditional spectral diameters of \(B^*B\) is at most \(4+\eta(k)\).
+The number of columns \(k\) determines the computable constants \(A(k)\) and \(\eta(k)>0\).
+The estimate allows moving intervals and kernels.
+The proof counts new cosets in successive powers up to a computable time.
+For a general normal subgroup satisfying the division hypothesis on preimages of finite subgroups of the quotient, the same finite growth test transfers the loss to integral matrices on such preimages.
+An amenable kernel gives a logarithmic bound under that hypothesis.
+
 ## A bound counting just the edge traversals
 
 Assume the original determinant sign at the vertices of a graph of groups, with torsion-free abelian edge groups.

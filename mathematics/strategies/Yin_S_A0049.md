@@ -94,8 +94,8 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    Estimate the signed change of dependence across the boundary of the finite observation set when one residue is revealed.
    Keep the full set of carries, the original size dependence and the kernel correction in the noisy version.
    [C2916](../claims/Yin_C_A2916_v1.md#decision-reviewed-conditional-weights) gives the determinant sign for finite conditional Gram spectra over a central torus.
-   In the infinite case test how a geometric mean of the diameters close to four restricts the number of new cosets in successive powers.
-   Seek a finite test for transferring the loss to the preimages of finite subgroups of the quotient.
+   [C2917](../claims/Yin_C_A2917_v1.md#decision-reviewed-projected-powers) gives a logarithmic bound for torsion-free groups up to a computable excess over geometric mean diameter four, using linear growth of projected supports through a computable time.
+   For larger diameters, test concentration near \(\lambda^D=z\) for the joint Brown law of an integral matrix and a central generator, keeping the cost of the transformations in a full finite index restriction.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.
    For two inverse pairs [C2908](../claims/Yin_C_A2908_v1.md#decision-reviewed-six) gives a negative relation through six and bounds the loss even with a kernel except possibly for \(a^2 b a=b^2\) and \(a^2 b^2=ba\) with opposite signs.
