@@ -101,7 +101,7 @@ Since $\Gamma$ is complex-linear and preserves the involution, combining this wi
 \end{align*}
 
 Finally, by Lemma~\ref{lem:cstar-probes-basic}, $\cG(\cA)$ is unitarily invariant and contains all constant maps.
-Since $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S_1(\cA))$ for every $f\in\Aff(S_1(\cA))$, Proposition~\ref{prop:probe-norm-and-envelope}(ii) applies and gives $\|\Gamma(a)\|_{\cG(\cA)}^2=\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty$.
+Since $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S_1(\cA))$ for every $f\in\Aff(S_1(\cA))$, Proposition~\ref{prop:unitary-invariance-envelope}(ii) applies and gives $\|\Gamma(a)\|_{\cG(\cA)}^2=\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty$.
 Applying Lemma~\ref{lem:kadison-surjectivity} to the self-adjoint element $a^*a\in\cA_{\mathrm{sa}}$ then yields
 \[
  \|\Gamma(a)\|_{\cG(\cA)}^2
@@ -257,7 +257,7 @@ By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we m
 For each $\chi\in\Sigma$, let $\delta_\chi\in S_1(C(\Sigma))$ denote point evaluation $\delta_\chi(a):=a(\chi)$.
 
 To prove \textup{(v)}, let $a\in C(\Sigma)$ and set $f:=\Gamma(a)$.
-By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i), we have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
+By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(ii), we have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
 Conversely, suppose that $h\in\Aff_{\R}(S_1(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
 By Lemma~\ref{lem:kadison-surjectivity}, we may write $h=\Gamma(b)$ with $b\in C(\Sigma)_{\mathrm{sa}}$.
 Evaluating at each $\delta_\chi$ gives
