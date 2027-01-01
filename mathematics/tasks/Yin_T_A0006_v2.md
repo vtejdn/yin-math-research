@@ -167,6 +167,20 @@ Both maps can depend on the subset.
 All mixed matrix norms, ranks and singular atom masses agree in these comparisons.
 No single bijection intertwines the right actions of all letters, and every linear surjection on finite complex vectors intertwining even just the matrix and the layer projections from the first side to the second is unbounded.
 
+## Relative volume at the output
+
+[C2933](../claims/Yin_C_A2933_v1.md#decision-reviewed-output-volume) recovers the truncated log loss on any upper interval of the singular law from a finite input array, its image and an independent output test.
+One may use two dyadic orthogonal words, with the input columns selected from the first and the output columns from the second.
+The prescribed selection size for \(d\) direct copies uses only the first \(d\) powers of the Gram matrix.
+The squared sines of the angles between the images and the paired output columns must have sum \(O_k(\log d)\), with the explicit budget of C2933 (4).
+The best normalized log volume loss then tends to \(r\log(2b)-\mathcal P_G(T)\) for any nonzero input \(T\) of trace rank \(r\) and coefficient sum \(b\), including singular inputs.
+Thus existence of bounded costs recovers both original questions.
+
+[C2934](../claims/Yin_C_A2934_v1.md#decision-reviewed-tree-volumes) places the adjacency of a free group on two generators on a separate factor, preserving the original questions.
+On these products an output test missing only a fraction \(\delta\) of the range requires exponentially many individual translated columns in \(1/\delta\) per unit of tested range.
+With arbitrary integral combinations at bounded rank per unit, both absolute log volumes per unit diverge at least as \(\log(1/\delta)\).
+This leaves the difference of the two log volumes to control.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

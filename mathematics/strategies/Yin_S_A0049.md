@@ -104,6 +104,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity on balanced choices and control of the absolute dyadic height by taking more translates.
    [C2919](../claims/Yin_C_A2919_v1.md#decision-reviewed-three-translates) permits simultaneous approximation of two log volumes but the additive deficit for three already detects the whole loss, even retaining all entries of the compressed Gram matrices.
    Set aside methods requiring a uniform additive error for those three on the same input subspace.
+   [C2933](../claims/Yin_C_A2933_v1.md#decision-reviewed-output-volume) uses a second orthogonal word on the output and an angle condition to express the original loss as a limit of infima of relative volumes, including for singular inputs.
+   [C2934](../claims/Yin_C_A2934_v1.md#decision-reviewed-tree-volumes) shows that the two absolute log volumes per unit must both diverge already on a fixed free group input, for arbitrary integral combinations approximating the range at bounded relative cost.
+   Seek cancellation between the two volumes using the paired output condition.
+   Set aside bounds by absolute input height or by selecting only individual translates.
    Test whether a bound using only the volume of a join relative to one summand controls the original loss, keeping the three-translate deficit as a check.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
    For the tree lift, low priorities cost nothing in this difference.

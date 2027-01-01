@@ -281,7 +281,7 @@ Thus (1) under the weaker hypothesis would fail for large \(h\).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-output-volume)
 
 ## Assessment history
 
@@ -302,3 +302,22 @@ Thus (1) under the weaker hypothesis would fail for large \(h\).
 | support | [C1203](Yin_C_A1203_v1.md#decision-reviewed-integral-frames) | Earlier translated integral frame tests. |
 | support | [C2874](Yin_C_A2874_v1.md#decision-reviewed-copied-index) | Balanced translations and exterior volume. |
 | support | [Ope26k](../literature/pdf/Ope26k.pdf#page=27) | Motivation from the one-point log volume in section B1, without transferring a regular trace conclusion. |
+
+### Decision reviewed-output-volume
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-01T16:53 |
+| status | proved |
+| reason | The relative volume and output error recover each truncated singular interval. Two dyadic orthogonal words with a computable number of selected columns suffice for the exact upper cost test even with a kernel. The subgroup example verifies the need for the translation identity in the comparison. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | A comparison over the actual output, exact infimum at every cutoff and trace parameter and the two-word criterion with prescribed selection size. |
+| argument | [Argument](#argument) | Full translation identity, compressed volume, spectral submeasure, paired orthogonals, angle sum, finite rank approximation and the missing translation. |
+| dependency | [C2870 v2](Yin_C_A2870_v2.md#decision-reviewed-dyadic-transfer) | Dyadic words, trace-unit spectral intervals, real projections and real comparison in the free product factor. |
+| dependency | [C2919](Yin_C_A2919_v1.md#decision-reviewed-three-translates) | Full approximation of real orthogonals by the words, and the log volume interpretation. |
+| support | [C1203](Yin_C_A1203_v1.md#decision-reviewed-integral-frames) | Earlier translated integral frame tests. |
+| support | [C2874](Yin_C_A2874_v1.md#decision-reviewed-copied-index) | Balanced translations and exterior volume. |
+| support | [Ope26k](../literature/pdf/Ope26k.pdf#page=27) | Motivation from the one-point log volume in section B1, without transferring a regular trace conclusion. |
+| review | [R2923](../audits/reviews/Yin_R_A2923_v1.md#finding) | Independent review of both volume estimates, full orthogonal approximation, angles, transfer at the prescribed sizes, counterexample and source use. |

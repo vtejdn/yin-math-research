@@ -306,7 +306,7 @@ It still leaves the relative volume in C2933 available for a lower bound.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-tree-volumes)
 
 ## Assessment history
 
@@ -331,3 +331,26 @@ It still leaves the relative volume in C2933 available for a lower bound.
 | dependency | [C1222](Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) | Superlinear losses on sparse invertible inputs. |
 | dependency | [C2927](Yin_C_A2927_v1.md#decision-reviewed-scalar-comparison) | Scalar pair for the last application. |
 | dependency | [C2928](Yin_C_A2928_v1.md#decision-reviewed-free-translation) | Pairs with a large matching subgroup for the last application. |
+
+### Decision reviewed-tree-volumes
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-01T16:54 |
+| status | proved |
+| reason | The truncated inverse estimate gives the sharp order for individual columns with arbitrary complex output tests. The support and row count arguments force both absolute log volumes to grow for unrestricted finite integral pairs. The relative cost remains open for general inputs. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Product transfer, sharp lower bound for individual selections with arbitrary complex output tests, minor counts and both integral log volumes for arbitrary finite combinations. |
+| argument | [Argument](#argument) | Tree orientation, regular spectral estimate for the partial inverse, averaged spheres, sharp example, fiber supports, independent row choices and consequences for costs. |
+| dependency | [C2933](Yin_C_A2933_v1.md#decision-initial) | Output identity, relative volume estimates and exact attainment in the limit. |
+| support | [C2865](Yin_C_A2865_v1.md#decision-reviewed-signed-lifts) | Earlier use of the tree and its incidence estimates. |
+| support | [C2919](Yin_C_A2919_v1.md#decision-reviewed-three-translates) | Real volume and orientation bounds as comparisons. |
+| support | [C2874](Yin_C_A2874_v1.md#decision-reviewed-copied-index) | Interpretation of the maximal minors. |
+| support | [C2767](Yin_C_A2767_v1.md#decision-reviewed-finite-gram-losses) | Earlier support obstruction for the comparison. |
+| support | [C2876](Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) | Earlier height obstruction for the comparison. |
+| dependency | [C1222](Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) | Superlinear losses on sparse invertible inputs. |
+| dependency | [C2927](Yin_C_A2927_v1.md#decision-reviewed-scalar-comparison) | Scalar pair for the last application. |
+| dependency | [C2928](Yin_C_A2928_v1.md#decision-reviewed-free-translation) | Pairs with a large matching subgroup for the last application. |
+| review | [R2924](../audits/reviews/Yin_R_A2924_v1.md#finding) | Independent review of the product, spectrum, sphere and inverse estimates, sharp example, counts of minors, both heights, inputs and applications. |
