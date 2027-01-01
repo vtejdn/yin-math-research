@@ -10,44 +10,20 @@ We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonorma
 Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=tx_1+(1-t)x_2$ with $x_1,x_2\in K$ and $t\in(0,1)$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
 A map $f$ from $K$ into a convex subset of a real or complex vector space is \emph{affine} if $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$.
 
-\begin{definition}\label{def:compact-convex-bloch}
-A \emph{compact convex space} is a non-empty compact convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, equipped with the subspace topology inherited from $E$ (see \cite{Alf71} and \cite[Chapters~IV--V]{Con90}).
+A \emph{compact convex space} is a non-empty compact convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, equipped with the subspace topology inherited from $E$.
 We write $\Aff(K)$ and $\Aff_{\R}(K)$ for the spaces of continuous affine functions $K\rightarrow\C$ and $K\rightarrow\R$, respectively, and equip $\Aff(K)$ with the constant unit function $1(x):=1$ ($x\in K$), pointwise complex conjugation $\overline{f}(x):=\overline{f(x)}$ ($x\in K$), and the uniform norm $\|f\|_\infty:=\sup_{x\in K}|f(x)|$.
+
+\begin{definition}\label{def:bloch-ball}
 The \emph{Bloch ball} is the compact convex space
 \begin{equation}\label{eq:bloch-ball}
  B^3:=\bigl\{\rho\in M_2(\C)_+\;\big|\;\Tr_2(\rho)=1\bigr\}\subseteq M_2(\C)_{\mathrm{sa}},
 \end{equation}
 equipped with the subspace topology inherited from the operator-norm topology on $M_2(\C)_{\mathrm{sa}}$.
-We denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$, and for each $x\in K$ we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
+
+For a compact convex space $K$, we denote by $\Aff(B^3,K)$ the set of all continuous affine maps $\Theta\colon B^3\rightarrow K$, and for each $x\in K$ we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Theta_x(\rho):=x$ ($\rho\in B^3$).
 \end{definition}
 
 The map $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ is an affine homeomorphism from $B^3$ onto the state space $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}.
-Set $\rho_0:=\frac{1}{2}I_2\in B^3$, recall the Pauli matrices
-\[
- \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
- \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
- \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
-\]
-and put $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ for $k\in\{1,2,3\}$; note in particular that $\rho_3^+=\operatorname{diag}(1,0)=e_1 e_1^*$.
-We first record the explicit matrix representation of continuous affine functions on $B^3$, and then deduce the pullback properties for $\Aff(K)$.
-
-\begin{lemma}\label{lem:bloch-affine-representation}
-Every continuous affine function $f\colon B^3\rightarrow\C$ admits a unique representation $f(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) with $M\in M_2(\C)$, given explicitly by
-\begin{equation}\label{eq:pauli-pullback}
- M=f(\rho_0)I_2+\frac{1}{2}\sum_{k=1}^3\bigl(f(\rho_k^+)-f(\rho_k^-)\bigr)\sigma_k.
-\end{equation}
-\end{lemma}
-
-\begin{proof}
-Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $f(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
-The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
-Expanding $M=\lambda_0 I_2+\sum_{k=1}^3 \lambda_k\sigma_k$ and using $\rho_0=\frac{1}{2}I_2$ and $\rho_k^+-\rho_k^-=\sigma_k$ gives
-\[
- \lambda_0=\Tr_2(\rho_0 M)=f(\rho_0),\qquad
- \lambda_k=\frac{1}{2}\Tr_2\bigl((\rho_k^+-\rho_k^-)M\bigr)=\frac{1}{2}\bigl(f(\rho_k^+)-f(\rho_k^-)\bigr)
-\]
-for $1\le k\le 3$, which proves \eqref{eq:pauli-pullback}.
-\end{proof}
 
 \begin{lemma}\label{lem:bloch-pullback}
 Let $K$ be a compact convex space.
@@ -70,7 +46,7 @@ Moreover:
 \end{lemma}
 
 \begin{proof}
-Applying Lemma~\ref{lem:bloch-affine-representation} to the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields the unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) applied to the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
 
 (i) Complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$ and $\Theta^\#(\overline{f})=\Theta^\#(f)^*$ follows directly from uniqueness in \eqref{eq:matrix-pullback}.
 
@@ -261,7 +237,12 @@ Then \eqref{eq:polarized-product} implies that $f\star g\in\Aff(K)$ for all $f,g
 Applying part~(i) to $\overline{f}\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ and using $\sup_{x\in K}\cQ_{\cG}(f)(x)=\|f\|_{\cG}^2$ yields \eqref{eq:automatic-cstar-identity}.
 \end{proof}
 
-We also record two alternative descriptions of $\cQ_{\cG}(f)$: a direct expression in terms of scalar values of $f\circ\Theta$ at $\rho_1^\pm,\rho_2^\pm$ (with a simplified form for real-valued functions) and a characterization as the pointwise least element of $\cU_{\cG}(f)$.
+We also record two alternative descriptions of $\cQ_{\cG}(f)$: a direct expression in terms of scalar values of $f\circ\Theta$ (with a simplified form for real-valued functions) and a characterization as the pointwise least element of $\cU_{\cG}(f)$.
+For the first description, set
+\[
+ \rho_1^\pm:=\frac{1}{2}\begin{pmatrix}1&\pm 1\\\pm 1&1\end{pmatrix}\in B^3,\qquad
+ \rho_2^\pm:=\frac{1}{2}\begin{pmatrix}1&\mp\mathrm{i}\\\pm\mathrm{i}&1\end{pmatrix}\in B^3.
+\]
 
 \begin{proposition}\label{prop:envelope-characterizations}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ be unitarily invariant and contain $\{\Theta_x\mid x\in K\}$.
@@ -269,25 +250,32 @@ Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ be unitarily
 \item For every $f\in\Aff(K)$ and every $x\in K$,
 \begin{equation}\label{eq:scalar-envelope-formula}
  \cQ_{\cG}(f)(x)
- =|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(\rho_3^+)=x}}\left|\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}\right|^2,
+ =|f(x)|^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\left|\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}\right|^2,
 \end{equation}
 and for every $h\in\Aff_{\R}(K)$ and every $x\in K$,
 \begin{equation}\label{eq:real-envelope-chord}
- \cQ_{\cG}(h)(x)=h(x)^2+\sup_{\substack{\Theta\in\cG\\\Theta(\rho_3^+)=x}}\left(\frac{h(\Theta(\rho_1^+))-h(\Theta(\rho_1^-))}{2}\right)^2.
+ \cQ_{\cG}(h)(x)=h(x)^2+\sup_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\left(\frac{h(\Theta(\rho_1^+))-h(\Theta(\rho_1^-))}{2}\right)^2.
 \end{equation}
 \item If $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then for each $f\in\Aff(K)$ the function $\cQ_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-(i) By \eqref{eq:pauli-pullback}, the $(2,1)$ entry of $\Theta^\#(f)$ is
+(i) Direct calculation gives
+\[
+ e_1 e_2^*
+ =\begin{pmatrix}0&1\\0&0\end{pmatrix}
+ =\frac{\rho_1^+-\rho_1^-}{2}+\mathrm{i}\,\frac{\rho_2^+-\rho_2^-}{2}.
+\]
+By \eqref{eq:matrix-pullback}, it follows that
 \[
  e_2^*\Theta^\#(f)e_1
+ =\Tr_2\bigl(e_1 e_2^*\Theta^\#(f)\bigr)
  =\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}.
 \]
-Since $e_1 e_1^*=\rho_3^+$, substituting this expression into \eqref{eq:envelope-equivalences} proves \eqref{eq:scalar-envelope-formula}.
+Substituting this expression into \eqref{eq:envelope-equivalences} proves \eqref{eq:scalar-envelope-formula}.
 
-Suppose now that $h\in\Aff_{\R}(K)$ and $\Theta\in\cG$ satisfies $\Theta(\rho_3^+)=x$.
+Suppose now that $h\in\Aff_{\R}(K)$ and $\Theta\in\cG$ satisfies $\Theta(e_1 e_1^*)=x$.
 Set $r_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))\in\R$ for $j\in\{1,2\}$.
 Choose $\omega\in\C$ with $|\omega|=1$ such that
 \[
@@ -295,7 +283,7 @@ Choose $\omega\in\C$ with $|\omega|=1$ such that
  =\bigl(r_1(\Theta)^2+r_2(\Theta)^2\bigr)^{1/2},
 \]
 and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
-By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(\rho_3^+)=\Theta(Ue_1 e_1^*U^*)=\Theta(\rho_3^+)=x$.
+By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(e_1 e_1^*)=\Theta(Ue_1 e_1^*U^*)=\Theta(e_1 e_1^*)=x$.
 By Lemma~\ref{lem:bloch-pullback}\textup{(v)},
 \[
  r_1(\Theta_U)+\mathrm{i}r_2(\Theta_U)
