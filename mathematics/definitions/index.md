@@ -232,6 +232,12 @@ The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these
 For [C2895](../claims/Yin_C_A2895_v1.md#a-lower-bound-after-summation), the matrix at a group element consists of the nine coefficients obtained from the resolvent by one signed translation on each side.
 The combined quadratic form evaluates all the bilinear forms on the same pair \((X,X)\) and adds them, with \(X\) restricted to matrices with zero row and column sums.
 
+### Rows tested on unitary kernels
+
+For a matrix \(X\) over \(\mathbb CH\), [C2896 (2)](../claims/Yin_C_A2896_v1.md#full-restriction) defines \(E_H(X)\) by dividing the finite rows by all rows that vanish on \(\ker\pi(X)\) for every unitary representation \(\pi\).
+The algebraic row cokernel instead divides by the left span of the rows of \(X\).
+The output count of a serial block is the number of outer positions after all arithmetic repetitions, with the final outputs counted once for the whole depth.
+
 ### Stationary selections and repeated Gram identities
 
 The [stationary projections of C2525](../claims/Yin_C_A2525_v1.md#statement) have density measured in expectation, with the normalized trace on the site coordinates.

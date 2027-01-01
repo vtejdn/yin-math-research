@@ -933,6 +933,12 @@ A negative block alone does not give the identity.
 For the direct products in [C2760](../claims/Yin_C_A2760_v1.md#decision-reviewed-phase-asymptotics) every central phase retains the cutoff asymptotics up to the order of the small spectral mass.
 Setting all central labels to the identity would retain divergence on the other factor, with no change in matrix size and no increase in total absolute coefficient sum.
 [C2758](../claims/Yin_C_A2758_v1.md#decision-reviewed-repeated-restriction) imposes a simultaneous condition on finite intersections of conjugates, which [C2759](../claims/Yin_C_A2759_v1.md#decision-reviewed-orbit-cycles) uses to exclude the stated noncentral translation examples.
+
+[C2896](../claims/Yin_C_A2896_v1.md#decision-reviewed-output-divisibility) tests whether the sparse examples of [C1222](../claims/Yin_C_A1222_v1.md#connecting-successive-outputs) themselves can come from full restriction to an index \(d\) subgroup.
+For exact equality up to invertible changes over the complex group ring, \(d\) must divide the total number of outer positions, even after embeddings into a common group, the identity augmentation, the final circuit substitutions and the tree lifts.
+The original free product in its given placement forces \(d=1\) for the unmodified sparse blocks.
+For the prescribed lists, the pivot minor rules out bounded input size even with \(O(d)\) extra coordinates on the restricted side.
+The size argument leaves open arbitrary stabilization, and retaining only part of the small singular spectrum does not give the required isomorphism.
 Neither a counterexample nor a proof of the two general torsion-free bounds follows yet.
 
 ## A stationary quadratic law

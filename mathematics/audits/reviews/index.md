@@ -2860,6 +2860,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2882](Yin_R_A2882_v1.md) | Independent review of the finite-index conditions on the shear quotients in C2893 | [v1](Yin_R_A2882_v1.md) |
 | [Yin_R_A2883](Yin_R_A2883_v1.md) | Independent review of the polynomial and cyclic tests for quadratic stationarity in C2894 | [v1](Yin_R_A2883_v1.md) |
 | [Yin_R_A2884](Yin_R_A2884_v1.md) | Independent review of the signed products of translated resolvents in C2895 | [v1](Yin_R_A2884_v1.md) |
+| [Yin_R_A2885](Yin_R_A2885_v1.md) | Independent review of finite restriction and output divisibility for the sparse matrices in C2896 | [v1](Yin_R_A2885_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
