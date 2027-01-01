@@ -2854,6 +2854,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2876](Yin_R_A2876_v1.md) | Independent review of finite row annihilators and the free product obstruction in C2887 | [v1](Yin_R_A2876_v1.md) |
 | [Yin_R_A2877](Yin_R_A2877_v1.md) | Independent review of finite row annihilators in a tree of amalgamated placements in C2888 | [v1](Yin_R_A2877_v1.md) |
 | [Yin_R_A2878](Yin_R_A2878_v1.md) | Independent review of the simultaneous orbit tests in C2889 | [v1](Yin_R_A2878_v1.md) |
+| [Yin_R_A2879](Yin_R_A2879_v1.md) | Independent review of the odd-size reduction and the Gram predecessor test in C2890 | [v1](Yin_R_A2879_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

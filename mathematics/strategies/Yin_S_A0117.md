@@ -62,6 +62,8 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    With only one position left, a single difference equation on an edge can leave a nonfinite coefficient.
    [C2889](../claims/Yin_C_A2889_v1.md#decision-reviewed-orbit-tests) gives index and return conditions on the same support label for all placements.
    Test whether the full intertwining equation can hold on such a double coset, since even simultaneous singleton orbits are insufficient.
+   [C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) forces an invertible skew-adjoint integral scalar after adjoining one free cyclic factor, even for an image with just two pairs satisfying the norm bound.
+   Test whether an odd-dimensional real representation or an integral projection trace on a suitable image can exclude this upper spectral interval.
    Retain the nonnormal width-four and six-dimensional intersection cases of [C2304](../claims/Yin_C_A2304_v1.md#decision-reviewed-decay-exponents) and [C2306](../claims/Yin_C_A2306_v1.md#decision-reviewed-persistent-involution).
 4. **Pause gate.**
    If steps 1–3 exclude repeated cyclic poles, establish infinitely many denominator primes in `C2624`, and rule out `C2532 v2` predecessors without producing a non-malnormal moving-Gram candidate, pause this route and concentrate all `A0006` effort on positive lower-bound roots [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0110](Yin_S_A0110.md#route).

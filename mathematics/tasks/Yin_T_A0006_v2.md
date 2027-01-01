@@ -957,6 +957,14 @@ In a larger quotient that retains the tensor groups, one pair at that same label
 If its orbit there is infinite, the support of the component must have size at least a constant times \(\sqrt\ell\), where \(\ell\) is the power in the input.
 An example with singleton orbits still has no predecessor.
 
+[C2890](../claims/Yin_C_A2890_v1.md#decision-reviewed-odd-reduction) tests the entire upper spectral interval for sufficiently large \(\ell\).
+A predecessor forces a projection of trace \(15/2\) in the matrix algebra over the reduced group algebra.
+The same is true on passing to a group image in which two of the three pairs retain the indicated norm bound.
+After adjoining one infinite cyclic free factor, there must even be an integral skew-adjoint scalar bounded below in the regular representation.
+Equivalently the enlarged reduced algebra must contain a scalar projection taken to its complement by coefficientwise conjugation.
+Its trace is \(1/2\).
+The enlargement preserves torsion-freeness.
+
 ## Integral comparisons without a support bound
 
 For a fixed \(A\in M_k(\mathbb ZH)\) take an integer \(c\ge\max(1,\|A\|_{\ell^1})\).
