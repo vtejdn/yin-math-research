@@ -2837,6 +2837,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2859](Yin_R_A2859_v2.md#finding) | Independent reviews of the finite dyadic formulas and explicit transfer in C2870 | [v1](Yin_R_A2859_v1.md), [v2](Yin_R_A2859_v2.md) |
 | [Yin_R_A2860](Yin_R_A2860_v1.md) | Independent review of equal heights, the price comparison and volume loss in C2871 | [v1](Yin_R_A2860_v1.md) |
 | [Yin_R_A2861](Yin_R_A2861_v1.md) | Independent review of information from bounded carries and the regularized prediction estimate in C2872 | [v1](Yin_R_A2861_v1.md) |
+| [Yin_R_A2862](Yin_R_A2862_v1.md) | Independent review of two inverse pairs with a relation of length at most five in C2873 | [v1](Yin_R_A2862_v1.md) |
+| [Yin_R_A2863](Yin_R_A2863_v1.md) | Independent review of the copied exterior index, all balanced selections and the calibrated limit in C2874 | [v1](Yin_R_A2863_v1.md) |
+| [Yin_R_A2864](Yin_R_A2864_v1.md) | Independent review of the signed inverse count and its failure at a fixed invertible example in C2875 | [v1](Yin_R_A2864_v1.md) |
+| [Yin_R_A2865](Yin_R_A2865_v1.md) | Independent review of submodularity and the height of every finite selection in C2876 | [v1](Yin_R_A2865_v1.md) |
+| [Yin_R_A2866](Yin_R_A2866_v1.md) | Independent review of the signed relation counts and cyclic return inequalities in C2877 | [v1](Yin_R_A2866_v1.md) |
+| [Yin_R_A2867](Yin_R_A2867_v1.md) | Independent review of the normal square criterion in C2878 | [v1](Yin_R_A2867_v1.md) |
+| [Yin_R_A2868](Yin_R_A2868_v1.md) | Independent review of sampling lifts by the magnitudes of their minors in C2879 | [v1](Yin_R_A2868_v1.md) |
+| [Yin_R_A2869](Yin_R_A2869_v1.md) | Independent review of the exact one-column comparison and the kernel correction in C2880 | [v1](Yin_R_A2869_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

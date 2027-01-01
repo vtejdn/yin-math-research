@@ -194,6 +194,14 @@ The [approximation rate](../claims/Yin_C_A2869_v1.md#precision-at-a-prescribed-s
 The [coefficient array and its map back to convolution](../claims/Yin_C_A2870_v2.md#collecting-coefficients-and-splitting-the-spectral-law) use the group label \(xy^{-1}\) for the ordinary matrix position with sites \(x,y\).
 The [dyadic word](../claims/Yin_C_A2870_v2.md#statement) is a product of coordinate translations, sign changes, permutations and reflections with normal vector \((1,1,1,1)/2\) in four coordinates.
 The [archimedean matrix price](../claims/Yin_C_A2871_v1.md#statement) at distance one has width \(1+u/2\) at scale \(u\), so its power sum uses the exponent \(u/(1+u/2)\).
+The [carry](../claims/Yin_C_A2872_v1.md#digits-noise-and-carries) is the integer quotient by the modulus with remainder between zero and one less than the modulus.
+The [copied index](../claims/Yin_C_A2874_v1.md#price-of-a-copied-index) puts each maximal minor on the diagonal at its row set.
+A [balanced selection](../claims/Yin_C_A2874_v1.md#finite-selections) takes the same positive number of translates of each input type.
+The [lift count](../claims/Yin_C_A2875_v1.md#a-sufficient-test-by-counting-bases) is the number of nonzero output minors projecting onto a given nonzero input minor under the chosen signed left inverse.
+The [absolute dyadic height](../claims/Yin_C_A2876_v1.md#statement) for orthonormal dyadic columns is the negative of the minimum valuation at two of their nonzero maximal minors.
+A [negative relation](../claims/Yin_C_A2877_v1.md#statement) has negative sign in the coefficients of the adjacency \(A\) in \(3-A\).
+The [weighted lift probabilities](../claims/Yin_C_A2879_v1.md#statement) are proportional to absolute minors within the fiber of a given input basis.
+The [single-column price](../claims/Yin_C_A2880_v1.md#a-single-coefficient-at-two-sites) is \(\log(\|q\|_p/\|q\|_2)\) for the full list of coefficients, with \(p=u/(1+u/2)\) at scale \(u>0\).
 
 ### Approximate groups and the trace norm
 

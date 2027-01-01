@@ -707,6 +707,13 @@ On an ergodic background, [C2863](../claims/Yin_C_A2863_v1.md#statement) gives t
 For a Bernoulli background the strict saving can also be realized without a given environment.
 These implications do not decide whether the savings at one fixed integral matrix can be unbounded on a torsion-free group.
 
+[C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information) gives a finite test even with independent uniform output residues at every modulus.
+Take the sum of six independent centered uniform variables of interval length one at each input.
+For an injective matrix the same field of integer parts of the output works at every precision.
+The quantity to bound is how much information earlier integer parts give about the next residue after the earlier residues are supplied.
+For the singular version with every finite set of output rows independent over the reals, use the bounded noise and subtract the kernel trace times the logarithm of the modulus.
+After including the entropy of the next carry and the input normalization, the comparison with the regular logarithm has an explicit error tending to zero as the number of uniform summands increases.
+
 ### What the arithmetic tensor comparisons measure
 
 For the proposed use of [the height inequality on ordinary tensor powers](../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=15), the two sites have geometric price equal to the logarithm of ordinary rank at unit separation.
@@ -736,13 +743,49 @@ Their finite prices agree and their archimedean prices approach each other unifo
 The difference of initial slopes tends to minus infinity.
 The convolution sizes grow in this example, so these comparisons do not give a counterexample at bounded complexity.
 
-### Two small support tests
+[C2874](../claims/Yin_C_A2874_v1.md#decision-reviewed-copied-index) uses [the determinant tensor](../literature/pdf/Ope26j.pdf#page=97) with an extra operation.
+Copy the row set indexing a maximal minor to two sites and apply the price to the resulting diagonal matrix.
+At scale two the centered expression for an array \(V\) with maximal minors \(w(V)\) is
+\[
+             \Phi_1(V)=\log\frac{\|w(V)\|_1}{\|w(V)\|_2}.
+\]
+It is unchanged by a change of column basis.
+For the injective signed tests it suffices to bound the increase per column under convolution for **one** choice of equally many translates of each column of each orthogonal word.
+In fact [the explicit formula](../claims/Yin_C_A2874_v1.md#an-explicit-calibration-at-every-scale) at any one fixed positive scale recovers the full omitted-zero logarithm by adjoining a free incidence matrix and subtracting a known term.
+The error estimate is uniform in the regularization, so the kernel term can be removed before taking the limit.
+
+[C2875](../claims/Yin_C_A2875_v1.md#decision-reviewed-lift-counts) shows why merely counting lifts of nonzero minors in a signed inverse can lose arbitrarily much per column on every selection, even for one boundedly invertible operator.
+[C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity of the price difference on balanced sets and a uniform bound on the absolute dyadic height per column by choice of translates.
+[C2879](../claims/Yin_C_A2879_v1.md#decision-reviewed-weighted-lifts) shows that the lower estimate by agreement of two lifts can still lose arbitrarily much per column when sampling by absolute minor size.
+The signed sums in those fibers can be much smaller than the absolute sums.
+
+[C2880](../claims/Yin_C_A2880_v1.md#decision-reviewed-single-column) dispenses with the incidence matrix and uses one column at a time.
+For a nonzero column \(q\), let \(H(q)\) be the Rényi entropy of order one half of the probabilities \(|q_x|^2/\|q\|_2^2\) on its coefficients.
+For every injective input \(T\) of size \(k\) the exact formula is
+\[
+  \sup_{d,Q}\frac1{kd}\sum_{i=1}^{kd}
+     \big(H(T^{\oplus d} Qe_i)-H(Qe_i)\big)
+        = 2\log K_1(T)-2\mathcal P_G(T)/k ,
+\]
+where \(K_1(T)\) is the largest absolute column sum and the words may use the free product extension of C2870 v2.
+To see why the two extremes agree in this formula, a small prescribed component can be dispersed over many copies.
+On a fraction of the columns approaching one this determines the ratio of the absolute sums to arbitrary precision while changing the Hilbert norms arbitrarily little.
+[The regularized formula](../claims/Yin_C_A2880_v1.md#a-single-coefficient-at-two-sites) handles arbitrary kernels with the same original complexity.
+A uniform bound on the corrected mean remains open.
+
+### Scalars with identity coefficient three
 
 [C2866](../claims/Yin_C_A2866_v1.md#statement) characterizes signed trinomial squares in the positive injective class with identity coefficient three and other coefficients in \(\{0,\pm1\}\).
 Positivity already forces the required sign for three distinct inverse pairs forming a triangle.
 The full class includes examples outside the squares.
 For signed trinomials [C2867](../claims/Yin_C_A2867_v1.md#statement) shows that the translation variation of adjacent resolvent differences multiplied pointwise retains the full logarithmic loss after weighting.
 This leaves open the effect of summing several products with signs before taking absolute values.
+
+For a positive injective scalar \(3-\sum_s\sigma_s s\) with \(d\) distinct nonidentity letters in inverse pairs, [C2877](../claims/Yin_C_A2877_v1.md#decision-reviewed-negative-returns) forces a relation of negative sign in the \(\sigma_s\).
+Its length is at most \(8,5,4,3\) for \(d=4,6,8,\ge10\), respectively.
+For two inverse pairs [C2873](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) gives the lower bound \(-4-2\log(1+\sqrt2)\) when there is any nonempty freely reduced relation through length five, and nonnegativity if the support subgroup has infinite abelianization.
+[C2878](../claims/Yin_C_A2878_v1.md#decision-reviewed-normal-square) gives nonnegativity also when the square of either generator generates a normal cyclic subgroup.
+Here positivity alone forces amenability of the support subgroup.
 
 ## Subgroup expectations and Fourier coefficients
 
