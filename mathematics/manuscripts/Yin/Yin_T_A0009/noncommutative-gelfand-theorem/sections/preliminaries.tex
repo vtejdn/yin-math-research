@@ -268,14 +268,16 @@ Since $\overline{f}+\mathrm{i}^{-k}g=\mathrm{i}^{-k}(g+\mathrm{i}^k\overline{f})
  =\cQ_{\cG}\bigl(\mathrm{i}^{-k}(g+\mathrm{i}^k\overline{f})\bigr)
  =\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr).
 \]
-Because $\cQ_{\cG}$ is real-valued, taking complex conjugates in \eqref{eq:polarized-product} and re-indexing $m\equiv -k\pmod{4}$ yields, for every $x\in K$,
+For every $x\in K$, by \eqref{eq:polarized-product} and the fact that $\cQ_{\cG}$ is real-valued,
 \begin{align*}
  \overline{(f\star g)(x)}
- &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr)(x)
-  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^{-k}g\bigr)(x)\\
+ &=\frac{1}{4}\sum_{k=0}^3\overline{\mathrm{i}^k\,\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr)(x)}
+  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(g+\mathrm{i}^k\overline{f}\bigr)(x)\\
+ &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^{-k}\,\cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^{-k}g\bigr)(x)\\
  &=\frac{1}{4}\sum_{m=0}^3\mathrm{i}^m\,\cQ_{\cG}\bigl(\overline{f}+\mathrm{i}^m\overline{\overline{g}}\bigr)(x)
-  =(\overline{g}\star\overline{f})(x).
+  =(\overline{g}\star\overline{f})(x),
 \end{align*}
+where the fourth equality uses the re-indexing $m\equiv -k\pmod{4}$.
 Setting $g=1$ then gives $(f\star 1)(x)=\overline{(1\star\overline{f})(x)}=f(x)$, proving \eqref{eq:star-basic-identities}.
 \end{proof}
 
