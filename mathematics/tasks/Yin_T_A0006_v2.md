@@ -134,6 +134,12 @@ Their modules of finite integral vectors are isomorphic, and every primitive pol
 The divergent scalar generates torsion in its support subgroup.
 Thus these comparisons leave out information needed for the real norm bound.
 
+In [C2928](../claims/Yin_C_A2928_v1.md#decision-reviewed-free-translation) the fraction of input labels with matching left and right actions can approach one at size two, with growing coefficient bound.
+Before adjoining the free translation, the specified mixed matrix norms agree.
+After adjoining it, the paired integral modules, integer regular ranks, formal determinant integrality and the unit Smith factors of the vector tests persist.
+The two Rayleigh quotients then have exponentially different growth.
+The example still omits some individual translations, including the involution on the divergent side.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
