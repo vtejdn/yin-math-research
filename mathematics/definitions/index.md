@@ -195,6 +195,7 @@ The [coefficient array and its map back to convolution](../claims/Yin_C_A2870_v2
 The [dyadic word](../claims/Yin_C_A2870_v2.md#statement) is a product of coordinate translations, sign changes, permutations and reflections with normal vector \((1,1,1,1)/2\) in four coordinates.
 The [archimedean matrix price](../claims/Yin_C_A2871_v1.md#statement) at distance one has width \(1+u/2\) at scale \(u\), so its power sum uses the exponent \(u/(1+u/2)\).
 The [carry](../claims/Yin_C_A2872_v1.md#digits-noise-and-carries) is the integer quotient by the modulus with remainder between zero and one less than the modulus.
+The [loss from summing individual carries](../claims/Yin_C_A2891_v1.md#two-orders-of-summation) is the limit of their total information minus the sum of their individual limits, with the residues of all earlier sites already given.
 The [copied index](../claims/Yin_C_A2874_v1.md#price-of-a-copied-index) puts each maximal minor on the diagonal at its row set.
 A [balanced selection](../claims/Yin_C_A2874_v1.md#finite-selections) takes the same positive number of translates of each input type.
 The [lift count](../claims/Yin_C_A2875_v1.md#a-sufficient-test-by-counting-bases) is the number of nonzero output minors projecting onto a given nonzero input minor under the chosen signed left inverse.

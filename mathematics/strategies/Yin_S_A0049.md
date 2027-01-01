@@ -87,11 +87,12 @@ This root route studies the omitted-zero Fuglede–Kadison logarithm $\mathcal P
    Almost all columns can nearly maximize their absolute norm ratios while still approaching the worst mean Hilbert logarithm.
    [C2875](../claims/Yin_C_A2875_v1.md#decision-reviewed-lift-counts) and [C2879](../claims/Yin_C_A2879_v1.md#decision-reviewed-weighted-lifts) exclude estimates by agreement of two lifts within a signed fiber, sampled uniformly or by magnitude.
    [C2876](../claims/Yin_C_A2876_v1.md#decision-reviewed-height-and-subsets) rules out submodularity on balanced choices and control of the absolute dyadic height by taking more translates.
-   Test whether one can control the mean entropy increase after each four-coordinate reflection by an additive quantity that cancels on composition.
-   A cost proportional to the number of reflections would still depend on the input word used to approximate the spectrum.
-   [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information) gives a second test with one fixed field of bounded integer parts on injective inputs.
-   Bound the conditional information about the next residue by the earlier integer parts, uniformly over precision and finite pasts.
-   In the version with bounded noise retain the kernel slope.
+   [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
+   For the tree lift, low priorities cost nothing in this difference.
+   Contributions at large distances require at least linearly many conditioning carries even with all earlier residues supplied.
+   No bound on their number suffices at a fixed input and precision in the example of C2891 (8).
+   Estimate the signed change of dependence across the boundary of the finite observation set when one residue is revealed.
+   Keep the full set of carries, the original size dependence and the kernel correction in the noisy version.
 2. **Test the remaining short supports.**
    For identity coefficient three, apply the two-coset inequalities of C2866 to configurations outside the isolated triangle and look for the short-vector criterion or a direct estimate when every nonzero integral energy is at least three.
    For two inverse pairs [C2873](../claims/Yin_C_A2873_v1.md#decision-reviewed-two-pair-words) bounds the loss through length five and for infinite abelianization.

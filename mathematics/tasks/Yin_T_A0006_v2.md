@@ -714,6 +714,13 @@ The quantity to bound is how much information earlier integer parts give about t
 For the singular version with every finite set of output rows independent over the reals, use the bounded noise and subtract the kernel trace times the logarithm of the modulus.
 After including the entropy of the next carry and the input normalization, the comparison with the regular logarithm has an explicit error tending to zero as the number of uniform summands increases.
 
+[C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) separates the earlier carries one at a time.
+The sum of the limiting contributions of individual pairs costs at most the conditional entropy of the carries.
+The limit of the sums can exceed this sum by an arbitrarily large amount per coordinate on torsion-free groups as the matrix size grows.
+In the tree construction, a nonzero contribution from distance \(l\) requires at least a constant times \(l\) earlier carries, even when all earlier residues are given.
+One may discard the small priorities when measuring the difference of the two limits.
+After correction for the kernel, a bound on this difference in the two original complexity parameters would yield the uniform determinant bound.
+
 ### What the arithmetic tensor comparisons measure
 
 For the proposed use of [the height inequality on ordinary tensor powers](../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=15), the two sites have geometric price equal to the logarithm of ordinary rank at unit separation.
