@@ -1004,3 +1004,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Alf71 unaudited discovery overview](Alf71/readme.md#unaudited-discovery-overview) | Compact convex sets, continuous affine functions, Choquet and Bauer simplexes, and Kadison's representation theorem (Theorem II.1.8). |
 | [AS01 unaudited discovery overview](AS01/readme.md#unaudited-discovery-overview) | State spaces of $C^*$- and von Neumann algebras, order-unit/base-norm duality, Kadison representation (Theorem 1.20, Proposition 2.3), and orientations. |
 | [Kad51 unaudited discovery overview](Kad51/readme.md#unaudited-discovery-overview) | Functional representation of Archimedean order-unit spaces over state spaces and extreme ideals (Lemma 2.5, Theorem 2.1). |
+| [Has16 unaudited discovery overview](Has16/readme.md#unaudited-discovery-overview) | Full and reduced amalgamated free products, the canonical quotient and a Kasparov module on reduced words. |
