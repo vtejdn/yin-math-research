@@ -358,6 +358,10 @@ Under integral ranks, [C2946](../claims/Yin_C_A2946_v1.md#decision-reviewed-reve
 Without a cutoff the comparison uses the integral of the distance of the center-valued small spectral count to the nearest of zero and one.
 For a fixed minimal failure, if the reversed costs of an inverse entry at every generator are simultaneously negligible along a sequence of cutoffs, some tracial state supported on the amenable radical gives \(B\) nullity at least one.
 This is impossible for a group with trivial amenable radical.
+[C2949](../claims/Yin_C_A2949_v1.md#decision-reviewed-conditional-row-split) gives a separate estimate without integral ranks.
+If after one deletion the remaining labels fail to generate modulo the subgroup of finite conjugacy classes, split the deleted row or column into its \(m\) occupied cosets as there.
+The conditional count above \(1-1/m\) has integrable excess, so the two quantiles detect at least \(1/(m-1)\) of the truncated loss up to bounded additive error.
+Under integral ranks, the supremum of the reversed costs over all group elements for each inverse entry detects at least \(1/m\) of that loss up to bounded error.
 
 ## The signed Brownian integral
 

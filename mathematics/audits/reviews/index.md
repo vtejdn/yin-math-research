@@ -2914,6 +2914,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2936](Yin_R_A2936_v1.md) | Conditional medians, reversed ratios and the generator test in C2946 v1 | [v1](Yin_R_A2936_v1.md) |
 | [Yin_R_A2937](Yin_R_A2937_v1.md) | Fourth moments in an interval of word costs | [v1](Yin_R_A2937_v1.md) |
 | [Yin_R_A2938](Yin_R_A2938_v1.md) | Periodic automorphisms and the scaled Gram identity | [v1](Yin_R_A2938_v1.md) |
+| [Yin_R_A2939](Yin_R_A2939_v1.md) | Conditional spectral counts after splitting one row | [v1](Yin_R_A2939_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
