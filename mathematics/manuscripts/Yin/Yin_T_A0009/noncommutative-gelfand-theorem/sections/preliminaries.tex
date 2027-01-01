@@ -3,7 +3,7 @@
 
 \subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
 
-Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$ (in particular $1\ne 0$), $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
+Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
 We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, its positive cone by $\cA_+:=\{b^*b\mid b\in\cA\}$, and the positive cone of $2\times 2$ matrices over $\cA$ by $M_2(\cA)_+:=\{D^*D\mid D\in M_2(\cA)\}$.
 For $a,b\in\cA_{\mathrm{sa}}$, we write $a\le b$ (or $b\ge a$) when $b-a\in\cA_+$.
 
@@ -75,7 +75,7 @@ Moreover:
 \end{equation}
 \item for every $\Theta\in\Aff(B^3,K)$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$;
 \item $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$ and $f\in\Aff(K)$;
-\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, the map $\Theta(U\,\cdot\,U^*)\colon B^3\rightarrow K$ given by $\rho\mapsto\Theta(U\rho U^*)$ belongs to $\Aff(B^3,K)$ and satisfies $(\Theta(U\,\cdot\,U^*))^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
+\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, the map $\Theta^U\colon B^3\rightarrow K$ given by $\Theta^U(\rho):=\Theta(U\rho U^*)$ belongs to $\Aff(B^3,K)$ and satisfies $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
 \end{enumerate}
 \end{lemma}
 
@@ -111,14 +111,15 @@ Uniqueness in \eqref{eq:matrix-pullback} gives $\Theta_x^\#(f)=f(x)I_2$.
 
 (v) Let $U\in U(2)$ and $\rho=M^*M\in B^3$ with $M\in M_2(\C)$.
 We have $U\rho U^*=(MU^*)^*(MU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$.
-Thus $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$, so $\Theta(U\,\cdot\,U^*)\in\Aff(B^3,K)$.
+Thus $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$, so $\Theta^U\in\Aff(B^3,K)$.
 For every $\rho\in B^3$,
 \[
- f\bigl(\Theta(U\rho U^*)\bigr)
+ f\bigl(\Theta^U(\rho)\bigr)
+ =f\bigl(\Theta(U\rho U^*)\bigr)
  =\Tr_2\bigl(U\rho U^*\Theta^\#(f)\bigr)
  =\Tr_2\bigl(\rho\,U^*\Theta^\#(f)U\bigr).
 \]
-Uniqueness in \eqref{eq:matrix-pullback} yields $(\Theta(U\,\cdot\,U^*))^\#(f)=U^*\Theta^\#(f)U$.
+Uniqueness in \eqref{eq:matrix-pullback} yields $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$.
 \end{proof}
 
 \subsection{Norms and products induced by affine maps from \texorpdfstring{$B^3$}{B3}}\label{subsec:bloch-functionals}
@@ -127,7 +128,7 @@ With the matrix pullback $\Theta^\#(f)$ in hand, we associate to any unitarily i
 
 \begin{definition}\label{def:probe-norm-and-envelope}
 Let $K$ be a compact convex space.
-We say that a subset $\cG\subseteq\Aff(B^3,K)$ is \emph{unitarily invariant} if $\Theta(U\,\cdot\,U^*)\in\cG$ for every $\Theta\in\cG$ and every $U\in U(2)$.
+We say that a subset $\cG\subseteq\Aff(B^3,K)$ is \emph{unitarily invariant} if $\Theta^U\in\cG$ for every $\Theta\in\cG$ and every $U\in U(2)$.
 Whenever $\cG\subseteq\Aff(B^3,K)$ contains all constant maps $\{\Theta_x\mid x\in K\}$, we define $\|\cdot\|_{\cG}$ on $\Aff(K)$ by
 \begin{equation}\label{eq:probe-norm}
  \|f\|_{\cG}:=\sup_{\Theta\in\cG}\|\Theta^\#(f)\|
@@ -215,12 +216,12 @@ For the second equality, taking $u=e_1$ yields
 \]
 For the reverse inequality, let $\Theta\in\cG$ and let $u=\binom{u_1}{u_2}\in\C^2$ be a unit vector with $\Theta(uu^*)=x$.
 Set $U:=\bigl(\begin{smallmatrix}u_1&-\overline{u}_2\\u_2&\overline{u}_1\end{smallmatrix}\bigr)\in U(2)$, so that $Ue_1=u$.
-By unitary invariance of $\cG$, we have $\Theta(U\,\cdot\,U^*)\in\cG$, and $\Theta(U e_1 e_1^* U^*)=\Theta(uu^*)=x$.
+By unitary invariance of $\cG$, we have $\Theta^U\in\cG$, and $\Theta^U(e_1 e_1^*)=\Theta(uu^*)=x$.
 Using Lemma~\ref{lem:bloch-pullback}\textup{(v)}, we obtain
 \[
  \bigl\|\Theta^\#(f)u\bigr\|_2^2
  =\bigl\|U^*\Theta^\#(f)Ue_1\bigr\|_2^2
- =\bigl\|(\Theta(U\,\cdot\,U^*))^\#(f)e_1\bigr\|_2^2
+ =\bigl\|(\Theta^U)^\#(f)e_1\bigr\|_2^2
  \le\cQ_{\cG}(f)(x).
 \]
 This proves \eqref{eq:envelope-equivalences}.
@@ -317,15 +318,15 @@ Choose $\omega\in\C$ with $|\omega|=1$ such that
  =\bigl(r_1(\Theta)^2+r_2(\Theta)^2\bigr)^{1/2},
 \]
 and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
-By unitary invariance of $\cG$, we have $\Theta(U\,\cdot\,U^*)\in\cG$, and $\Theta(Ue_1 e_1^*U^*)=\Theta(e_1 e_1^*)=x$.
+By unitary invariance of $\cG$, we have $\Theta^U\in\cG$, and $\Theta^U(e_1 e_1^*)=\Theta(Ue_1 e_1^*U^*)=\Theta(e_1 e_1^*)=x$.
 By Lemma~\ref{lem:bloch-pullback}\textup{(v)},
 \[
- r_1\bigl(\Theta(U\,\cdot\,U^*)\bigr)+\mathrm{i}r_2\bigl(\Theta(U\,\cdot\,U^*)\bigr)
- =e_2^*(\Theta(U\,\cdot\,U^*))^\#(h)e_1
+ r_1(\Theta^U)+\mathrm{i}r_2(\Theta^U)
+ =e_2^*(\Theta^U)^\#(h)e_1
  =e_2^*U^*\Theta^\#(h)Ue_1
  =\overline{\omega}\bigl(r_1(\Theta)+\mathrm{i}r_2(\Theta)\bigr)\in[0,\infty).
 \]
-Thus $r_2\bigl(\Theta(U\,\cdot\,U^*)\bigr)=0$ and $r_1\bigl(\Theta(U\,\cdot\,U^*)\bigr)^2=r_1(\Theta)^2+r_2(\Theta)^2$.
+Thus $r_2(\Theta^U)=0$ and $r_1(\Theta^U)^2=r_1(\Theta)^2+r_2(\Theta)^2$.
 Taking suprema in \eqref{eq:scalar-envelope-formula} yields \eqref{eq:real-envelope-chord}.
 
 (ii) Let $h\in\cU_{\cG}(f)$ and $x\in K$.
@@ -387,11 +388,12 @@ Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback
 
 For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$ we have
 \[
- \Theta_\Phi(U\rho U^*)(a)
+ \Theta_\Phi^U(\rho)(a)
+ =\Theta_\Phi(U\rho U^*)(a)
  =\Tr_2\bigl(U\rho U^*\Phi(a)\bigr)
  =\Tr_2\bigl(\rho\,U^*\Phi(a)U\bigr)
  =\Theta_{U^*\Phi(\cdot)U}(\rho)(a),
 \]
-so $\Theta_\Phi(U\,\cdot\,U^*)=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
+so $\Theta_\Phi^U=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
 Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\varphi(\cdot)I_2\in S_2(\cA)$, and $\Theta_{\varphi(\cdot)I_2}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\varphi(\cdot)I_2}\in\cG(\cA)$.
 \end{proof}
