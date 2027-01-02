@@ -200,7 +200,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3043](../claims/Yin_C_A3043_v1.md#decision-reviewed-finite-specialization) gives finite tests for the specialization, including a computable fraction of the length radius for the groups under consideration.
    [C3044](../claims/Yin_C_A3044_v1.md#decision-reviewed-uniform-integrals) uses the uniform scalar bounds of [C2709](../claims/Yin_C_A2709_v1.md#decision-reviewed-minor-scales) to control the integral up to the sharp rank at those lengths.
    This rules out the growth required by [C2712](../claims/Yin_C_A2712_v1.md#decision-reviewed-reflected-approximation) there.
-   For a matrix with several occurrences of the smooth coefficient, test the subspace given by its rational equations before the scalar acts and compare the rank loss with all substitutions over the lamp group.
+   [C3045](../claims/Yin_C_A3045_v1.md#decision-reviewed-polynomial-action) gives a rank lower bound from every measurable substitution over the normal subgroup, together with the logarithmic bound up to that rank.
+   In particular a nonconstant polynomial in the smooth coefficient between a single column and row has the full estimate.
+   For two repeated scalar entries examine the equality case of the half-dimensional comparison, including the effect of exchanging the two lamp pairs.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.

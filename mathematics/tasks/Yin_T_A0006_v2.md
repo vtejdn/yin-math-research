@@ -1750,6 +1750,11 @@ For scalar integral Schur complements of bounded size and coefficient sum, a rel
 Thus the growth in [C2712 (1)](../claims/Yin_C_A2712_v1.md#a-sufficient-test-for-negative-uniformity) cannot occur there.
 For the full smooth system the portion beyond the largest \(\lceil k/2\rceil\) units of trace can still have infinite negative logarithmic integral.
 
+Under the same group and length hypotheses, [C3045](../claims/Yin_C_A3045_v1.md#decision-reviewed-polynomial-action) treats \(A+B\Phi(D)C\) for rational \(A,B,C\) and a polynomial matrix with positive row degrees and invertible leading rows over the lamp field.
+Rank loss is bounded using arbitrary affiliated substitutions over the lamp subgroup.
+When \(B\) is one column and \(C\) one row, the rank equals the smaller of the ranks of \([A\ B]\) and the vertical stack of \(A,C\).
+The estimate then controls the entire negative logarithmic integral omitting zero, with the same type of parameter cost.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
