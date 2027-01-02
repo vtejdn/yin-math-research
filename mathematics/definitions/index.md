@@ -282,6 +282,8 @@ Its logarithmic loss charges a kernel, while the formula for the original pair a
 [C2987](../claims/Yin_C_A2987_v1.md#square-integral-input) multiplies the normalized loss by the matrix size to compare the original summed logarithms.
 The [rows in C2988](../claims/Yin_C_A2988_v1.md#short-words-fixing-a-prescribed-finite-state) translate the ratios from the first position and use words fixing the specified finite state.
 [C2989](../claims/Yin_C_A2989_v1.md#a-single-matrix-of-differences) uses the orbit size of the coefficient tuple and the summed logarithmic loss.
+[C2990](../claims/Yin_C_A2990_v1.md#a-rectangular-test) uses a common denominator for the regular ranks of integral matrices over the subgroup of displacements.
+[C2991](../claims/Yin_C_A2991_v1.md#two-arrays-in-one-action) compares two choices of the rows for one action.
 
 ### Twists and the two reductions
 

@@ -2958,6 +2958,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2980](Yin_R_A2980_v1.md) | Independent review of the bounded loss over the periodic subgroup in C2987 | [v1](Yin_R_A2980_v1.md) |
 | [Yin_R_A2981](Yin_R_A2981_v1.md) | Independent review of short returns and rank growth in C2988 | [v1](Yin_R_A2981_v1.md) |
 | [Yin_R_A2982](Yin_R_A2982_v1.md) | Independent review of the loss estimate using one array of differences in C2989 | [v1](Yin_R_A2982_v1.md) |
+| [Yin_R_A2983](Yin_R_A2983_v1.md) | Independent review of the bounded denominator and uniform loss in C2990 | [v1](Yin_R_A2983_v1.md) |
+| [Yin_R_A2984](Yin_R_A2984_v1.md) | Independent review of two selections for the same scalar input in C2991 | [v1](Yin_R_A2984_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

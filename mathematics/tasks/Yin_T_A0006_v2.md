@@ -1474,6 +1474,14 @@ On a torsion-free input the first alternative would give a divergent Gram matrix
 In the other alternative [C2989](../claims/Yin_C_A2989_v1.md#decision-reviewed-row-loss) bounds the loss in passing to \(K\) by the logarithm of this one square, without any bound on site supports.
 For two cosets the difference has logarithm zero by torsion-freeness.
 The argument gives no occurrence of a noninteger rank and leaves the logarithm of larger squares to be controlled.
+
+[C2990](../claims/Yin_C_A2990_v1.md#decision-reviewed-rectangular-bound) obtains a computable bound independent of the number of sites for permutations with all site orbits infinite, locally indicable lamps and any commuting action of a sofic group.
+The quadratic inequality is still required.
+A bounded denominator on ranks allows a rectangular test with extra rows.
+[C2991](../claims/Yin_C_A2991_v1.md#decision-reviewed-two-selections) shows why a particular choice can matter even for automorphisms of orders three and two.
+For the same scalar input with a bounded condition number one valid selection has logarithm zero, whereas another can carry the logarithm of any prescribed injective integer input.
+Testing all such first arrays is equivalent to the original torsion-free question at each of the two levels.
+For uniform bounds one fixed finitely presented universal group suffices in the construction.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

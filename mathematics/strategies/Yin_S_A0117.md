@@ -80,7 +80,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2987](../claims/Yin_C_A2987_v1.md#decision-reviewed-orbit-loss) separates the bounded loss for the original omitted-zero logarithm and retains the matrix size on the finite-orbit subgroup.
    [C2988](../claims/Yin_C_A2988_v1.md#decision-reviewed-orbit-rows) gives a noninteger rank or a square of differences of size one less than the number of positions.
    [C2989](../claims/Yin_C_A2989_v1.md#decision-reviewed-row-loss) transfers the logarithmic loss to the selected square independently of the number of sites and resolves two positions in the torsion-free case.
-   Test whether a bounded rank denominator suffices with extra rows, and whether the logarithms can vary over different valid selections for the same Gram matrix.
+   [C2990](../claims/Yin_C_A2990_v1.md#decision-reviewed-rectangular-bound) allows a bounded rank denominator with extra rows and removes the number of sites from the comparison with locally indicable lamps.
+   [C2991](../claims/Yin_C_A2991_v1.md#decision-reviewed-two-selections) encodes the whole torsion-free determinant problem in one selection while a second selection on the same input has logarithm zero.
+   Seek a useful simultaneous bound for all the rows in a stack by testing how repeated copies suppress the intersection of their kernels.
+   Keep the individual and uniform questions separate when changing the group.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.
