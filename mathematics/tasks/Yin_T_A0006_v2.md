@@ -1884,6 +1884,18 @@ It has constant coset rank one almost everywhere, group rank \(1/2\) and positiv
 Only the powers \(0,\pm1\) of the inverted generator occur, with infinite support in the other direction.
 The example can satisfy all the strict logarithmic Fourier relaxations above, where no real example has these rank and moment properties.
 
+[C3069](../claims/Yin_C_A3069_v1.md#decision-reviewed-finite-cosets) permits arbitrary support on one coset of a normal lattice in a torsion-free finite cyclic extension.
+When the extension admits the specified invariant integer homomorphism, \(N\ge1\) terms on the remaining cosets and \(N-1\) continuous derivatives on the first force an open set of full coset rank.
+This order is sharp even for an infinite cyclic group.
+The homomorphism exists at squarefree index, and the two-coset test using one generator works at any index.
+In the infinite cyclic quotient case a nonzero finite coefficient on one of two cosets gives a logarithmic lower bound even with an arbitrary bounded coefficient on the other.
+
+[C3070](../claims/Yin_C_A3070_v1.md#decision-reviewed-one-input) treats a finite cyclic quotient with an invariant integer homomorphism taking the lift power to a unit modulo the index.
+For \(P+b g c\) over the rational division closure, \(g\) may be a single smooth coefficient on the lattice divided by a Laurent polynomial.
+If the derivative series in C3067 diverges at order \(q\) and the output has finite negative logarithmic moment at that order, the rank is integral.
+When \(g\) lies outside the Laurent fraction field, the rank equals the smaller of the two augmented ranks in C3070 (2).
+This gives a test for divergence at order one and does not supply the needed finiteness.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

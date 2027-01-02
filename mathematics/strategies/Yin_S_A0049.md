@@ -218,8 +218,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3067](../claims/Yin_C_A3067_v1.md#decision-reviewed-real-minors) gives the sharp integer rank criterion at any positive moment order for real coefficients on all the inversion extensions.
    It uses even rank over the formal Laurent field at \(s^2=-1\).
    [C3068](../claims/Yin_C_A3068_v1.md#decision-reviewed-complex-rank) shows why the real assumption matters, by a complex dyadic example of rank one half with a square root positive count and only three powers of the inverted generator.
-   Examine complex coefficients with arbitrary support on just one coset and finitely many terms on the others.
-   Test whether following a circle fixed by the cyclic quotient can give an obstruction at a finite derivative order in this case.
+   [C3069](../claims/Yin_C_A3069_v1.md#decision-reviewed-finite-cosets) forces an open set of full coset rank for one smooth coefficient and \(N\) finite terms on the remaining cosets, already at \(N-1\) continuous derivatives, under its distinct residue condition.
+   [C3070](../claims/Yin_C_A3070_v1.md#decision-reviewed-one-input) recovers the single occurrence rank formula under a moment condition at a finite cyclic quotient with the coprimality hypothesis.
+   Determine which quotient hypotheses are needed by testing the passage to a larger abelian normal subgroup and separating a full-rank open set from full rank almost everywhere.
+   The rank test alone supplies no bound on the positive count at the smallest scales.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
