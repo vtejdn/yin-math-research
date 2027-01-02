@@ -1743,6 +1743,13 @@ Under determinant class there, the logarithms counting zero satisfy the same com
 For a torsion-free abelian normal subgroup containing the six lamps, C3042 gives a finite integral of the negative log part on the largest \(\lceil k/2\rceil\) units of trace of the difference of a rational matrix from \(D I_k\).
 In particular the scalar difference from any rational element in that extension is injective with finite logarithm.
 
+[C3043](../claims/Yin_C_A3043_v1.md#decision-reviewed-finite-specialization) gives computable finite tests for making one such specialization.
+Under the length conditions of C3035, [C3044](../claims/Yin_C_A3044_v1.md#decision-reviewed-uniform-integrals) bounds the same integral at marks of length at most a fixed fraction of \(R\).
+For a fixed form with integer parameters the cost is at most logarithmic in two plus their maximum modulus.
+For scalar integral Schur complements of bounded size and coefficient sum, a relative trace square norm error at most \(e^{-T}\) on any projection \(E\) implies \(T\,\mathrm t(E)\le C\) at those lengths.
+Thus the growth in [C2712 (1)](../claims/Yin_C_A2712_v1.md#a-sufficient-test-for-negative-uniformity) cannot occur there.
+For the full smooth system the portion beyond the largest \(\lceil k/2\rceil\) units of trace can still have infinite negative logarithmic integral.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

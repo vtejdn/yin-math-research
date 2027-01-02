@@ -3012,6 +3012,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3034](Yin_R_A3034_v1.md) | Independent review of the original induced actions and the permutation extensions in C3040 | [v1](Yin_R_A3034_v1.md) |
 | [Yin_R_A3035](Yin_R_A3035_v1.md) | Independent review of simultaneous subspace specialization in C3041 | [v1](Yin_R_A3035_v1.md) |
 | [Yin_R_A3036](Yin_R_A3036_v1.md) | Independent review of sharp separation from the smooth coefficient in C3042 | [v1](Yin_R_A3036_v1.md) |
+| [Yin_R_A3037](Yin_R_A3037_v1.md) | Independent review of finite tests for simultaneous specialization in C3043 | [v1](Yin_R_A3037_v1.md) |
+| [Yin_R_A3038](Yin_R_A3038_v1.md) | Independent review of uniform integrals at the sharp rank in C3044 | [v1](Yin_R_A3038_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
