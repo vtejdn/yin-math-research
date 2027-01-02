@@ -1138,6 +1138,8 @@ The [word matrices for a general approximation](../claims/Yin_C_A0458_v1.md#gene
 The [monomial model](../claims/Yin_C_A0459_v1.md#statement) tests the site permutations separately from their group coefficients.
 The [dual maximization test](../claims/Yin_C_A0460_v1.md#a-dual-test-using-the-full-subgroup-algebra) fixes an ambient regular projection and varies subgroup projections.
 The [uniform moment estimate](../claims/Yin_C_A0461_v1.md#from-individual-computability-to-uniform-spectral-bounds) specifies both the class of marked groups and the word problem oracle.
+[C3020](../claims/Yin_C_A3020_v1.md#values-and-groups) defines upper and lower semicomputability and the uniform convention.
+The [index test there](../claims/Yin_C_A3020_v1.md#a-fixed-template-and-effective-indices) uses computable many-one reductions for \(\Sigma^0_2\)-completeness.
 The [determinant and sofic radicals](../claims/Yin_C_A0466_v1.md#statement) are intersections of kernels over the indicated classes of quotients of a free group.
 A [local embedding into finite groups](../claims/Yin_C_A0467_v1.md#finite-local-models-of-the-kernel) is required only on the chosen finite set and its indicated products.
 The [lamp degree and regularized logarithm](../claims/Yin_C_A0468_v1.md#statement) are defined for a transitive set of coordinates and an invariant field law.

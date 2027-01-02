@@ -177,8 +177,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3016](../claims/Yin_C_A3016_v1.md#decision-reviewed-recovery) gives exact recovery even far below that length, with exponentially small effects of discrepancies in late moments on all the ratios there.
    [C3017](../claims/Yin_C_A3017_v1.md#decision-reviewed-moving-term) keeps one varying term with known change in the logarithm.
    [C3018](../claims/Yin_C_A3018_v1.md#decision-reviewed-prescribed-divergence) achieves opposite answers with one varying involution after arbitrarily long exact agreement, with computable integer observations on one group.
-   Test whether the auxiliary equations of [C1114](../claims/Yin_C_A1114_v1.md#an-injective-template) have a uniformly bounded computable contribution to the full logarithm at each finite circuit.
-   If so, try to prescribe the entire logarithm from decreasing rational approximations along a single conjugation orbit.
+   [C3019](../claims/Yin_C_A3019_v1.md#decision-reviewed-log-correction) computes the bounded correction to each finite circuit logarithm.
+   [C3020](../claims/Yin_C_A3020_v1.md#decision-reviewed-value-range) prescribes any upper semicomputable nonpositive logarithm along one conjugation orbit with computable integer tests, using torsion.
+   Test whether every finite circuit can retain a bounded inverse in a fixed integral template when the original matrix has one.
+   Compare several free shifts implementing the same permutation to distinguish a single mark by a norm estimate.
+   In the conditional construction of [C1396](../claims/Yin_C_A1396_v1.md#address-blocks), compare an endpoint variable with its rounded projection at each use, retaining the exact small spaces.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**

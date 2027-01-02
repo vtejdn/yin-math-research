@@ -73,6 +73,20 @@ The supporting subgroup has decidable word problem.
 One scalar varies in a single term, and one square matrix varies in a single signed term with at most three terms per row and per column.
 A separate positive scalar uses one varying involution.
 
+[C3019](../claims/Yin_C_A3019_v1.md#decision-reviewed-log-correction) computes the correction to the logarithm in the finite circuit construction from the word problem and the finite data.
+The correction is uniformly bounded.
+The same template thus gives a computable sequence of **finite** logarithms tending to minus infinity.
+[C3020](../claims/Yin_C_A3020_v1.md#decision-reviewed-value-range) gives the full range of \(\mathcal P\) over groups with decidable word problem and finite generating sets.
+It consists exactly of limits of computable nonincreasing rational sequences, allowing \(-\infty\).
+Injective scalar squares on one finitely presented group with decidable word problem already give that range, using [Wagner, Theorem A](../literature/pdf/Wag24--arxiv-v2.pdf#page=1).
+For uniform approximations on varying inputs the word tests must be available uniformly.
+
+On a single sequence of conjugates \(s^e x s^{-e}\) the **nonpositive** part of the range is attained separately by each of three fixed templates.
+One gives scalar squares, one varies only a single term of a scalar, and one varies a single entry of a matrix with at most three signed terms per row and per column.
+For each family the set of indices giving a finite logarithm is \(\Sigma^0_2\)-complete.
+The same families admit a separate finitely presented ambient group retaining only order two as a nontrivial torsion order.
+No simultaneous ambient assertion is used.
+
 For torsion-free groups the passage to one matrix holds if complex strong Atiyah fails.
 Thus individual determinant class throughout that class implies [A0001](Yin_T_A0001_v1.md#contract).
 Individual determinant class on the finitely presented torsion-free universal group implies [A0004](Yin_T_A0004_v2.md#contract).
