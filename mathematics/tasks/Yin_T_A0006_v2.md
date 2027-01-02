@@ -1744,6 +1744,12 @@ At finite rational rank denominator the two groups have equivalent individual in
 Uniform lower bounds for every fixed integral template transfer in both directions at a common finite denominator, with no restriction on the lengths of the labels.
 The separate factor tests for individual finiteness use the joint field of the rank loci.
 
+For the original induced actions, [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) and [C3040](../claims/Yin_C_A3040_v1.md#decision-reviewed-induced-actions) give a choice of the additional permutations for which the comparison group is \(\mathbb Z\wr W\), where \(W\) is the free product just described.
+The rational rank denominators agree even when infinite.
+Individual determinant class is equivalent at finite denominator, and the property of having a bound for every fixed template is equivalent across families at a common finite denominator.
+A bound for one template can use several others.
+This leaves open the transfer from \(W\) to \(\mathbb Z\wr W\).
+
 For the direct trial columns of C1108, [C2798](../claims/Yin_C_A2798_v1.md#more-general-outputs) bounds the number of different binomial weights compatible with the specified short outputs.
 [C2799](../claims/Yin_C_A2799_v1.md#output-condition-and-cost) counts the necessary input positions.
 [C2801](../claims/Yin_C_A2801_v1.md#statement) instead attains

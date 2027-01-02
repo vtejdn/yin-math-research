@@ -197,7 +197,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) gives separation in measure even with unbounded complex parameters, by counting independent coordinates on a limiting graph.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
-   For an action induced before taking quotients, test whether the augmented lamp modules over the kernel can be compared with regular lamps by choosing the additional permutations suitably.
+   [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
+   [C3040](../claims/Yin_C_A3040_v1.md#decision-reviewed-induced-actions) obtains these stabilizers for the original induced actions by choosing the extensions on a tree of sites.
+   With the same denominator hypotheses on the regular wreath product, the two determinant questions now reduce to that product.
+   Test passage from the acting group to its regular wreath product by comparing a matrix with its extreme coefficients in the lamp variables at the actual rank.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
