@@ -90,8 +90,12 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) removes the inverse generation hypothesis when inverse images grow fast enough at noncentral sites with few conjugate stabilizers.
    [C3025](../claims/Yin_C_A3025_v1.md#decision-reviewed-left-translates) needs one common left translation on a finite tuple of sites with the permutation action of the coefficients.
    [C3026](../claims/Yin_C_A3026_v1.md#decision-reviewed-coset-distributions) chooses the rows within one coset by counting images of individual sites, even where this tuple condition fails.
-   Test the last example of C3026 with \(H_+\), where a central site can have a single inverse image at each height despite its infinite orbit under the kernel of the height.
-   Check whether the inverse estimates on successive heights can distinguish the central entries when shifts at a fixed height cannot.
+   [C3048](../claims/Yin_C_A3048_v1.md#decision-reviewed-successor-swap) shows how the stabilizer interchanges the two successors under the exact identity.
+   In particular the distance to each even translate by \(c=b a^{-1}\) grows at most linearly when \(c\) fixes the original Gram.
+   [C3049 v2](../claims/Yin_C_A3049_v2.md#decision-reviewed-even-powers) recovers the full polar loss and a bounded relative loss by this comparison at the next height of \(\Gamma/H_+\).
+   The estimate allows arbitrary line entries and commuting torsion-free labels at nonpositive coset heights with a fixed lower bound.
+   Test whether one can obtain the comparison for arbitrary heights under the quadratic inequality alone by first eliminating the line entries that have the same coset part.
+   For noncommuting coset entries, test how the integrable relative logarithm at even powers controls the lower cut of the average of many translates.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

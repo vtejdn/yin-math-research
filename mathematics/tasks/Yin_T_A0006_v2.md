@@ -1692,6 +1692,18 @@ A decrease of the sum of squared marginal probabilities gives one distribution f
 This can hold without the tuple condition even when a noncentral site has only linear growth.
 Both estimates retain the fixed action and support set in the uniformity assumptions.
 
+[C3048](../claims/Yin_C_A3048_v1.md#decision-reviewed-successor-swap) considers the exact identity \(X=e^d U V^*,\ UU^*=aX,\ VV^*=bX\) for an injective \(X\) with \(d>0\).
+The stabilizer of \(X\) acts on the two orbits of successors modulo changes of square root with integrable relative logarithm.
+There is an equivariant involution interchanging the successors, and a fixed point forces the polar loss \(\eta=d\).
+When \(c=b a^{-1}\) fixes \(X\), changing \(aX\) by \(c^{2n}\) costs at most \(2|n|\eta\) in the trace norm of the logarithm of the absolute relative operator.
+
+[C3049 v2](../claims/Yin_C_A3049_v2.md#decision-reviewed-even-powers) uses a finite matrix of these translates to recover the coefficient rows on distinct right cosets of the fixed subgroup of \(c\).
+An integrable left inverse forces \(\eta=d\) and bounds the relative loss.
+The [zero-index example](../audits/reviews/Yin_R_A3043_v1.md#the-zero-index) shows why the distance bound in v2 also retains the single generator cost \(d\).
+In the last action of C3026 with \(H_+\), allow arbitrary entries on the line and entries in a common torsion-free abelian subgroup at nonpositive heights in the coset orbit.
+Under the exact identity there is a uniform bound for the relative loss to \(J\) at fixed matrix sizes, position count, scale and lower bound on the coset heights.
+There is no bound required on the number of sites or on the action of \(J\) commuting with the shifts.
+
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
 [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
