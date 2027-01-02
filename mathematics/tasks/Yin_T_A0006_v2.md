@@ -1914,6 +1914,15 @@ In conjunction with continuity of marked ranks it detects uniformity.
 The two by two test uses the fixed comparison value one and detects both assertions by itself.
 The spectral measures in both tests are equivalent to circle measure even if the logarithmic integral diverges.
 
+[C3075](../claims/Yin_C_A3075_v1.md#decision-reviewed-trace-column) detects both assertions with one scalar unitary \(V\) on the direct product with two infinite cyclic groups.
+A single column compares all increasing concave functions of the positive relative inverse with sharp bounds.
+The series of nonnegative terms \(\sum_{j\ge1}\tau(V^j)/j\) lies between \(2L_-(A)/k\) and \(2L_-(A)+k\log 2\).
+For injective inputs \(1-V\) has an integral realization of order \(k+1\).
+[C3076](../claims/Yin_C_A3076_v1.md#decision-reviewed-opposite-corrections) compares this series with two entropies.
+The relative entropy of the circle law and the Shannon entropy of the probabilities \(n\|\widehat V_n\|_2^2\) each test both assertions.
+Their sum differs from twice the series by at most twenty when finite.
+Both are infinite on the unrestricted divergent example of C1114.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

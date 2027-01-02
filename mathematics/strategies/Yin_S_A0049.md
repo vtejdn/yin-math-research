@@ -224,7 +224,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3072](../claims/Yin_C_A3072_v1.md#decision-reviewed-square-index) separates the open-set question from the moment test with one finite term at square index.
    [C3073](../claims/Yin_C_A3073_v1.md#decision-reviewed-second-coset) gives a sufficient approximation test on a single region of C3066 without duplicating the integral pivot.
    [C3074](../claims/Yin_C_A3074_v1.md#decision-reviewed-unitaries) measures the logarithmic deviation of C1191 with one scalar unitary and recovers absolute size in a two by two test.
-   Seek one scalar unitary for both assertions by compressing the positive inverse to a single column and estimating the Fourier coefficients in a central variable.
+   [C3075](../claims/Yin_C_A3075_v1.md#decision-reviewed-trace-column) gives the single scalar test over two central variables with a sharp trace comparison at every cutoff.
+   [C3076](../claims/Yin_C_A3076_v1.md#decision-reviewed-opposite-corrections) gives opposite entropy corrections in the angle and in the distribution of Fourier energy.
+   For the finite unitary of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers), test monotonicity at successive powers and whether the same two entropy estimates have forms involving just rational traces.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
