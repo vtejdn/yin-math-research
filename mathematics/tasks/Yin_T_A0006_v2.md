@@ -302,6 +302,16 @@ On arbitrary finite sets of individual columns all normalized inverse moments of
 These moment bounds may depend on the input.
 Allowing torsion, a single evaluation still has infinite loss.
 
+For any prescribed \(M\ge2\), [C3046](../claims/Yin_C_A3046_v1.md#decision-reviewed-translate-sums) and [C3047](../claims/Yin_C_A3047_v1.md#decision-reviewed-cubic-paths) retain both reductions on simple cubic covers with
+\[
+        \sum_{i=1}^m\|Zs_i\xi_i\|^2
+               \ge c_g M^{-7}\sum_{i=1}^m\|\xi_i\|^2
+                      \qquad\left(\sum_i\xi_i=0,\quad m\le M\right)
+\]
+for every list of distinct translates in the evaluation group and for both orientations \(Z\).
+Two cyclic coset partitions give a forest and the sums at its vertices control the individual vectors.
+Chains of invertible blocks can reduce the fraction of singular values below a fixed threshold without changing this bound.
+
 [C2958](../claims/Yin_C_A2958_v1.md#decision-reviewed-all-elements) fixes a finitely presented torsion-free group before prescribing any decreasing nonnegative integrable function.
 At growing sizes there are boundedly invertible cubic biadjacencies \(Y\) with both uniform gaps and the integral finite-column tests.
 After rescaling, the positive and negative logarithms of singular values of \(YsY^{-1}\) both approach the prescribed list in \(L^1\), uniformly over all \(s\ne e\).
@@ -453,6 +463,11 @@ Use the compression of the lower envelope divided by \(R\).
 The error per position is at most the indicated integral plus \((2m)^{-1}\log(m^m/m!)\) and an arbitrarily small tolerance.
 The factorial term can be omitted for consecutive powers starting at zero at infinite table order.
 Only the real comparison holds for all orders.
+
+On the cubic families, [C3047](../claims/Yin_C_A3047_v1.md#decision-reviewed-cubic-paths) gives a bound per position depending only on the girth when no pair of table words is forced to agree.
+It works for all positive operator weights with invertible sum and all correlated paths through any prescribed finite list of spectral precisions.
+The size cost depends on the maximum number of translates.
+On the same inputs, forcing just one pair to agree by extra table tests can recover the full normalized loss in the limiting pair comparison.
 
 [C3009](../claims/Yin_C_A3009_v1.md#decision-reviewed-weight-dimension) gives the leading loss at small overlaps for weights of each size.
 [C3010](../claims/Yin_C_A3010_v1.md#decision-reviewed-integral-enlargement) puts any original \(k\)-square matrix \(B\) on a corner of trace fraction \(1/r\) of an integral \(rk\)-square matrix.

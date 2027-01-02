@@ -140,7 +140,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3011](../claims/Yin_C_A3011_v1.md#decision-reviewed-word-tests) gives small errors at all correlated paths on that enlargement when no two table words are forced to agree.
    Forcing two to agree recovers the original difficulty at a single pair.
    Set aside a lower bound from small comparison errors alone, even at this relative scale.
-   Also test a longer path in the cubic graph to obtain a lower bound on the compressed operator for any prescribed number of translates.
+   [C3046](../claims/Yin_C_A3046_v1.md#decision-reviewed-translate-sums) gives a lower bound of order \(M^{-7}\) for the compression on every list of at most \(M\) distinct translates in the evaluation group, in both orientations of the cubic cover.
+   [C3047](../claims/Yin_C_A3047_v1.md#decision-reviewed-cubic-paths) also limits the small spectral mass, giving a comparison per tensor position bounded in terms of the girth alone when no two table words are forced to agree.
+   Forcing two to agree still retains both original determinant questions on the same cubic inputs.
+   Set aside a bound from this comparison alone even when the size of the list grows.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
