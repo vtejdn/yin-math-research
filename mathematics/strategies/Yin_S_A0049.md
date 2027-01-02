@@ -181,9 +181,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3020](../claims/Yin_C_A3020_v1.md#decision-reviewed-value-range) prescribes any upper semicomputable nonpositive logarithm along one conjugation orbit with computable integer tests, using torsion.
    [C3021](../claims/Yin_C_A3021_v1.md#decision-reviewed-bounded-gates) uses bounded inverses in the endpoint contraction and keeps a lower bound by charging each operand separately.
    [C3022](../claims/Yin_C_A3022_v1.md#decision-reviewed-return-bounds) gives a lower bound for comparing three free shifts and a bounded-inverse formula for the power.
-   Combine these two steps with the [address blocks of C1396](../claims/Yin_C_A1396_v1.md#address-blocks).
-   Check each intermediate read on the exact endpoint spaces, since a second list letter need not preserve the address projections.
-   For a single moving term compare the mixed entries of the marker products to the cost of leaving their common pattern.
+   [C3023](../claims/Yin_C_A3023_v1.md#decision-reviewed-invertible-size) keeps a bounded inverse at every finite circuit with the indicated marker input.
+   [C3024](../claims/Yin_C_A3024_v1.md#decision-reviewed-invertible-orbit) gives an unbounded loss on just one moving entry under the respective rank failure, using the other marker patterns to dominate the mixed terms.
+   A general torsion-free bound on these invertible orbits would therefore already prove the rank assertion.
+   Check which exact label operations of the list construction are lost when all marker spectra are diffuse.
+   In particular test the effect of replacing induced actions by their quotients on the data groups and the cost of allowing long words within each of the two lists.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**

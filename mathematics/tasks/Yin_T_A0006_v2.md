@@ -96,6 +96,14 @@ Neither implication decides the torsion-free questions when the corresponding in
 Adding a residual for each use of the contraction gives a norm comparison with the rounded system.
 [C3022](../claims/Yin_C_A3022_v1.md#decision-reviewed-return-bounds) separates one marked site per period by comparing three free shifts with the same permutation.
 The power read on that event has a bounded-inverse formula, with bounds allowed to depend on the period.
+[C3023](../claims/Yin_C_A3023_v1.md#decision-reviewed-invertible-size) then transfers each boundedly invertible circuit of cost \(N=2k+3s\) to one integral Gram template, with a bounded inverse at each evaluation and spectral mass at least \(b_A(u)/(C N^{1+\varepsilon})\) up to the threshold \(C u^2\).
+It allows order two, or works without torsion under failure of complex strong Atiyah.
+
+[C3024](../claims/Yin_C_A3024_v1.md#decision-reviewed-invertible-orbit) obtains one fixed square matrix with one changing entry \(-s^j x s^{-j}\) and at most three signed terms per row and per column.
+All its evaluations are boundedly invertible, yet for every total computable \(g:\mathbb N_0\to\mathbb N_0\) infinitely many satisfy \(\mathcal P(M_j)<-g(j)\).
+The group can be finitely presented with all torsion of order dividing two.
+In the torsion-free case even the existence of a finite lower bound on each such orbit implies complex strong Atiyah.
+The implication holds separately for finitely generated and finitely presented groups.
 The Task remains active.
 
 ## A Brown radius criterion for both levels
