@@ -175,7 +175,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3014](../claims/Yin_C_A3014_v1.md#decision-reviewed-adelic-coefficients) replaces the norm by the archimedean value with a controlled error, but the geometric and finite-place data before pairing are the same as for the prepared zero input.
    [C3015](../claims/Yin_C_A3015_v1.md#decision-reviewed-single-coordinate) retains both questions using a single identity coefficient after augmentation, including at the critical length.
    [C3016](../claims/Yin_C_A3016_v1.md#decision-reviewed-recovery) gives exact recovery even far below that length, with exponentially small effects of discrepancies in late moments on all the ratios there.
-   Test whether one varying involution on a fixed group allows opposite answers after agreement through any prescribed length, with computable integer coefficients at every finite length.
+   [C3017](../claims/Yin_C_A3017_v1.md#decision-reviewed-moving-term) keeps one varying term with known change in the logarithm.
+   [C3018](../claims/Yin_C_A3018_v1.md#decision-reviewed-prescribed-divergence) achieves opposite answers with one varying involution after arbitrarily long exact agreement, with computable integer observations on one group.
+   Test whether the auxiliary equations of [C1114](../claims/Yin_C_A1114_v1.md#an-injective-template) have a uniformly bounded computable contribution to the full logarithm at each finite circuit.
+   If so, try to prescribe the entire logarithm from decreasing rational approximations along a single conjugation orbit.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
