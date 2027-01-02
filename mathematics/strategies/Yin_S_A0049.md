@@ -212,8 +212,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3063](../claims/Yin_C_A3063_v1.md#decision-reviewed-constant-arc) controls the determinant factor by a smooth nonnegative circle function, provided it has a constant positive arc at zero.
    Its correction keeps the analytic multiplier of that function separate from the function itself.
    [C3064](../claims/Yin_C_A3064_v1.md#decision-reviewed-levels) gives the distance needed to reach a specified value from a flat zero, up to absolute factors.
-   Use this distance for the positive singular values in the region of maximum rank.
-   Test how far one can strengthen the Fourier decay without the comparison, and whether the same two occurrences can give prescribed ranks while retaining the slow positive tail.
+   [C3065](../claims/Yin_C_A3065_v1.md#decision-reviewed-variable-rank) identifies the series deciding when pointwise ranks on the torus can vary with a finite negative logarithmic moment of given order.
+   [C3066](../claims/Yin_C_A3066_v1.md#decision-reviewed-klein-scalar) realizes any scalar rank in \((1/2,1]\) on the Klein bottle group by imposing one central relation on the two-occurrence example.
+   The same rank permits a positive count tending to zero arbitrarily slowly at every strict relaxation of the logarithmic Fourier threshold.
+   For real coefficients test whether the same moment criterion also rules out odd constant rank of the coset matrix by looking at the circle with \(s^2=-1\).
+   For complex coefficients test whether the two characters can exchange with small positive eigenvalues only near isolated zeros of the second angle.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.

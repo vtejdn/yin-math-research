@@ -14,6 +14,8 @@ The [interval density](../audits/literature/Rai22/Yin_U001.md#interval-density) 
 The [extremum for a regular sequence](../audits/literature/Gai18/Yin_U001.md#normalization-and-weights) uses a fixed derivative bound at each order.
 The [one-endpoint normalization](../audits/literature/Gai23/Yin_U001.md#normalized-flat-functions) distinguishes the interval from the whole line and the supremum of the weight terms from their sum.
 [C3064](../claims/Yin_C_A3064_v1.md#distances) computes the distance to a fixed level using the ratios of the derivative bounds and tests the two interval normalizations.
+[C3065](../claims/Yin_C_A3065_v1.md#variable-rank) uses these derivative bounds and the [product cutoff](../audits/literature/Rai22/Yin_U001.md#product-cutoff) to test negative logarithmic moments when the rank varies.
+[C3066](../claims/Yin_C_A3066_v1.md#prescribing-the-rank-and-the-positive-count) uses the same bounds on both circles and the stronger log-convexity condition for the reciprocal.
 
 ### Word factors and covers of balls
 
