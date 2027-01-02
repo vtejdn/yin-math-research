@@ -307,7 +307,9 @@
     "U/Gup26/Yin": 2,
     "U/Bor26/Yin": 2,
     "U/BLT26/Yin": 2,
-    "U/Pey08/Yin": 2
+    "U/Pey08/Yin": 2,
+    "U/CN09/Yin": 2,
+    "U/GMT24/Yin": 2
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",

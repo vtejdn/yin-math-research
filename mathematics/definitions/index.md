@@ -7,6 +7,11 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Word factors and covers of balls
+
+[Factor complexity and right extensions](../audits/literature/CN09/Yin_U001.md#factor-count) use contiguous subwords over a finite alphabet, with the factor set distinguished from the language itself.
+[The two coset covering functions](../audits/literature/GMT24/Yin_U001.md#coset-covering-functions) concern symmetric word balls and distinguish one subgroup from an unrestricted family.
+
 ### Power series on a nonarchimedean disk
 
 The [Gauss norm at a radius](../claims/Yin_C_A2936_v1.md#coefficient-norms-under-substitution) is used for multiplication and analytic composition in C2936.
