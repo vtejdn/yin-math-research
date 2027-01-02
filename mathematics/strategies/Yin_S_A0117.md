@@ -86,8 +86,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2993](../claims/Yin_C_A2993_v1.md#decision-reviewed-independent-words) uses the finite estimate for translates at linear cost and gives a uniform determinant comparison for three positions on one site with torsion-free lamps.
    [C2994](../claims/Yin_C_A2994_v1.md#decision-reviewed-comparison-count) allows a comparison with a finite family of subgroups before counting translates.
    [C2995](../claims/Yin_C_A2995_v1.md#decision-reviewed-central-returns) permits arbitrary commuting automorphisms when the lamp center is torsion-free and the inverse letters generate the acting group as a monoid.
-   Seek a replacement for the returns in C2995 when only part of the acting group consists of inverse words.
-   Test whether growth on a quotient permits a separate estimate before choosing the rows.
+   [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares two cuts by spreading just the ratios between different parts of a partition.
+   [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) removes the inverse generation hypothesis when inverse images grow fast enough at noncentral sites with few conjugate stabilizers.
+   Test simultaneous left translations of the return lists in C2995 into the inverse monoid, especially on the quotients with slower growth.
+   Check the motions of central entries separately, since a common translated choice on the other sites alone does not determine these entries.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

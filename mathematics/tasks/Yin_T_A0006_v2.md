@@ -1498,6 +1498,14 @@ The proof separates the noncentral coordinates first, then distinguishes the ter
 Under the quadratic inequality the relative loss in C2987 is finite, even if both original omitted logarithms diverge.
 The bound still depends on the action with its two generators and a fixed finite set of sites containing the supports of the positions.
 The result excludes the exact scaled identity with equal initial projections of the polar factors in this setting.
+
+[C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
+It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
+[C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
+Keep the torsion-free lamp center and the quadratic inequality of C2995.
+At \(m\) positions using at most \(s\) sites, test a site only when some ratio is noncentral there and the stabilizer has at most \(2s^2\) conjugates.
+If inverse words of length at most \(n\) reach at least \(c n^\lambda\) images at each tested site with \(\lambda>8s(m-1)\) for all large \(n\), the relative loss is uniformly bounded at common growth and presentation data.
+This includes an example where a different site has just \(n+1\) images and a stabilizer containing a conjugate at infinite index.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

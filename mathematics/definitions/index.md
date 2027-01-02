@@ -288,6 +288,8 @@ The [rows in C2988](../claims/Yin_C_A2988_v1.md#short-words-fixing-a-prescribed-
 [C2993](../claims/Yin_C_A2993_v1.md#a-logarithmic-moment-estimate) restores the summed trace for the logarithmic moments of the original matrices.
 [C2994](../claims/Yin_C_A2994_v1.md#a-finite-family-of-subgroups) compares the restrictions for the two finite-orbit subgroups attached to each set of ratios.
 [C2995](../claims/Yin_C_A2995_v1.md#two-restrictions-of-the-same-matrix) chooses the second acting subgroup by fixing the sites in \(F_W\), so its intersection with the actual stabilizer has finite index in the latter.
+[C2996](../claims/Yin_C_A2996_v1.md#two-cuts-and-a-distribution-on-words) uses the largest atom of an image under the original distribution of inverse words, taken over ratios between different parts.
+[C2997](../claims/Yin_C_A2997_v1.md#a-condition-on-the-original-positions) measures site growth by all inverse words up to the stated length.
 
 ### Twists and the two reductions
 

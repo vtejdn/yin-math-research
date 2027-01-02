@@ -2964,6 +2964,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2986](Yin_R_A2986_v1.md) | Independent review of the logarithmic moment estimate for translated rows in C2993 | [v1](Yin_R_A2986_v1.md) |
 | [Yin_R_A2987](Yin_R_A2987_v1.md) | Independent review of the comparison of restrictions in C2994 | [v1](Yin_R_A2987_v1.md) |
 | [Yin_R_A2988](Yin_R_A2988_v1.md) | Independent review of arbitrary commuting lamp automorphisms in C2995 | [v1](Yin_R_A2988_v1.md) |
+| [Yin_R_A2989](Yin_R_A2989_v1.md) | Independent review of the partition estimate for cross terms in C2996 | [v1](Yin_R_A2989_v1.md) |
+| [Yin_R_A2990](Yin_R_A2990_v1.md) | Independent review of the site growth criterion in C2997 | [v1](Yin_R_A2990_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
