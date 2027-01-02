@@ -1017,3 +1017,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Wil04 unaudited discovery overview](Wil04/readme.md#unaudited-discovery-overview) | Scale of an automorphism, common tidy subgroups and simultaneous choices of compact open subgroups. |
 | [BCDL15 unaudited discovery overview](BCDL15/readme.md#unaudited-discovery-overview) | Multiplicative Horn inequalities, singular functions in finite tracial algebras and the finite realization of their geometric averages. |
 | [Nay18b unaudited discovery overview](Nay18b/readme.md#unaudited-discovery-overview) | Hadamard and Fischer inequalities, conditional expectations, equality for positive invertible input and the inverse comparison. |
+| [Nor26 unaudited discovery overview](Nor26/readme.md#unaudited-discovery-overview) | Cramér's theorem for one-sided probabilities of independent averages, including atoms at the endpoint. |
