@@ -1635,6 +1635,13 @@ Under the quadratic inequality the relative loss in C2987 is finite, even if bot
 The bound still depends on the action with its two generators and a fixed finite set of sites containing the supports of the positions.
 The result excludes the exact scaled identity with equal initial projections of the polar factors in this setting.
 
+[C3025](../claims/Yin_C_A3025_v1.md#decision-reviewed-left-translates) obtains these same bounds if every translate of the tuple of sites together with the coefficient permutation coordinate has an inverse word orbit meeting the original one.
+This includes subexponential growth of the inverse monoid on the orbits of the sites.
+[C3026](../claims/Yin_C_A3026_v1.md#decision-reviewed-coset-distributions) instead counts possible images of one point at a time inside a coset of the subgroup fixing the required sites.
+A decrease of the sum of squared marginal probabilities gives one distribution for all the central entries, and a single translation then works for all rows.
+This can hold without the tuple condition even when a noncentral site has only linear growth.
+Both estimates retain the fixed action and support set in the uniformity assumptions.
+
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
 [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
