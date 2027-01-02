@@ -33,7 +33,7 @@ Given $\Theta^{(m)}=\mathcal{C}_{(U_{m,1},\dots,U_{m,s_m})}(\Theta_{y_{m,1}},\do
 \]
 For every $f\in\Aff(K)$, applying \eqref{eq:m2-convex-pullback} twice shows that $\mathcal{C}_{(V_1,\dots,V_r)}(\Theta^{(1)},\dots,\Theta^{(r)})$ and $\mathcal{C}_{(W_{m,\ell})_{m,\ell}}((\Theta_{y_{m,\ell}})_{m,\ell})$ have the same pullback on $f$.
 Since $\Aff_{\R}(K)$ separates points of $K$ \cite[Theorem~IV.3.9]{Con90}, these two maps coincide, so $\cG_0(K)$ is closed under finite $M_2$-convex combinations.
-By joint pointwise continuity of $\mathcal{C}_{(V_1,\dots,V_r)}$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(ii)}), the pointwise closure $\cG_{\mathrm{min}}(K)$ satisfies \ref{ax:a1}.
+By joint pointwise continuity of $\mathcal{C}_{(V_1,\dots,V_r)}$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(vii)}), the pointwise closure $\cG_{\mathrm{min}}(K)$ satisfies \ref{ax:a1}.
 Conversely, every subset of $\Aff(B^3,K)$ satisfying \ref{ax:a1} contains $\cG_0(K)$ and therefore contains $\cG_{\mathrm{min}}(K)$.
 
 (ii) Let $f\in\Aff(K)$, and let $\Theta=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{y_1},\dots,\Theta_{y_r})\in\cG_0(K)$.
@@ -45,7 +45,7 @@ By \eqref{eq:m2-convex-pullback} and Lemma~\ref{lem:bloch-pullback}\textup{(iv)}
  =\max_{1\le j\le r}|f(y_j)|
  \le\|f\|_\infty.
 \]
-By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}, this bound extends to all $\Theta\in\cG_{\mathrm{min}}(K)$, giving $\|f\|_{\cG_{\mathrm{min}}(K)}\le\|f\|_\infty$; the reverse inequality holds by Proposition~\ref{prop:probe-norm}.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}, this bound extends to all $\Theta\in\cG_{\mathrm{min}}(K)$, giving $\|f\|_{\cG_{\mathrm{min}}(K)}\le\|f\|_\infty$; the reverse inequality holds by Proposition~\ref{prop:probe-norm}.
 
 For \eqref{eq:minimal-upper-set}, let $h\in\Aff_{\R}(K)$.
 If $h\in\cU_{\cG_{\mathrm{min}}(K)}(f)$, then evaluating at each constant map $\Theta_x\in\cG_{\mathrm{min}}(K)$ gives $h(x)I_2\ge|f(x)|^2 I_2$, so $h(x)\ge|f(x)|^2$ for all $x\in K$.
@@ -57,7 +57,7 @@ Then $Z_h\ge Z_f^*Z_f$ in $M_{2r}(\C)$, so for every $\Theta\in\cG_0(K)$ as abov
  \ge V^*Z_f^*(I_{2r}-VV^*)Z_f V\ge 0
 \]
 in $M_2(\C)$.
-By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)} and closedness of $M_2(\C)_+$ \cite[Proposition~VIII.3.7]{Con90}, this inequality passes to all $\Theta\in\cG_{\mathrm{min}}(K)$, showing $h\in\cU_{\cG_{\mathrm{min}}(K)}(f)$.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)} and closedness of $M_2(\C)_+$ \cite[Proposition~VIII.3.7]{Con90}, this inequality passes to all $\Theta\in\cG_{\mathrm{min}}(K)$, showing $h\in\cU_{\cG_{\mathrm{min}}(K)}(f)$.
 \end{proof}
 
 \begin{proposition}\label{prop:minimal-bauer-simplex}
@@ -148,7 +148,7 @@ Finally, to verify \ref{ax:a3}, let $f_1,f_2\in\Aff(K)$.
 For every $e\in X$, the $2\times 2$ matrix $((\overline{f_i}\star f_j)(e))_{i,j=1}^2=(\overline{f_i(e)}f_j(e))_{i,j=1}^2$ belongs to $M_2(\C)_+$.
 Since $M_2(\C)_+$ is a closed convex cone and $K=\overline{\operatorname{co}}(X)$, we have $((\overline{f_i}\star f_j)(y))_{i,j=1}^2\in M_2(\C)_+$ for every $y\in K$, whence $M_{\Theta_y}(f_1,f_2)=((\overline{f_i}\star f_j)(y))_{i,j=1}^2\otimes I_2\in M_4(\C)_+$.
 For every $\Theta=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{y_1},\dots,\Theta_{y_r})\in\cG_0(K)$, setting $\widetilde{W}_m:=\operatorname{diag}(W_m,W_m)\in M_4(\C)$ and using \eqref{eq:m2-convex-pullback} yields $M_\Theta(f_1,f_2)=\sum_{m=1}^r\widetilde{W}_m^*M_{\Theta_{y_m}}(f_1,f_2)\widetilde{W}_m\in M_4(\C)_+$.
-By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)} and closedness of $M_4(\C)_+$ \cite[Proposition~VIII.3.7]{Con90}, this extends to all $\Theta\in\cG_{\mathrm{min}}(K)$, proving \ref{ax:a3}.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)} and closedness of $M_4(\C)_+$ \cite[Proposition~VIII.3.7]{Con90}, this extends to all $\Theta\in\cG_{\mathrm{min}}(K)$, proving \ref{ax:a3}.
 \end{proof}
 
 \subsection{Independence of the axioms}\label{subsec:independence-examples}
@@ -225,7 +225,7 @@ Then $B^3$ and $\cG_{\mathrm{Sch}}(M_2(\C))$ satisfy \ref{ax:a1} and \ref{ax:a2}
 \begin{proof}
 (i) Every unital complex-linear map $\Phi\colon M_2(\C)\rightarrow M_2(\C)$ satisfying $\Phi(A^*A)\ge\Phi(A)^*\Phi(A)$ is positive, so $\Theta_\Phi\in\Aff(B^3,B^3)$ with $\Theta_\Phi^\#(\Gamma(A))=\Phi(A)$.
 By Lemma~\ref{lem:choi-schwarz}, we have $\cG(M_2(\C))\subseteq\cG_{\mathrm{Sch}}(M_2(\C))$, so $\cG_{\mathrm{Sch}}(M_2(\C))$ contains all constant maps.
-Pointwise closedness of $\cG_{\mathrm{Sch}}(M_2(\C))$ follows from Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)} and closedness of $M_2(\C)_+$.
+Pointwise closedness of $\cG_{\mathrm{Sch}}(M_2(\C))$ follows from Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)} and closedness of $M_2(\C)_+$.
 For any $\Theta_{\Phi_1},\dots,\Theta_{\Phi_r}\in\cG_{\mathrm{Sch}}(M_2(\C))$ and $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$, setting $V:=(W_1^*\ \,\cdots\ \,W_r^*)^*$ and $Z:=\bigoplus_{j=1}^r\Phi_j(A)$ gives
 \[
  \sum_{j=1}^r W_j^*\Phi_j(A^*A)W_j

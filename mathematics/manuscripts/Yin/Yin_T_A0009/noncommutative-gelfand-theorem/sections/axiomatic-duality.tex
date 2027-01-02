@@ -3,118 +3,9 @@
 
 In this section, we characterize intrinsically which compact convex spaces $K$ and families $\cG\subseteq\Aff(B^3,K)$ arise from unital $C^*$-algebras as $S_1(\cA)$ and $\cG(\cA)$, and we establish the resulting contravariant categorical equivalences.
 
-\subsection{\texorpdfstring{$M_2$}{M2}-convex combinations and intrinsic axioms}\label{subsec:axioms}
+\subsection{Intrinsic axioms and basic properties}\label{subsec:axioms}
 
-For a compact convex space $K\subseteq E$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$ \cite[\S 46]{Mun00}.
-Throughout Sections~\ref{sec:axiomatic-duality} and~\ref{sec:minimal-and-examples}, we use the Pauli matrices
-\[
- \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
- \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
- \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
-\]
-the center state $\rho_0:=\frac{1}{2}I_2\in B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
-Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
-
-\begin{lemma}\label{lem:bloch-compactness-and-combinations}
-Let $K\subseteq E$ be a compact convex space.
-\begin{enumerate}
-\item The space $\Aff(B^3,K)$ is compact Hausdorff in the pointwise topology.
-Moreover, for every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$,
-\begin{equation}\label{eq:pauli-pullback}
- \Theta^\#(f)
- =f\bigl(\Theta(\rho_0)\bigr)I_2
-  +\frac{1}{2}\sum_{k=1}^3\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)\sigma_k,
-\end{equation}
-and the map $\Theta\mapsto\Theta^\#(f)$ from $\Aff(B^3,K)$ to $M_2(\C)$ is continuous.
-\item Let $r\ge 1$ be an integer, let $\Theta_1,\dots,\Theta_r\in\Aff(B^3,K)$, and let $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
-Set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)\ge 0$ ($\rho\in B^3$).
-Then the formula
-\begin{equation}\label{eq:m2-convex-combination}
- \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)
- :=\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
- \qquad(\rho\in B^3)
-\end{equation}
-defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$ satisfying
-\begin{equation}\label{eq:m2-convex-pullback}
- \Theta^\#(f)=\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j
- \qquad\bigl(f\in\Aff(K)\bigr).
-\end{equation}
-For fixed $(W_1,\dots,W_r)$, the map $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ is continuous for the pointwise topology on $\Aff(B^3,K)$.
-\end{enumerate}
-\end{lemma}
-
-\begin{proof}
-(i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
-Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
-In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
-
-We first show that every affine map $\Theta\colon B^3\rightarrow K\subseteq E$ is automatically continuous.
-Set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
-Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
-\[
- \Theta(\rho)
- =(1-s)\Theta(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\Theta(\rho_0)+\varepsilon_k v_k\bigr)
- =\Theta(\rho_0)+\sum_{k=1}^3 r_k v_k.
-\]
-For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$, so $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
-Applying the preceding identity to $\tilde{\rho}$ and using $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\rho_0)+\frac{1}{2}\Theta(\rho)$ yields
-\[
- \Theta(\rho)=\Theta(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k
- \qquad(\rho\in B^3).
-\]
-Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
-
-By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
-By the automatic continuity just proved,
-\[
- \Aff(B^3,K)
- =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
-\]
-Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
-Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
-
-Now let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
-Applying the affine expansion above to the scalar affine function $f\circ\Theta\colon B^3\rightarrow\C$ gives
-\[
- f\bigl(\Theta(\rho)\bigr)
- =f\bigl(\Theta(\rho_0)\bigr)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)
- =\Tr_2(\rho M)
-\]
-for every $\rho\in B^3$.
-Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta^\#(f)=M$, proving \eqref{eq:pauli-pullback}.
-Since \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$, the map $\Theta\mapsto\Theta^\#(f)$ is continuous on $\Aff(B^3,K)$.
-
-(ii) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
-\[
- \sum_{j=1}^r t_j(\rho)
- =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*W_j\Biggr)
- =\Tr_2(\rho)=1.
-\]
-Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
-By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta\colon B^3\rightarrow K$.
-
-To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
-For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
-If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
-\[
- t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
- =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
-  +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
-\]
-If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
-Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by the proof of part~(i), so $\Theta\in\Aff(B^3,K)$.
-
-For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and \eqref{eq:matrix-pullback} yields
-\[
- f\bigl(\Theta(\rho)\bigr)
- =\sum_{j:\,t_j(\rho)>0}\Tr_2\bigl(W_j\rho W_j^*\Theta_j^\#(f)\bigr)
- =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j\Biggr).
-\]
-Uniqueness in \eqref{eq:matrix-pullback} gives \eqref{eq:m2-convex-pullback}.
-Finally, for fixed $(W_1,\dots,W_r)$ and $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$, which is continuous in $(\Theta_1,\dots,\Theta_r)$ for the pointwise topology.
-\end{proof}
-
-We now state the three intrinsic axioms on a compact convex space $K$ and a subset $\cG\subseteq\Aff(B^3,K)$:
+Using the pointwise topology on $\Aff(B^3,K)$ and the finite $M_2$-convex combinations $\mathcal{C}_{(W_1,\dots,W_r)}$ of Lemma~\ref{lem:bloch-compactness-and-combinations}, we state the three intrinsic axioms on a compact convex space $K$ and a subset $\cG\subseteq\Aff(B^3,K)$:
 \begin{enumerate}[label=\textup{(A\arabic*)},ref=\textup{(A\arabic*)}]
 \item\label{ax:a1} The subset $\cG$ is closed in $\Aff(B^3,K)$ for the pointwise topology, contains all constant maps $\{\Theta_x\mid x\in K\}$, and satisfies $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\cG$ whenever $r\ge 1$, $\Theta_1,\dots,\Theta_r\in\cG$, and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
 \item\label{ax:a2} For every $f\in\Aff(K)$, the function $\cQ_{\cG}(f)$ defined in \eqref{eq:explicit-envelope} belongs to $\Aff_{\R}(K)$.
@@ -145,13 +36,13 @@ Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref
 \end{lemma}
 
 \begin{proof}
-(i) Since $K$ is non-empty and $\cG$ contains $\{\Theta_x\mid x\in K\}$ and is closed in the compact Hausdorff space $\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}), $\cG$ is compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+(i) Since $K$ is non-empty and $\cG$ contains $\{\Theta_x\mid x\in K\}$ and is closed in the compact Hausdorff space $\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(ii)}), $\cG$ is compact Hausdorff \cite[Theorem~26.2]{Mun00}.
 For every $\Theta\in\cG$ and $U\in U(2)$, taking $r=1$ and $W_1=U$ in \eqref{eq:m2-convex-combination} gives $t_1(\rho)=\Tr_2(U\rho U^*)=1$ and $\mathcal{C}_{(U)}(\Theta)(\rho)=\Theta(U\rho U^*)=\Theta^U(\rho)$ ($\rho\in B^3$), so $\Theta^U\in\cG$ by \ref{ax:a1}.
 Thus $\cG$ is unitarily invariant.
 
 (ii) Fix $f\in\Aff(K)$ and $x\in K$.
 The evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$ from $\cG$ into the Hausdorff space $K$ is continuous, so the fiber $\cG_x:=\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ is closed in $\cG$ and contains $\Theta_x$, hence is non-empty and compact \cite[Theorem~26.2]{Mun00}.
-By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}, the real-valued function $\Theta\mapsto\|\Theta^\#(f)e_1\|_2^2$ is continuous on $\cG_x$ and therefore attains its maximum on $\cG_x$ \cite[Theorem~27.4]{Mun00}.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}, the real-valued function $\Theta\mapsto\|\Theta^\#(f)e_1\|_2^2$ is continuous on $\cG_x$ and therefore attains its maximum on $\cG_x$ \cite[Theorem~27.4]{Mun00}.
 By Remark~\ref{rem:unitary-invariance-envelope}, this maximum equals $\cQ_{\cG}(f)(x)$.
 
 (iii) Fix $f\in\Aff(K)$.
@@ -192,7 +83,7 @@ We verify \ref{ax:a1}, \ref{ax:a2}, and \ref{ax:a3} in turn.
 To see that $\cG(\cA)$ is pointwise closed in $\Aff(B^3,S_1(\cA))$, let $(\Theta_{\Phi_\alpha})$ be a net in $\cG(\cA)$ ($\Phi_\alpha\in S_2(\cA)$) converging pointwise to $\Theta\in\Aff(B^3,S_1(\cA))$.
 Define $\Phi\colon\cA\rightarrow M_2(\C)$ by $\Phi(a):=\Theta^\#(\Gamma(a))$.
 By Lemma~\ref{lem:kadison-surjectivity} and Lemma~\ref{lem:bloch-pullback}\textup{(i)}, $\Phi$ is complex-linear with $\Phi(1)=I_2$.
-By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}, we have $\Phi_\alpha(a)=\Theta_{\Phi_\alpha}^\#(\Gamma(a))\rightarrow\Theta^\#(\Gamma(a))=\Phi(a)$ in $M_2(\C)$ for every $a\in\cA$.
+By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}, we have $\Phi_\alpha(a)=\Theta_{\Phi_\alpha}^\#(\Gamma(a))\rightarrow\Theta^\#(\Gamma(a))=\Phi(a)$ in $M_2(\C)$ for every $a\in\cA$.
 For every $A\in M_2(\cA)_+$, we have $\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$ for all $\alpha$, and since $M_4(\C)_+$ is closed in $M_4(\C)$ \cite[Proposition~VIII.3.7]{Con90}, it follows that $\Phi^{(2)}(A)=\lim_\alpha\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$.
 Hence $\Phi\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$, \eqref{eq:matrix-pullback} gives
 \[
