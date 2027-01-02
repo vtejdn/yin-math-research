@@ -346,6 +346,19 @@ The error per position is at most the indicated integral plus \((2m)^{-1}\log(m^
 The factorial term can be omitted for consecutive powers starting at zero at infinite table order.
 Only the real comparison holds for all orders.
 
+[C3009](../claims/Yin_C_A3009_v1.md#decision-reviewed-weight-dimension) gives the leading loss at small overlaps for weights of each size.
+[C3010](../claims/Yin_C_A3010_v1.md#decision-reviewed-integral-enlargement) puts any original \(k\)-square matrix \(B\) on a corner of trace fraction \(1/r\) of an integral \(rk\)-square matrix.
+It preserves the nullity and changes the logarithm by \((k-\nu)\log r+(r-1)k\log c\) for the stated scale \(c\) and original nullity \(\nu\).
+For \(m=o(\sqrt r)\) distinct translates anywhere in the enlarged group, the supremum of the excess loss with ordinary weights of sizes at most \(d\) is asymptotic to \(\min(m,d+1)/(4r^2)\).
+The same formula with numerator \(m\) holds without a dimension bound.
+This leaves both torsion-free lower bounds to be proved or disproved even on the enlarged inputs.
+
+[C3011](../claims/Yin_C_A3011_v1.md#decision-reviewed-word-tests) compares all correlated tensor path volumes for \(r\ge16m^4\) on that enlargement.
+If no pair of the specified words is forced to agree in approximate assignments of the finite multiplication table, one can make the error \(O(m/r^2)\) per position, simultaneously at every order and through any prescribed finite spectral precision.
+Multiplying by \(r\) still gives a vanishing bound.
+After a fixed direct product before the enlargement, adding finitely many tests on the same inputs and list can force two words to agree.
+The limiting error in a single pair gain then recovers \(-\mathcal P_G(B)/k\) after multiplication by \(r\), up to a bounded term at fixed parameters.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

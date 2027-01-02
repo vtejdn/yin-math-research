@@ -135,8 +135,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    Set aside a lower bound from this product comparison alone.
    [C3007](../claims/Yin_C_A3007_v1.md#decision-reviewed-operator-weights) characterizes bounded excess loss at positive operator weights by one compression to coordinate sum zero.
    [C3008](../claims/Yin_C_A3008_v1.md#decision-reviewed-correlations) controls all correlated paths by the lowest one trace unit of this compression and a choice of phases.
-   Test whether an integral enlargement preserves the original determinant questions even with small errors after division by the fraction of coordinates carrying the original input.
-   Check the role of two labels forced to agree in the table separately.
+   [C3009](../claims/Yin_C_A3009_v1.md#decision-reviewed-weight-dimension) computes the dimension factor in the leading loss for small overlaps.
+   [C3010](../claims/Yin_C_A3010_v1.md#decision-reviewed-integral-enlargement) retains the full determinant questions when this loss divided by the original trace fraction tends to zero.
+   [C3011](../claims/Yin_C_A3011_v1.md#decision-reviewed-word-tests) gives small errors at all correlated paths on that enlargement when no two table words are forced to agree.
+   Forcing two to agree recovers the original difficulty at a single pair.
+   Set aside a lower bound from small comparison errors alone, even at this relative scale.
    Also test a longer path in the cubic graph to obtain a lower bound on the compressed operator for any prescribed number of translates.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.

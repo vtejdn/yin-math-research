@@ -238,6 +238,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3006 v2](../claims/Yin_C_A3006_v2.md#data-on-one-finite-table) uses different functions of the same original Gram matrix on a list of powers.
 [C3007](../claims/Yin_C_A3007_v1.md#positive-operator-weights) defines the excess loss for operator weights and the compression to vectors of coordinate sum zero.
 [C3008](../claims/Yin_C_A3008_v1.md#a-bound-for-positive-operator-weights) integrates the loss on the lowest one trace unit of the compression.
+[C3009](../claims/Yin_C_A3009_v1.md#loss-for-weights-of-bounded-dimension) takes the largest such excess for weights of bounded dimension.
+[C3011](../claims/Yin_C_A3011_v1.md#ordinary-assignments-on-the-list) tests whether two specified table words approach one another in all approximate assignments.
 
 ### Approximate groups and the trace norm
 

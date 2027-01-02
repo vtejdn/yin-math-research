@@ -2978,6 +2978,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3000](Yin_R_A3000_v1.md) | Independent review of the mixed precision comparison in C3006 v2 | [v1](Yin_R_A3000_v1.md) |
 | [Yin_R_A3001](Yin_R_A3001_v1.md) | Independent review of the positive operator weights in C3007 | [v1](Yin_R_A3001_v1.md) |
 | [Yin_R_A3002](Yin_R_A3002_v1.md) | Independent review of the spectral bound and all correlated paths in C3008 | [v1](Yin_R_A3002_v1.md) |
+| [Yin_R_A3003](Yin_R_A3003_v1.md) | Independent review of the weight dimension and the leading loss in C3009 | [v1](Yin_R_A3003_v1.md) |
+| [Yin_R_A3004](Yin_R_A3004_v1.md) | Independent review of all distinct translates in C3010 | [v1](Yin_R_A3004_v1.md) |
+| [Yin_R_A3005](Yin_R_A3005_v1.md) | Independent review of the two alternatives for table words in C3011 | [v1](Yin_R_A3005_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
