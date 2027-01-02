@@ -1,0 +1,261 @@
+---
+author: Yin
+---
+
+# A scalar unitary for logarithmic differences and a two by two unitary for absolute size
+
+For Yin on A0006 v2 along S49, I studied on 2 January 2027 UTC a second coset interchanging two copies of the input.
+The scalar unitary below measures the deviation in C1191 by one logarithmic determinant.
+Using a fixed comparison value instead of an independent copy gives the absolute size in a two by two matrix.
+Both unitaries have spectral measures equivalent to Haar measure on the circle regardless of the initial kernel.
+
+## Statement
+
+### Two tests
+
+Let \(G\) be any discrete group and \(A\in M_k(\mathbb ZG)\), \(k\ge1\).
+Use regular left convolution, group trace \(\tau\) summed over matrix diagonals as \(\mathrm t\), affiliated operations and relative inverses denoted by a dagger, taking zero on the orthogonal complement of the image closure.
+For any one entry \(S=(A^\dagger)_{ij}\), put
+\[
+             T=1+S^*S,\qquad L=\log T .
+\]
+In integrals write \(L,L'\) also for independent random variables with this probability law under \(\tau\).
+For strongly commuting positive affiliated \(x,y\ge1\) and a commuting central group unitary \(u\) put
+\[
+          r(x,y)=\frac{y+(1+u)x}{y+(1+u^{-1})x}.
+\]
+The following two groups have an infinite cyclic generator \(s\) with \(u=s^2\).
+Use their indicated unitary matrices.
+
+* On \(K_1=(G\times G)\rtimes\langle s\rangle\), where \(s\) interchanges the copies, let \(x,y\) be \(T\) on the first and second copies.
+  Put \(U_1=s^{-1}r(x,y)\).
+* On \(K_2=G\times\langle s\rangle\), take
+  \[
+                 U_2=s^{-1}\begin{pmatrix}0&1\\1&0\end{pmatrix}
+                           \operatorname{diag}(r(T,1),r(1,T)).
+  \]
+
+Write \(d=1,2\) respectively for the matrix size.
+Both groups are torsion-free if \(G\) is.
+Both \(U_d\) are regular expressions over the rational group algebra.
+Their spectral measures are equivalent to Haar measure on the circle, in particular \(I-U_d\) is injective.
+With the logarithmic integral \(\mathcal P\) omitting zero, the exact costs \(D_d=-\mathcal P(I-U_d)\) are
+\[
+ \begin{split}
+   D_1&=\mathbb E\log\big(2\cosh((L-L')/2)\big),\\
+   D_2&=2\mathbb E\log\big(2\cosh(L/2)\big).
+ \end{split}                                                          \tag{1}
+\]
+These equalities allow infinity.
+In particular
+\[
+  \tfrac12\mathbb E|L-L'|\le D_1\le\tfrac12\mathbb E|L-L'|+\log 2,
+           \qquad \mathbb E L\le D_2\le\mathbb E L+2\log 2 .             \tag{2}
+\]
+
+### The hierarchy of lower bounds
+
+Let \(b_B(v)=\mathrm t\mathbf1_{(0,v]}(|B|)\) and \(L_-(B)=\int_0^\infty b_B(e^{-t})\,dt\).
+Apply the tests to all \(A,i,j\) on torsion-free groups, including singular matrices.
+Bounded cost of the inputs here means bounded \(k\) and total absolute coefficient sum \(\|A\|_{\ell^1}\).
+
+1. The individual assertion of A0006 on this class is equivalent to finiteness of every \(D_1\), and also to finiteness of every \(D_2\).
+2. Its uniform assertion is equivalent to a uniform bound on \(D_2\) at bounded input cost, with effective bounds passing both ways.
+3. Its uniform assertion is also equivalent to the conjunction of a uniform bound on \(D_1\) at bounded input cost and continuity of every integral word matrix rank on the torsion-free marked groups.
+   The continuity condition can equivalently be replaced by condition 3 of C1398 on a single finitely presented torsion-free group.
+   To pass effective bounds in both directions one may use in place of continuity a supplied \(0<v\le1\) at each input budget with \(b_A(v)\le1/2\) for all inputs in the budget.
+
+More precisely, writing \(L_{ij}\) for the variable of each entry, we have
+\[
+ \begin{split}
+ L_-(A)&\le k\log k+\tfrac12\sum_{i,j}\mathbb E L_{ij},\\
+ \mathbb E L_{ij}&\le \log(1+v^{-2})+4D_1(A,i,j)
+                            \qquad\text{if }b_A(v)\le1/2.              \tag{3}
+ \end{split}
+\]
+No continuity assumption is needed in the first two equivalences.
+The criteria do not decide whether the uniform bounds hold.
+
+### Size of the spectral measure near one
+
+Put \(a=L-L'\) for \(U_1\) and \(a=L\) for \(U_2\), and \(\delta=(2\cosh(a/2))^{-2}\).
+For \(0<\epsilon\le1\) we have with absolute constants
+\[
+ \frac{b_{I-U_d}(\epsilon)}d\asymp
+          \mathbb E\min(1,\epsilon/\delta),\qquad
+ \lim_{\epsilon\downarrow0}\frac{b_{I-U_d}(\epsilon)}{d\epsilon}
+                  =\mathbb E\frac{4-\delta}{3\pi\delta}.               \tag{4}
+\]
+The limit is permitted to be infinite.
+
+## Argument
+
+### Squaring the unitary
+
+Projection to the \(s\) exponent puts any torsion in the base, proving the group assertion.
+Use the inclusions on affiliated operators of C1093.
+The two copies of \(T\) have joint product law by the product trace on their spectral projections.
+In both constructions \(u\) has Haar law independent of the base variables since the even subgroup is a direct product with the infinite cyclic group generated by \(u\).
+At finite \(x,y\ge1\) the denominator of \(r\) has real part at least \(y\).
+Joint spectral calculus therefore gives an affiliated inverse and \(|r|=1\).
+All formulas use rational regular operations, including the entry of \(A^\dagger\) by C1093.
+The two displayed products are unitary.
+
+In the first case conjugating \(r(x,y)\) by \(s\) interchanges \(x,y\), and in the second case the constant permutation interchanges the two diagonal entries.
+Consequently \(U_d^2\) has under normalized trace the law of
+\[
+ \begin{split}
+    f(u)&=u^{-1}r(x,y)r(y,x)=u^{-1}\frac{(1+pu)(1+qu)}{(1+p\bar u)(1+q\bar u)},\\
+    p&=x/(x+y),\qquad q=y/(x+y),\qquad p+q=1,\quad pq=\delta ,
+ \end{split}
+\]
+where the second test uses \(x=T,\ y=1\).
+Here \(\log(x/y)=a\) in law.
+Expanding the two products gives
+\[
+           |1-f(u)|=\frac{\delta |1-u^3|}{|1+pu|\,|1+qu|}.              \tag{5}
+\]
+The character sending \(s\) to \(-1\) and the base to one induces a trace preserving automorphism by conjugating with the diagonal character on the group basis.
+It sends \(U_d\) to \(-U_d\).
+Hence its normalized spectral law is obtained by taking the two square roots of \(f(u)\) with equal weights.
+Indeed averaging any continuous test at the two signs gives a continuous function of the square.
+
+For each fixed \(0<p,q<1\), the map \(f\) covers the circle.
+On going around once the argument decreases by \(2\pi\) in total, since \(1+pu,1+qu\) have positive real part.
+Its derivative in the angular coordinate vanishes at only finitely many points, as it is rational in \(u\) and not identically zero.
+Off these points the map is locally invertible with both it and its inverse locally Lipschitz.
+Using countably many such arcs shows that preimages of null sets are null.
+A set of positive measure has preimage of positive measure by surjectivity and the Lipschitz bound of the forward map for fixed \(p,q\).
+This equivalence to Haar measure persists after averaging over \(p,q\), and then taking the two square roots with equal weights by the same null-set argument.
+
+### The logarithm
+
+The Haar means of \(\log|1+pu|\) and \(\log|1+qu|\) vanish by the convergent logarithm series.
+The mean of \(\log|1-u^3|\) is also zero.
+Indeed \(u^3\) is uniform and one may pass from \(1-r u\) as \(r\uparrow1\) by domination, using \(|1-ru|^2=(1-r)^2+r|1-u|^2\) and integrability of the logarithm of angular distance at zero.
+Thus the conditional mean of \(\log|1-f(u)|\) is \(\log\delta\).
+The average logarithm of the distance from one for the two square roots is half this logarithm before integration, since the distances multiply to \(|1-f(u)|\).
+The positive parts are bounded by \(\log 2\).
+Integrating and using summed trace gives \(D_d=-(d/2)\mathbb E\log\delta\), proving (1).
+The identity \(\log(2\cosh(z/2))=|z|/2+\log(1+e^{-|z|})\) gives (2).
+
+### From the tests to integral matrices and back
+
+C1093 (1) applied to \(I-U_d\) bounds its positive count by that of a rectangular integral matrix \(C\).
+In particular \(D_d\le L_-(I-U_d)\le L_-(C^*C)/2\).
+The Gram size and coefficient sum can be bounded effectively in the input budget.
+Indeed name each supported group element by a separate letter, giving only finitely many integral patterns and choices of entry at each budget.
+For each one, the two expressions use the prescribed copies and letter \(s\) and a fixed finite graph system as in C1093.
+Taking the Gram matrix and bounding coefficient sums before collecting words gives the required bounds.
+For any integral square matrix, \(L_-\) is bounded by the negative of its omitted logarithm plus its order times \(\log\max(1,\|\cdot\|_{\ell^1})\).
+This proves necessity of the determinant tests, both individually and uniformly.
+
+For the converse, compression to one entry gives for any \(w>0\)
+\[
+      \tau\mathbf1_{(w,\infty)}(|S|)\le
+          \mathrm t\mathbf1_{(w,\infty)}(|A^\dagger|)\le b_A(1/w).       \tag{6}
+\]
+Indeed the input coordinate meets the spectral subspace through \(w\) in codimension within that coordinate at most the middle quantity, and the output compression is contractive.
+Use the dimension comparison as in C448, and polar calculus for the reciprocal positive singular values.
+If \(b_A(v)\le1/2\), this gives \(\Pr(L'\le c)\ge 1/2\) for \(c=\log(1+v^{-2})\).
+Independence gives
+\[
+          \tfrac12\mathbb E(L-c)_+\le \mathbb E|L-L'|\le 2D_1,
+\]
+which proves the second inequality of (3).
+Such a \(v>0\) always exists individually since the zero atom is omitted.
+A bound for \(D_2\) controls \(\mathbb E L\) directly.
+
+For each column of \(A^\dagger\) intersect the input subspaces through \(w\) for the absolute values of its entries.
+On the direct sum of these intersections the matrix norm is at most \(k w\), and the codimension is at most the sum of the entry masses above \(w\).
+Indeed the entries are bounded on the indicated subspaces, so the affiliated action there is the ordinary matrix action, and one applies Cauchy–Schwarz in each row.
+This is the comparison in the reverse argument of C2710, here for the relative inverse.
+Integrating with \(w=e^t,\ t\ge0\), and allowing \(k\log k\) before the shift gives
+\[
+ L_-(A)=\int_0^\infty\mathrm t\mathbf1_{(e^t,\infty)}(|A^\dagger|)\,dt
+   \le k\log k+\sum_{ij}\tau\log^+ |(A^\dagger)_{ij}|,
+\]
+where \(\log^+\) is zero at zero.
+This proves (3) since \(2\log^+ z\le\log(1+z^2)\).
+It proves both individual equivalences and the two by two uniform equivalence.
+
+Finally a uniform \(L_-\) bound \(B\) at a budget implies \(b_A(v)\le1/2\) there, for instance with \(v=\exp(-2B-1)\) or any smaller positive rational.
+In fact it gives uniform decay of \(b_A(v)\) at zero by \(b_A(v)\log(1/v)\le B\).
+This implies continuity of nullity, since the finite word moments C1398 (4) then converge uniformly to the kernel trace.
+To see this split the positive spectrum at \(v\), bounding the contribution above \(v\) by \(k(1-v^2/D)^l\) with the notation of that formula.
+Rectangular inputs can be padded to square with zero rows or columns, changing nullity by a fixed integer.
+Conversely continuous integral ranks give uniform decay at each budget by C1398 following (4), hence the required \(v\).
+The equivalence to the single-group condition is C1398.
+Together with (3) these observations prove the last uniform equivalence and the claims on effectiveness with a supplied cut.
+
+### The small arcs
+
+Fix \(p,q\).
+For \(0<\epsilon\le1\) at most one square root is at distance at most \(\epsilon\) from one.
+There is such a root exactly when
+\[
+               |1-f(u)|\le \epsilon\sqrt{4-\epsilon^2}.
+\]
+Indeed the nearer distance \(h\) is at most \(\sqrt2\), the other is \(\sqrt{4-h^2}\), and their product is increasing in \(h\) on this interval.
+The conditional mass is half the probability of the displayed event.
+The denominator in (5) is at most four.
+Uniformity of \(u^3\) and the chord length formula give the upper comparison in (4).
+On \(|\arg u|\le1\) the denominator is at least one, and \(|1-u^3|\le3|\arg u|\).
+Thus the interval \(|\arg u|\le\min(1,\epsilon/(3\delta))\) gives the lower comparison.
+
+For fixed \(\delta>0\) the only zeros in (5) are the cube roots of unity \(\zeta\).
+The absolute value of the numerator has leading term \(3\delta\) times angular distance to each such root.
+After division by \(\epsilon\) and inclusion of the weight one half, the conditional mass tends to
+\[
+          \frac1{3\pi\delta}\sum_{\zeta^3=1}|1+\zeta+\delta\zeta^2|
+                        =\frac{4-\delta}{3\pi\delta}.
+\]
+The three terms of the sum are \(2+\delta,1-\delta,1-\delta\).
+The upper comparison gives domination by a constant times \(1/\delta\) after division by \(\epsilon\) when this is integrable.
+Otherwise the lower limit of the averages is infinite by the nonnegative integral inequality for lower limits.
+This proves (4).
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-unitaries)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-02T10:53 |
+| status | open |
+| reason | The statement and proof are ready for independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Two exact logarithm formulas, spectral equivalence, the small arc limit and individual and uniform reductions including a marked continuity condition. |
+| argument | [Argument](#argument) | Interchange or a two by two matrix, the rational phase after squaring, conditional integration, compression of the relative inverse and a spectral cut. |
+| dependency | [C1093](Yin_C_A1093_v1.md#decision-reviewed-universal-tails) | Rational regular matrix expressions, trace preserving inclusions and graph system (1) with integral Gram matrix. |
+| dependency | [C1398](Yin_C_A1398_v1.md#decision-reviewed-quantile) | Condition 3 for marked rank continuity and the uniform mass argument following (4). |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Spectral dimension inequalities. |
+| dependency | [C2710](Yin_C_A2710_v1.md#decision-reviewed-projection-accuracy) | The inverse entry estimate and positive log budget, applied here to the relative inverse. |
+| support | [C1191](Yin_C_A1191_v1.md#decision-reviewed-valuation-at-rank-loss) | Deviation of the logarithm of one plus the square of a singular value and the restriction to entries of relative inverses. |
+| support | [C3066](Yin_C_A3066_v1.md#decision-reviewed-klein-scalar) | Motivation for using the action on a subgroup of index two. |
+
+### Decision reviewed-unitaries
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-02T10:57 |
+| status | proved |
+| reason | Squaring and averaging over the two signs give the exact logarithmic costs and local limits. Compression and the inverse entry comparison recover the required determinant tests with the stated distinction about the spectral cut. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Two exact logarithm formulas, spectral equivalence, the small arc limit and individual and uniform reductions including a marked continuity condition. |
+| argument | [Argument](#argument) | Interchange or a two by two matrix, the rational phase after squaring, conditional integration, compression of the relative inverse and a spectral cut. |
+| dependency | [C1093](Yin_C_A1093_v1.md#decision-reviewed-universal-tails) | Rational regular matrix expressions, trace preserving inclusions and graph system (1) with integral Gram matrix. |
+| dependency | [C1398](Yin_C_A1398_v1.md#decision-reviewed-quantile) | Condition 3 for marked rank continuity and the uniform mass argument following (4). |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Spectral dimension inequalities. |
+| dependency | [C2710](Yin_C_A2710_v1.md#decision-reviewed-projection-accuracy) | The inverse entry estimate and positive log budget, applied here to the relative inverse. |
+| support | [C1191](Yin_C_A1191_v1.md#decision-reviewed-valuation-at-rank-loss) | Deviation of the logarithm of one plus the square of a singular value and the restriction to entries of relative inverses. |
+| support | [C3066](Yin_C_A3066_v1.md#decision-reviewed-klein-scalar) | Motivation for using the action on a subgroup of index two. |
+| review | [R3069](../audits/reviews/Yin_R_A3069_v1.md#finding) | Independent check of both laws, constants, effective bounds, rank continuity and the arc limit. |

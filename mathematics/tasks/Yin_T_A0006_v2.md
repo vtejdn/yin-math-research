@@ -1903,6 +1903,17 @@ If a finite term acts nontrivially on the lattice, simultaneous invertibility at
 They have infinite Fourier support and fail the moment hypothesis whenever the series diverges.
 For a single shifting letter of even order modulo the lattice the same construction is impossible with real coefficients.
 
+[C3073](../claims/Yin_C_A3073_v1.md#decision-reviewed-second-coset) tests approximation of C3066 on a single region with the original integral pivot and just two additional coefficient occurrences.
+The transfer works even if the scalar complement is fixed under the reflection.
+Existence of such approximations at the required costs remains open.
+
+[C3074](../claims/Yin_C_A3074_v1.md#decision-reviewed-unitaries) gives two unitary tests using an entry of the relative inverse of the integral input.
+On two copies interchanged by a group generator the scalar test measures the expected absolute difference of two independent logarithms up to the factor and additive constant in (2).
+It detects individual finiteness.
+In conjunction with continuity of marked ranks it detects uniformity.
+The two by two test uses the fixed comparison value one and detects both assertions by itself.
+The spectral measures in both tests are equivalent to circle measure even if the logarithmic integral diverges.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
