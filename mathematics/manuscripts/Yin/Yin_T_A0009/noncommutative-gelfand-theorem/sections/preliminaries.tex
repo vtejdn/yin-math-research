@@ -102,7 +102,13 @@ defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in
 
 \begin{proof}
 (i) Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map.
-For each $k\in\{1,2,3\}$, since $\Theta$ is affine and $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$, we have $\Theta(\rho_k^+)-\Theta(\rho_0)=\Theta(\rho_0)-\Theta(\rho_k^-)=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))$.
+For each $k\in\{1,2,3\}$, since $\rho_0=\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-$ and $\Theta$ is affine, we have $\Theta(\rho_0)=\frac{1}{2}\Theta(\rho_k^+)+\frac{1}{2}\Theta(\rho_k^-)$.
+Rearranging this identity gives
+\[
+ \Theta(\rho_k^+)-\Theta(\rho_0)
+ =\Theta(\rho_0)-\Theta(\rho_k^-)
+ =\frac{1}{2}\bigl(\Theta(\rho_k^+)-\Theta(\rho_k^-)\bigr).
+\]
 Set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))\in E$, so that $\Theta(\rho_k^\pm)=\Theta(\rho_0)\pm v_k$.
 Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$.
 Since $\Theta$ is affine, it follows that
