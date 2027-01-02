@@ -1734,8 +1734,14 @@ The acting group may retain the original data while its action on the lamps fact
 All these assertions about rational replacements concern restricted markings.
 
 [C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) separates the repeated comparison \(p I_k\) and smooth coefficient \(D I_k\) from fixed rational expressions on marks of length \(o(R)\), even for arbitrarily varying complex parameters.
-For the trace of the singular values of the difference above any threshold tending to zero, the lower limits are at least \(k/2\) and \(k/4\), respectively.
-The latter bound applies to the whole smooth system after subtracting the integral part.
+The lower limit for the trace of the singular values of the difference above any threshold tending to zero is at least \(k/2\) for the comparison.
+For the smooth coefficient [C3042](../claims/Yin_C_A3042_v1.md#decision-reviewed-sharp-separation) raises the bound from \(k/4\) to \(\lceil k/2\rceil\), also for the full smooth system after subtracting the integral part.
+The bounds are attained in every applicable size.
+
+When the division closure on a normal subgroup is a division ring and the quotient is locally indicable, [C3041](../claims/Yin_C_A3041_v1.md#decision-reviewed-specialization) specializes a finite family of rational subspaces to the normal subgroup, preserving dimensions and comparing ranks for all joint tests over that subgroup.
+Under determinant class there, the logarithms counting zero satisfy the same comparison up to a finite cost per occurrence of a subspace.
+For a torsion-free abelian normal subgroup containing the six lamps, C3042 gives a finite integral of the negative log part on the largest \(\lceil k/2\rceil\) units of trace of the difference of a rational matrix from \(D I_k\).
+In particular the scalar difference from any rational element in that extension is injective with finite logarithm.
 
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.

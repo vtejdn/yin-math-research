@@ -195,6 +195,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3034](../claims/Yin_C_A3034_v1.md#decision-reviewed-single-generator) permits unbounded intervening words around powers of a single generator, with a bound on the number of powers.
    [C3035](../claims/Yin_C_A3035_v1.md#decision-reviewed-all-scales) retains this test through all scales and allows the lamp action to factor through a quotient killing the original data.
    [C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) gives separation in measure even with unbounded complex parameters, by counting independent coordinates on a limiting graph.
+   [C3041](../claims/Yin_C_A3041_v1.md#decision-reviewed-specialization) tracks all the row bases to give one specialization over a normal subgroup for simultaneous rank and volume comparisons.
+   [C3042](../claims/Yin_C_A3042_v1.md#decision-reviewed-sharp-separation) gives the sharp bound \(\lceil k/2\rceil\) in the limit for the smooth scalar, and a finite integrated estimate in the locally indicable extension.
+   Test whether finitely many ordered degree comparisons and the uniform scalar bounds of [C2709](../claims/Yin_C_A2709_v1.md#decision-reviewed-minor-scales) give the integrated estimate already at marks of length at most a fixed fraction of the radius.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
