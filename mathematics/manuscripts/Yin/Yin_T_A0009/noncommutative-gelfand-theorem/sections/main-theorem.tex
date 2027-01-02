@@ -205,7 +205,7 @@ As the proof shows, this weaker condition at the single vector $u$ already impli
 \end{remark}
 
 To conclude, we examine what happens when $\cA$ is commutative.
-In this case, $\cQ_{\cG(\cA)}(f)$ reduces to $|f|^2$ on the extreme points of $S_1(\cA)$ (so $\star$ becomes pointwise multiplication there) and the norm $\|\cdot\|_{\cG(\cA)}$ collapses to the uniform norm.
+In this case, $\cQ_{\cG(\cA)}(f)$ reduces to $|f|^2$ on the extreme points of $S_1(\cA)$, so $\star$ becomes pointwise multiplication there and the norm $\|\cdot\|_{\cG(\cA)}$ collapses to the uniform norm.
 
 \begin{corollary}\label{cor:commutative-case}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -223,8 +223,12 @@ Whenever \textup{(i)}--\textup{(v)} hold, one has $\|f\|_{\cG(\cA)}=\|f\|_\infty
 \begin{proof}
 We first establish the equivalences among \textup{(i)}--\textup{(v)}.
 
-\textup{(i)} $\Longleftrightarrow$ \textup{(ii)} and \textup{(i)} $\Longrightarrow$ \textup{(iii)}.
-These follow immediately from Theorem~\ref{thm:main}.
+\textup{(i)} $\Longleftrightarrow$ \textup{(ii)}.
+By Theorem~\ref{thm:main}, $\Gamma\colon\cA\rightarrow(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is a $*$-isomorphism; in particular, it is a bijection satisfying $\Gamma(ab)=\Gamma(a)\star\Gamma(b)$ for all $a,b\in\cA$.
+Hence $\cA$ is commutative if and only if $f\star g=g\star f$ for all $f,g\in\Aff(S_1(\cA))$.
+
+\textup{(i)} $\Longrightarrow$ \textup{(iii)}.
+This follows immediately from Theorem~\ref{thm:main}.
 
 \textup{(iii)} $\Longrightarrow$ \textup{(i)}.
 Suppose \textup{(iii)} holds.
