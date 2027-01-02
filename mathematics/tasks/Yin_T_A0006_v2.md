@@ -104,6 +104,22 @@ All its evaluations are boundedly invertible, yet for every total computable \(g
 The group can be finitely presented with all torsion of order dividing two.
 In the torsion-free case even the existence of a finite lower bound on each such orbit implies complex strong Atiyah.
 The implication holds separately for finitely generated and finitely presented groups.
+
+[C3027](../claims/Yin_C_A3027_v1.md#decision-reviewed-interval) gives an interval of positive logarithms using one changing term in a scalar of augmentation one.
+Its inverse has absolute coefficient sum at most one.
+Any countable list from the interval occurs on a single torsion-free solvable group of derived length at most four.
+The proof counts four crossings between sites for any return affected by a new commutator relation.
+
+[C3028](../claims/Yin_C_A3028_v1.md#decision-reviewed-all-finite-logarithms) gives **every finite real** as \(\mathcal P\) of a boundedly invertible integral matrix on a finitely generated torsion-free group.
+Requiring decidable word problem gives exactly the computable reals.
+Any sequence \(t_e\) is possible on one two-generator torsion-free group with no nontrivial finite-dimensional linear representations, retaining decidability for uniformly computable sequences.
+One can use pencils in the two generators with at most three terms per row and column and size
+\[
+             O\big(1+\max(t_e,0)+\max(-t_e,0)^{1-\gamma}+\log(e+2)\big)
+\]
+for a fixed \(\gamma>0\).
+The fixed finitely presented torsion-free group \(V_*\) also realizes all computable reals, without an assertion of decidability there.
+These results use varying sizes.
 The Task remains active.
 
 ## A Brown radius criterion for both levels

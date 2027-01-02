@@ -184,6 +184,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3023](../claims/Yin_C_A3023_v1.md#decision-reviewed-invertible-size) keeps a bounded inverse at every finite circuit with the indicated marker input.
    [C3024](../claims/Yin_C_A3024_v1.md#decision-reviewed-invertible-orbit) gives an unbounded loss on just one moving entry under the respective rank failure, using the other marker patterns to dominate the mixed terms.
    A general torsion-free bound on these invertible orbits would therefore already prove the rank assertion.
+   [C3027](../claims/Yin_C_A3027_v1.md#decision-reviewed-interval) supplies an interval with one varying term and an absolutely summable inverse on torsion-free solvable groups.
+   [C3028](../claims/Yin_C_A3028_v1.md#decision-reviewed-all-finite-logarithms) attains all finite logarithms by varying size, with a sublinear size bound for large negative targets.
+   Test whether the rounded choices of C3021 on intervals as in C248 v2 give a fixed template attaining all nonpositive logarithms under rank failure.
+   Account for the contribution from values strictly between the two endpoints, since their negative logarithms need not be integrable.
    Check which exact label operations of the list construction are lost when all marker spectra are diffuse.
    In particular test the effect of replacing induced actions by their quotients on the data groups and the cost of allowing long words within each of the two lists.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.

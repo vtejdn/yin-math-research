@@ -2996,6 +2996,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3018](Yin_R_A3018_v1.md) | Independent review of the single varying entry and rates in C3024 | [v1](Yin_R_A3018_v1.md) |
 | [Yin_R_A3019](Yin_R_A3019_v1.md) | Independent review of common left translates for the central lamp equations in C3025 | [v1](Yin_R_A3019_v1.md) |
 | [Yin_R_A3020](Yin_R_A3020_v1.md) | Independent review of separation in one coset and the finite threshold in C3026 | [v1](Yin_R_A3020_v1.md) |
+| [Yin_R_A3021](Yin_R_A3021_v1.md) | Independent review of the interval on torsion-free solvable groups in C3027 | [v1](Yin_R_A3021_v1.md) |
+| [Yin_R_A3022](Yin_R_A3022_v1.md) | Independent review of exact finite logarithms on torsion-free groups in C3028 | [v1](Yin_R_A3022_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
