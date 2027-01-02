@@ -277,6 +277,9 @@ For [C2982](../claims/Yin_C_A2982_v1.md#singular-mass-on-one-orbit) the pointwis
 The [support map in C2983](../claims/Yin_C_A2983_v1.md#how-to-choose-the-word) takes products into unions and respects inversion and the action.
 [C2984](../claims/Yin_C_A2984_v1.md#a-condition-on-the-pointwise-stabilizers) counts every proper inclusion in the subgroup chain, including finite indices.
 For [C2985](../claims/Yin_C_A2985_v1.md#permutation-actions-and-an-additional-group-of-automorphisms) two sites have the same stabilizer when the very same elements of the acting group fix them.
+For [C2986](../claims/Yin_C_A2986_v1.md#a-relative-formula-before-omitting-zero) the relative operator equals the identity on the kernel of the conditional expectation.
+Its logarithmic loss charges a kernel, while the formula for the original pair at a common kernel omits zero.
+[C2987](../claims/Yin_C_A2987_v1.md#square-integral-input) multiplies the normalized loss by the matrix size to compare the original summed logarithms.
 
 ### Twists and the two reductions
 

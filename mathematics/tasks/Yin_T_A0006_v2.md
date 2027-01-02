@@ -1457,6 +1457,16 @@ An affine example has relative indices \(2^n\) and \(3^n\).
 [C2985](../claims/Yin_C_A2985_v1.md#decision-reviewed-site-tail) handles arbitrary permutations of sites in a restricted direct sum when the additional action preserves the partition by site stabilizers.
 This includes all commuting automorphisms if the lamp group admits no nontrivial homomorphism to its center.
 The normalized tail bound is explicit in the number of occupied sites and the other presentation parameters.
+
+[C2986](../claims/Yin_C_A2986_v1.md#decision-reviewed-relative-formula) gives a limit of regularized logarithmic differences even when both ordinary determinants are zero.
+For an integral square \(A\) whose Gram satisfies the two-generator quadratic inequality, let \(K\) be the finite-orbit subgroup and \(Y=E_K(AA^*)\).
+Under either set of hypotheses of [C2987](../claims/Yin_C_A2987_v1.md#decision-reviewed-orbit-loss) the kernel of \(Y\) agrees with that of \(AA^*\) and
+\[
+           2\mathcal P_G(A)=\mathcal P_K(Y)-kD,\qquad 0\le D<\infty .
+\]
+The cost \(D\) is the integral of a squared norm and is defined independently of the finiteness of the two individual logarithms.
+The comparison preserves the matrix size, at most squares the coefficient budget, and gives an explicit bound for \(D\) in the permutation case with the additional parameters of C2985.
+It does not control the number of occupied sites by the coefficient budget.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
