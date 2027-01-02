@@ -288,22 +288,3 @@ Finally, for every $f=\Gamma(a)\in\Aff(S_1(C(\Sigma)))$, combining Theorem~\ref{
 \]
 Hence $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S_1(\cA))$.
 \end{proof}
-
-\begin{remark}[Relation to noncommutative convexity and state-space geometry]\label{rem:literature-comparison}
-Theorem~\ref{thm:main} and Corollary~\ref{cor:commutative-case} can be compared along three axes with existing convex-geometric approaches to unital $C^*$-algebras.
-\begin{enumerate}
-\item \emph{Level-two operator system structures.}
-Under the correspondence $\Phi\mapsto\Theta_\Phi$, the family $\cG(\cA)$ is the level-$2$ matrix state space $S_2(\cA)$ of $\cA$ \cite{EW97,WW99}.
-Xhabli \cite{Xha11} studied minimal and maximal matrix-order structures determined by $k$-positive maps into $M_k(\C)$ (in particular at $k=2$), capturing linear matrix-order properties.
-Here, adjoining the map $\cQ_{\cG(\cA)}$ on $\Aff(S_1(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the multiplication.
-\item \emph{Noncommutative Choquet theory and Bauer simplices.}
-In the noncommutative convexity framework of \cite{DK25,KS22}, unital $C^*$-algebras are characterized via noncommutative Bauer simplices in the category of compact noncommutative convex sets spanning all finite and infinite Hilbert-space levels, with convex noncommutative envelopes formed across all levels.
-For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that recovering the norm, the map $a\mapsto a^*a$, and the product directly on scalar functions in $\Aff(S_1(\cA))$ requires only the family $\cG(\cA)$ of maps from the Bloch ball $B^3$; we do not pursue here an intrinsic characterization of which compact convex spaces $K$ equipped with families $\cG\subseteq\Aff(B^3,K)$ arise from unital $C^*$-algebras.
-In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduces $\cQ_{\cG(\cA)}(f)$ to the classical least continuous affine majorant of $|f|^2$ on the Bauer simplex $S_1(\cA)$ \cite{Alf71}.
-\item \emph{Orientations of $3$-balls in state spaces.}
-Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra $\cA^{\mathrm{op}}$ and reconstruct the $C^*$-product on $S_1(\cA)$ via orientations and Jordan-algebraic structure.
-In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are continuous affine maps $B^3\rightarrow S_1(\cA)$ induced by unital $2$-positive maps.
-For the opposite algebra $\cA^{\mathrm{op}}$ (which has the same state space $S_1(\cA^{\mathrm{op}})=S_1(\cA)$), a map $\Phi\colon\cA^{\mathrm{op}}\rightarrow M_2(\C)$ lies in $S_2(\cA^{\mathrm{op}})$ if and only if $T\circ\Phi\in S_2(\cA)$, where $T(M):=M^{\mathsf T}$ is the matrix transpose on $M_2(\C)$: indeed, for $D=(d_{ij})\in M_2(\cA)$ and $C:=(d_{ij}^*)$, one has $(T\circ\Phi)^{(2)}(C^*C)=\Phi^{(2)}(D^*\cdot_{\mathrm{op}} D)^{\mathsf T}$ (where $\cdot_{\mathrm{op}}$ denotes multiplication in $\cA^{\mathrm{op}}$).
-Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive \cite[Proposition~5.34]{AS01} (see also \cite[Chapter~1, p.~5]{Pau02}), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
-\end{enumerate}
-\end{remark}
