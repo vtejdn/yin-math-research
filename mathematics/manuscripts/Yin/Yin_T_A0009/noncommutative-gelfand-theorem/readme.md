@@ -4,9 +4,9 @@ Author: Yin (`Sheng Yin`).
 
 ## Purpose and Inputs
 
-This directory holds the standalone mathematical note **A noncommutative Gelfand duality by Bloch balls** inside the [Yin_T_A0009 manuscript project](../readme.md), focused exclusively on the main function-space representation theorem for general unital $C^*$-algebras and its commutative specialization.
+This directory holds the standalone mathematical note **A noncommutative Gelfand duality by Bloch balls** inside the [Yin_T_A0009 manuscript project](../readme.md), covering the forward function-space representation theorem, its commutative specialization, the intrinsic three-axiom converse characterization and contravariant categorical equivalences, minimal families (Bauer simplices), and finite-dimensional axiom-independence examples.
 The entry file is [main.tex](main.tex).
-It inputs the three section files in `sections/` ([introduction.tex](sections/introduction.tex), [preliminaries.tex](sections/preliminaries.tex), and [main-theorem.tex](sections/main-theorem.tex)) and the local cited-items-only BibTeX subset [references.bib](references.bib).
+It inputs the five section files in `sections/` ([introduction.tex](sections/introduction.tex), [preliminaries.tex](sections/preliminaries.tex), [main-theorem.tex](sections/main-theorem.tex), [axiomatic-duality.tex](sections/axiomatic-duality.tex), and [minimal-and-examples.tex](sections/minimal-and-examples.tex)) and the local cited-items-only BibTeX subset [references.bib](references.bib).
 Complete bibliographic data remains in the [canonical bibliography](../../../../literature/references.bib).
 No figures or external network inputs are required.
 

@@ -1,0 +1,597 @@
+% Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2, Theorem 1, Theorem 2), Yin_C_A2373_v1 (Theorem 1), Yin_C_A2376_v1 (Theorem 1), and Yin_C_A2395_v1 (Theorem 1).
+\section{Axiomatic characterization and duality}\label{sec:axiomatic-duality}
+
+In this section, we characterize intrinsically which compact convex spaces $K$ and families $\cG\subseteq\Aff(B^3,K)$ arise from unital $C^*$-algebras as $S_1(\cA)$ and $\cG(\cA)$, and we establish the resulting contravariant categorical equivalences.
+
+\subsection{\texorpdfstring{$M_2$}{M2}-convex combinations and intrinsic axioms}\label{subsec:axioms}
+
+For a compact convex space $K\subseteq E$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$ \cite[\S 46]{Mun00}.
+Throughout Sections~\ref{sec:axiomatic-duality} and~\ref{sec:minimal-and-examples}, we use the Pauli matrices
+\[
+ \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
+ \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\]
+the center state $\rho_0:=\frac{1}{2}I_2\in B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
+Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
+
+\begin{lemma}\label{lem:bloch-compactness-and-combinations}
+Let $K\subseteq E$ be a compact convex space.
+\begin{enumerate}
+\item The space $\Aff(B^3,K)$ is compact Hausdorff in the pointwise topology.
+Moreover, for every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$,
+\begin{equation}\label{eq:pauli-pullback}
+ \Theta^\#(f)
+ =f\bigl(\Theta(\rho_0)\bigr)I_2
+  +\frac{1}{2}\sum_{k=1}^3\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)\sigma_k,
+\end{equation}
+and the map $\Theta\mapsto\Theta^\#(f)$ from $\Aff(B^3,K)$ to $M_2(\C)$ is continuous.
+\item Let $r\ge 1$ be an integer, let $\Theta_1,\dots,\Theta_r\in\Aff(B^3,K)$, and let $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+Set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)\ge 0$ ($\rho\in B^3$).
+Then the formula
+\begin{equation}\label{eq:m2-convex-combination}
+ \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)
+ :=\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
+ \qquad(\rho\in B^3)
+\end{equation}
+defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$ satisfying
+\begin{equation}\label{eq:m2-convex-pullback}
+ \Theta^\#(f)=\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j
+ \qquad\bigl(f\in\Aff(K)\bigr).
+\end{equation}
+For fixed $(W_1,\dots,W_r)$, the map $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ is continuous for the pointwise topology on $\Aff(B^3,K)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
+Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
+
+We first show that every affine map $\Theta\colon B^3\rightarrow K\subseteq E$ is automatically continuous.
+Set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
+Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
+\[
+ \Theta(\rho)
+ =(1-s)\Theta(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\Theta(\rho_0)+\varepsilon_k v_k\bigr)
+ =\Theta(\rho_0)+\sum_{k=1}^3 r_k v_k.
+\]
+For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$, so $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
+Applying the preceding identity to $\tilde{\rho}$ and using $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\rho_0)+\frac{1}{2}\Theta(\rho)$ yields
+\[
+ \Theta(\rho)=\Theta(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k
+ \qquad(\rho\in B^3).
+\]
+Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
+
+By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
+By the automatic continuity just proved,
+\[
+ \Aff(B^3,K)
+ =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
+\]
+Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
+Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+
+Now let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
+Applying the affine expansion above to the scalar affine function $f\circ\Theta\colon B^3\rightarrow\C$ gives
+\[
+ f\bigl(\Theta(\rho)\bigr)
+ =f\bigl(\Theta(\rho_0)\bigr)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)
+ =\Tr_2(\rho M)
+\]
+for every $\rho\in B^3$.
+Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta^\#(f)=M$, proving \eqref{eq:pauli-pullback}.
+Since \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$, the map $\Theta\mapsto\Theta^\#(f)$ is continuous on $\Aff(B^3,K)$.
+
+(ii) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
+\[
+ \sum_{j=1}^r t_j(\rho)
+ =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*W_j\Biggr)
+ =\Tr_2(\rho)=1.
+\]
+Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
+By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta\colon B^3\rightarrow K$.
+
+To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
+For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
+If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
+\[
+ t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
+ =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
+  +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
+\]
+If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
+Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by the proof of part~(i), so $\Theta\in\Aff(B^3,K)$.
+
+For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and \eqref{eq:matrix-pullback} yields
+\[
+ f\bigl(\Theta(\rho)\bigr)
+ =\sum_{j:\,t_j(\rho)>0}\Tr_2\bigl(W_j\rho W_j^*\Theta_j^\#(f)\bigr)
+ =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j\Biggr).
+\]
+Uniqueness in \eqref{eq:matrix-pullback} gives \eqref{eq:m2-convex-pullback}.
+Finally, for fixed $(W_1,\dots,W_r)$ and $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$, which is continuous in $(\Theta_1,\dots,\Theta_r)$ for the pointwise topology.
+\end{proof}
+
+We now state the three intrinsic axioms on a compact convex space $K$ and a subset $\cG\subseteq\Aff(B^3,K)$:
+\begin{enumerate}[label=\textup{(A\arabic*)},ref=\textup{(A\arabic*)}]
+\item\label{ax:a1} The subset $\cG$ is closed in $\Aff(B^3,K)$ for the pointwise topology, contains all constant maps $\{\Theta_x\mid x\in K\}$, and satisfies $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\cG$ whenever $r\ge 1$, $\Theta_1,\dots,\Theta_r\in\cG$, and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+\item\label{ax:a2} For every $f\in\Aff(K)$, the function $\cQ_{\cG}(f)$ defined in \eqref{eq:explicit-envelope} belongs to $\Aff_{\R}(K)$.
+\item\label{ax:a3} For every $\Theta\in\cG$ and all $f_1,f_2\in\Aff(K)$, the block matrix
+\begin{equation}\label{eq:forward-2-pos}
+ M_\Theta(f_1,f_2)
+ :=\begin{pmatrix}
+  \Theta^\#(\overline{f_1}\star f_1) & \Theta^\#(\overline{f_1}\star f_2)\\
+  \Theta^\#(\overline{f_2}\star f_1) & \Theta^\#(\overline{f_2}\star f_2)
+ \end{pmatrix}
+\end{equation}
+belongs to $M_4(\C)_+$.
+\end{enumerate}
+
+Note that when \ref{ax:a1} and \ref{ax:a2} hold, Proposition~\ref{prop:polarized-product}\textup{(ii)} ensures that $\overline{f_i}\star f_j\in\Aff(K)$ for all $f_1,f_2\in\Aff(K)$, so each block of \eqref{eq:forward-2-pos} is well-defined.
+
+\begin{lemma}\label{lem:a1-compactness-attainment}
+Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}.
+\begin{enumerate}
+\item The space $\cG$ is compact Hausdorff in the pointwise topology and unitarily invariant.
+\item For every $f\in\Aff(K)$ and every $x\in K$, the supremum in \eqref{eq:explicit-envelope} and \eqref{eq:fixed-basepoint-envelope} is attained by some $\Theta_0\in\cG$ with $\Theta_0(e_1 e_1^*)=x$, so that
+\[
+ \cQ_{\cG}(f)(x)
+ =\max_{\substack{\Theta\in\cG\\\Theta(e_1 e_1^*)=x}}\bigl\|\Theta^\#(f)e_1\bigr\|_2^2.
+\]
+\item For every $f\in\Aff(K)$, the function $\cQ_{\cG}(f)\colon K\rightarrow[0,\infty)$ is concave and upper semicontinuous on $K$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Since $K$ is non-empty and $\cG$ contains $\{\Theta_x\mid x\in K\}$ and is closed in the compact Hausdorff space $\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}), $\cG$ is compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+For every $\Theta\in\cG$ and $U\in U(2)$, taking $r=1$ and $W_1=U$ in \eqref{eq:m2-convex-combination} gives $t_1(\rho)=\Tr_2(U\rho U^*)=1$ and $\mathcal{C}_{(U)}(\Theta)(\rho)=\Theta(U\rho U^*)=\Theta^U(\rho)$ ($\rho\in B^3$), so $\Theta^U\in\cG$ by \ref{ax:a1}.
+Thus $\cG$ is unitarily invariant.
+
+(ii) Fix $f\in\Aff(K)$ and $x\in K$.
+The evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$ from $\cG$ into the Hausdorff space $K$ is continuous, so the fiber $\cG_x:=\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ is closed in $\cG$ and contains $\Theta_x$, hence is non-empty and compact \cite[Theorem~26.2]{Mun00}.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}, the real-valued function $\Theta\mapsto\|\Theta^\#(f)e_1\|_2^2$ is continuous on $\cG_x$ and therefore attains its maximum on $\cG_x$ \cite[Theorem~27.4]{Mun00}.
+By Remark~\ref{rem:unitary-invariance-envelope}, this maximum equals $\cQ_{\cG}(f)(x)$.
+
+(iii) Fix $f\in\Aff(K)$.
+To prove concavity, let $x_1,x_2\in K$ and $t\in[0,1]$, and by part~\textup{(ii)} choose $\Theta_1,\Theta_2\in\cG$ with $\Theta_j(e_1 e_1^*)=x_j$ and $\|\Theta_j^\#(f)e_1\|_2^2=\cQ_{\cG}(f)(x_j)$ ($j=1,2$).
+In $\C^4=\C^2\oplus\C^2$, consider the unit vector $\xi:=\sqrt{t}\,e_1\oplus\sqrt{1-t}\,e_1$ and the vector $\eta:=\sqrt{t}\,\Theta_1^\#(f)e_1\oplus\sqrt{1-t}\,\Theta_2^\#(f)e_1$.
+Choose an orthonormal pair $\{v_1,v_2\}\subseteq\C^4$ with $v_1=\xi$ and $\eta\in\operatorname{span}\{v_1,v_2\}$, and let $V:=[v_1\ \ v_2]=\binom{W_1}{W_2}\in M_{4,2}(\C)$ with $W_1,W_2\in M_2(\C)$.
+Then $W_1^*W_1+W_2^*W_2=V^*V=I_2$, so $\Theta:=\mathcal{C}_{(W_1,W_2)}(\Theta_1,\Theta_2)$ belongs to $\cG$ by \ref{ax:a1}.
+Since $W_1 e_1=\sqrt{t}\,e_1$ and $W_2 e_1=\sqrt{1-t}\,e_1$, we have $W_1 e_1 e_1^* W_1^*=t\,e_1 e_1^*$ and $W_2 e_1 e_1^* W_2^*=(1-t)\,e_1 e_1^*$, whence \eqref{eq:m2-convex-combination} gives $\Theta(e_1 e_1^*)=tx_1+(1-t)x_2$.
+Moreover, by \eqref{eq:m2-convex-pullback},
+\[
+ \Theta^\#(f)e_1
+ =V^*\bigl(\Theta_1^\#(f)\oplus\Theta_2^\#(f)\bigr)Ve_1
+ =V^*\eta
+ =\begin{pmatrix}v_1^*\eta\\ v_2^*\eta\end{pmatrix}.
+\]
+Because $\eta\in\operatorname{span}\{v_1,v_2\}$ and $\{v_1,v_2\}$ is orthonormal, we obtain
+\[
+ \cQ_{\cG}(f)\bigl(tx_1+(1-t)x_2\bigr)
+ \ge\bigl\|\Theta^\#(f)e_1\bigr\|_2^2
+ =\|\eta\|_2^2
+ =t\,\cQ_{\cG}(f)(x_1)+(1-t)\,\cQ_{\cG}(f)(x_2).
+\]
+
+To prove upper semicontinuity, let $c\in\R$ and consider the superlevel set $S_c:=\{x\in K\mid\cQ_{\cG}(f)(x)\ge c\}$.
+By part~\textup{(ii)}, $S_c$ is the image of the closed (hence compact) subset $\{\Theta\in\cG\mid\|\Theta^\#(f)e_1\|_2^2\ge c\}$ of $\cG$ under the continuous evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$, so $S_c$ is compact and therefore closed in the Hausdorff space $K$ \cite[Theorems~26.2 and~26.5]{Mun00}.
+\end{proof}
+
+We first verify that every unital $C^*$-algebra satisfies \ref{ax:a1}--\ref{ax:a3}.
+
+\begin{proposition}\label{prop:forward-axioms}
+For every unital $C^*$-algebra $\cA$, the compact convex space $S_1(\cA)$ and the family $\cG(\cA)\subseteq\Aff(B^3,S_1(\cA))$ satisfy \ref{ax:a1}--\ref{ax:a3}.
+\end{proposition}
+
+\begin{proof}
+We verify \ref{ax:a1}, \ref{ax:a2}, and \ref{ax:a3} in turn.
+
+\ref{ax:a1} By Lemma~\ref{lem:cstar-probes-basic}, $\cG(\cA)$ contains every constant map $\Theta_\varphi$ ($\varphi\in S_1(\cA)$).
+To see that $\cG(\cA)$ is pointwise closed in $\Aff(B^3,S_1(\cA))$, let $(\Theta_{\Phi_\alpha})$ be a net in $\cG(\cA)$ ($\Phi_\alpha\in S_2(\cA)$) converging pointwise to $\Theta\in\Aff(B^3,S_1(\cA))$.
+Define $\Phi\colon\cA\rightarrow M_2(\C)$ by $\Phi(a):=\Theta^\#(\Gamma(a))$.
+By Lemma~\ref{lem:kadison-surjectivity} and Lemma~\ref{lem:bloch-pullback}\textup{(i)}, $\Phi$ is complex-linear with $\Phi(1)=I_2$.
+By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)}, we have $\Phi_\alpha(a)=\Theta_{\Phi_\alpha}^\#(\Gamma(a))\rightarrow\Theta^\#(\Gamma(a))=\Phi(a)$ in $M_2(\C)$ for every $a\in\cA$.
+For every $A\in M_2(\cA)_+$, we have $\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$ for all $\alpha$, and since $M_4(\C)_+$ is closed in $M_4(\C)$ \cite[Proposition~VIII.3.7]{Con90}, it follows that $\Phi^{(2)}(A)=\lim_\alpha\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$.
+Hence $\Phi\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$, \eqref{eq:matrix-pullback} gives
+\[
+ \Theta_\Phi(\rho)(a)
+ =\Tr_2\bigl(\rho\,\Phi(a)\bigr)
+ =\Tr_2\bigl(\rho\,\Theta^\#(\Gamma(a))\bigr)
+ =\Gamma(a)\bigl(\Theta(\rho)\bigr)
+ =\Theta(\rho)(a),
+\]
+so $\Theta=\Theta_\Phi\in\cG(\cA)$.
+
+Now let $\Phi_1,\dots,\Phi_r\in S_2(\cA)$ and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+Define $\Phi(a):=\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ ($a\in\cA$).
+Then $\Phi$ is complex-linear with $\Phi(1)=\sum_{j=1}^r W_j^*W_j=I_2$.
+For any $A\in M_2(\cA)_+$, setting $\widetilde{W}_j:=\operatorname{diag}(W_j,W_j)\in M_4(\C)$ gives $\Phi^{(2)}(A)=\sum_{j=1}^r\widetilde{W}_j^*\Phi_j^{(2)}(A)\widetilde{W}_j\in M_4(\C)_+$, so $\Phi\in S_2(\cA)$.
+By \eqref{eq:m2-convex-pullback} and \eqref{eq:probe-pullback-is-phi}, for every $a\in\cA$ and $\rho\in B^3$,
+\[
+ \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{\Phi_1},\dots,\Theta_{\Phi_r})(\rho)(a)
+ =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Phi_j(a)W_j\Biggr)
+ =\Tr_2\bigl(\rho\,\Phi(a)\bigr)
+ =\Theta_\Phi(\rho)(a),
+\]
+so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{\Phi_1},\dots,\Theta_{\Phi_r})=\Theta_\Phi\in\cG(\cA)$.
+This proves \ref{ax:a1}.
+
+\ref{ax:a2} By Lemma~\ref{lem:kadison-surjectivity} and Proposition~\ref{prop:cstar-quadratic-envelope}, every $f=\Gamma(a)\in\Aff(S_1(\cA))$ satisfies $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)\in\Aff_{\R}(S_1(\cA))$.
+
+\ref{ax:a3} Let $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) and $f_1,f_2\in\Aff(S_1(\cA))$.
+By Lemma~\ref{lem:kadison-surjectivity}, write $f_j=\Gamma(a_j)$ with $a_j\in\cA$ ($j=1,2$).
+By Theorem~\ref{thm:main} and \eqref{eq:probe-pullback-is-phi}, we have $\Theta_\Phi^\#(\overline{f_i}\star f_j)=\Theta_\Phi^\#(\Gamma(a_i^*a_j))=\Phi(a_i^*a_j)$ for $i,j\in\{1,2\}$.
+Setting $D:=\bigl(\begin{smallmatrix}a_1&a_2\\0&0\end{smallmatrix}\bigr)\in M_2(\cA)$, we have $D^*D=(a_i^*a_j)_{i,j=1}^2\in M_2(\cA)_+$, and therefore $M_{\Theta_\Phi}(f_1,f_2)=\Phi^{(2)}(D^*D)\in M_4(\C)_+$ by $2$-positivity of $\Phi$.
+\end{proof}
+
+\subsection{Converse reconstruction and automatic saturation}\label{subsec:converse-reconstruction}
+
+We next show that \ref{ax:a1}--\ref{ax:a3} automatically force complex-bilinearity, associativity, and submultiplicativity of $\star$, reconstruct a unital $C^*$-algebra on $\Aff(K)$ with state space $K$, and recover $\cG$ as the full family $\cG(\cA_K)$.
+The key tool is the following single-vector multiplicative identity at any maximizer of $\cQ_{\cG}(f)(x)$.
+
+\begin{lemma}\label{lem:vector-multiplicative-identity}
+Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}--\ref{ax:a3}.
+Let $x\in K$, let $f\in\Aff(K)$, and let $\Theta_0\in\cG$ satisfy $\Theta_0(e_1 e_1^*)=x$ and $\|\Theta_0^\#(f)e_1\|_2^2=\cQ_{\cG}(f)(x)$.
+Then for every $a\in\Aff(K)$,
+\begin{equation}\label{eq:vector-multiplicative}
+ \Theta_0^\#(a\star f)e_1=\Theta_0^\#(a)\,\Theta_0^\#(f)e_1.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We first record an unconditional scalar-shift identity for $\star$ that requires neither bilinearity nor associativity.
+Let $f,c\in\Aff(K)$ and $\alpha,\beta\in\C$, and put $w_k:=c+\mathrm{i}^k f$ and $\nu_k:=\beta+\mathrm{i}^k\alpha$ for $k\in\{0,1,2,3\}$.
+Applying \eqref{eq:q-shift} to $\cQ_{\cG}(w_k+\nu_k 1)$ inside \eqref{eq:polarized-product} and using $\sum_{k=0}^3\mathrm{i}^{mk}=4$ when $4\mid m$ and $0$ otherwise yields
+\begin{equation}\label{eq:star-scalar-shift}
+\begin{aligned}
+ (\overline{f+\alpha 1})\star(c+\beta 1)
+ &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG}(w_k+\nu_k 1)\\
+ &=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(\cQ_{\cG}(w_k)+\overline{\nu_k}w_k+\nu_k\overline{w_k}+|\nu_k|^2 1\bigr)\\
+ &=\overline{f}\star c+\overline{\alpha}c+\beta\overline{f}+\overline{\alpha}\beta 1.
+\end{aligned}
+\end{equation}
+
+Now fix $x\in K$, $f\in\Aff(K)$, and a maximizer $\Theta_0\in\cG$ as in the statement.
+Let $c\in\Aff(K)$ and let $v\in\C^2$ be any vector such that $\{e_1,v\}$ is a basis of $\C^2$.
+Expand $-\Theta_0^\#(f)e_1\in\C^2$ uniquely as
+\begin{equation}\label{eq:basis-expansion}
+ -\Theta_0^\#(f)e_1=\alpha e_1+\beta v
+ \qquad(\alpha,\beta\in\C).
+\end{equation}
+For each $\varepsilon>0$ and $\omega\in\C$ with $|\omega|=1$, set $\tilde{\beta}:=\varepsilon^{-1}\overline{\omega}\beta$ (so that $\varepsilon\omega\tilde{\beta}=\beta$, $\varepsilon^2\overline{\tilde{\beta}}=\varepsilon\omega\overline{\beta}$, and $\varepsilon^2|\tilde{\beta}|^2=|\beta|^2$), and define
+\[
+ g_1:=f+\alpha 1\in\Aff(K),\qquad
+ g_{2,\varepsilon}:=c+\tilde{\beta}1\in\Aff(K),\qquad
+ \eta_\varepsilon:=\begin{pmatrix}e_1\\\varepsilon\omega v\end{pmatrix}\in\C^4.
+\]
+By \ref{ax:a3}, $M_{\Theta_0}(g_1,g_{2,\varepsilon})\in M_4(\C)_+$, so $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0$.
+Expanding the four blocks of $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon$ by means of \eqref{eq:star-scalar-shift}, Lemma~\ref{lem:bloch-pullback}\textup{(i)}, and Proposition~\ref{prop:polarized-product}\textup{(i)} (which gives $\overline{\overline{g_{2,\varepsilon}}\star g_1}=\overline{g_1}\star g_{2,\varepsilon}$) yields:
+\begin{itemize}
+\item for the $(1,1)$ block,
+\[
+ e_1^*\Theta_0^\#(\overline{g_1}\star g_1)e_1
+ =e_1^*\Theta_0^\#(\overline{f}\star f)e_1+2\operatorname{Re}\bigl(\alpha\,e_1^*\Theta_0^\#(f)^*e_1\bigr)+|\alpha|^2;
+\]
+\item for the sum of the $(1,2)$ and $(2,1)$ blocks,
+\begin{align*}
+ 2\operatorname{Re}\bigl(\varepsilon\omega\,e_1^*\Theta_0^\#(\overline{g_1}\star g_{2,\varepsilon})v\bigr)
+ &=2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v+\overline{\alpha}\,e_1^*\Theta_0^\#(c)v\bigr]\Bigr)\\
+ &\quad+2\operatorname{Re}\bigl(\beta\,e_1^*\Theta_0^\#(f)^*v+\overline{\alpha}\beta\,e_1^*v\bigr);
+\end{align*}
+\item for the $(2,2)$ block,
+\[
+ \varepsilon^2 v^*\Theta_0^\#(\overline{g_{2,\varepsilon}}\star g_{2,\varepsilon})v
+ =\varepsilon^2 v^*\Theta_0^\#(\overline{c}\star c)v+2\varepsilon\operatorname{Re}\bigl(\omega\overline{\beta}\,v^*\Theta_0^\#(c)v\bigr)+|\beta|^2\|v\|_2^2.
+\]
+\end{itemize}
+By Proposition~\ref{prop:polarized-product}\textup{(i)}, \eqref{eq:rank-one-pullback}, and the choice of $\Theta_0$, we have $e_1^*\Theta_0^\#(\overline{f}\star f)e_1=\cQ_{\cG}(f)(x)=\|\Theta_0^\#(f)e_1\|_2^2$.
+Collecting powers of $\varepsilon$ and using \eqref{eq:basis-expansion}, the $\varepsilon^0$ term is
+\begin{align*}
+ &e_1^*\Theta_0^\#(\overline{f}\star f)e_1
+  +2\operatorname{Re}\bigl(e_1^*\Theta_0^\#(f)^*(\alpha e_1+\beta v)\bigr)
+  +\|\alpha e_1+\beta v\|_2^2\\
+ &\qquad=\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2-2\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2+\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2
+  =0.
+\end{align*}
+Since $\overline{\alpha}e_1^*+\overline{\beta}v^*=-(\Theta_0^\#(f)e_1)^*$ by \eqref{eq:basis-expansion}, the inequality $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0$ simplifies to
+\[
+ 0\le 2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)
+  +\varepsilon^2 v^*\Theta_0^\#(\overline{c}\star c)v.
+\]
+Dividing by $\varepsilon>0$ and letting $\varepsilon\downarrow 0$ gives
+\[
+ \operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)\ge 0
+\]
+for every $\omega\in\C$ with $|\omega|=1$, which forces
+\[
+ e_1^*\Theta_0^\#(\overline{f}\star c)v=\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v.
+\]
+Applying this equality to $v=e_2$ and $v=e_1+e_2$ and subtracting shows that it also holds for $v=e_1$, and hence $e_1^*\Theta_0^\#(\overline{f}\star c)=(\Theta_0^\#(f)e_1)^*\Theta_0^\#(c)$ in $M_{1,2}(\C)$.
+Taking matrix adjoints, setting $a:=\overline{c}\in\Aff(K)$, and using Lemma~\ref{lem:bloch-pullback}\textup{(i)} and Proposition~\ref{prop:polarized-product}\textup{(i)} yields \eqref{eq:vector-multiplicative}.
+\end{proof}
+
+\begin{theorem}\label{thm:converse-reconstruction}
+Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}--\ref{ax:a3}.
+\begin{enumerate}
+\item Equipped with the product $\star$ of \eqref{eq:polarized-product}, pointwise complex conjugation $f\mapsto\overline{f}$, and the norm $\|\cdot\|_{\cG}$ of \eqref{eq:probe-norm}, the space
+\[
+ \cA_K:=\bigl(\Aff(K),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG}\bigr)
+\]
+is a unital $C^*$-algebra whose positive cone is
+\begin{equation}\label{eq:converse-positive-cone}
+ (\cA_K)_+=\bigl\{h\in\Aff_{\R}(K)\;\big|\;h(x)\ge 0\text{ for all }x\in K\bigr\}.
+\end{equation}
+\item The point-evaluation map $\mathrm{ev}\colon K\rightarrow S_1(\cA_K)$ defined by $\mathrm{ev}(x)(f):=f(x)$ ($x\in K$, $f\in\cA_K$) is an affine homeomorphism onto $S_1(\cA_K)$ satisfying
+\begin{equation}\label{eq:automatic-saturation}
+ \bigl\{\mathrm{ev}\circ\Theta\;\big|\;\Theta\in\cG\bigr\}=\cG(\cA_K).
+\end{equation}
+Moreover, for every $f\in\cA_K$ and $x\in K$, the evaluation isomorphism $\Gamma_{\cA_K}\colon\cA_K\rightarrow\Aff(S_1(\cA_K))$ of Theorem~\ref{thm:main} satisfies $\Gamma_{\cA_K}(f)(\mathrm{ev}(x))=f(x)$, $\|f\|_{\cG}=\|\Gamma_{\cA_K}(f)\|_{\cG(\cA_K)}$, and $\Gamma_{\cA_K}(\cQ_{\cG}(f))=\cQ_{\cG(\cA_K)}(\Gamma_{\cA_K}(f))$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) We first verify that $\star$ is complex-bilinear and associative on $\Aff(K)$.
+Fix $x\in K$ and $f\in\Aff(K)$, and choose a maximizer $\Theta_0\in\cG$ for $\cQ_{\cG}(f)(x)$ with $\Theta_0(e_1 e_1^*)=x$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(ii)}).
+Left-multiplying \eqref{eq:vector-multiplicative} by $e_1^*$ and using \eqref{eq:rank-one-pullback} gives
+\begin{equation}\label{eq:scalar-multiplicative-converse}
+ (a\star f)(x)=e_1^*\Theta_0^\#(a\star f)e_1=e_1^*\Theta_0^\#(a)\,\Theta_0^\#(f)e_1
+ \qquad\bigl(a\in\Aff(K)\bigr).
+\end{equation}
+Because $\Theta_0$ depends only on $(x,f)$ and $a\mapsto\Theta_0^\#(a)$ is complex-linear (Lemma~\ref{lem:bloch-pullback}\textup{(i)}), the map $a\mapsto(a\star f)(x)$ is complex-linear at every $x\in K$; hence $\star$ is complex-linear in its first variable.
+By $\overline{f\star g}=\overline{g}\star\overline{f}$ (Proposition~\ref{prop:polarized-product}\textup{(i)}), for all $b_1,b_2\in\Aff(K)$ and $\mu_1,\mu_2\in\C$,
+\[
+ f\star(\mu_1 b_1+\mu_2 b_2)
+ =\overline{(\overline{\mu_1}\overline{b_1}+\overline{\mu_2}\overline{b_2})\star\overline{f}}
+ =\mu_1(f\star b_1)+\mu_2(f\star b_2),
+\]
+so $\star$ is complex-bilinear on $\Aff(K)$.
+
+Next, let $f,c\in\Aff(K)$ and $x\in K$, and keep the maximizer $\Theta_0$ for $(x,f)$.
+Applying \eqref{eq:scalar-multiplicative-converse} with $a:=\overline{f}\star c=\overline{\overline{c}\star f}$ and then \eqref{eq:vector-multiplicative} with $a=\overline{c}$ (using Lemma~\ref{lem:bloch-pullback}\textup{(i)}) yields
+\begin{equation}\label{eq:triple-product-quadratic}
+\begin{aligned}
+ \bigl((\overline{f}\star c)\star f\bigr)(x)
+ &=e_1^*\Theta_0^\#(\overline{c}\star f)^*\Theta_0^\#(f)e_1\\
+ &=\bigl(\Theta_0^\#(\overline{c}\star f)e_1\bigr)^*\Theta_0^\#(f)e_1\\
+ &=\bigl(\Theta_0^\#(\overline{c})\,\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(f)e_1\\
+ &=\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)\,\Theta_0^\#(f)e_1.
+\end{aligned}
+\end{equation}
+Replacing $c$ by $\overline{c}$ in \eqref{eq:triple-product-quadratic}, taking complex conjugates, and using $\overline{(\overline{f}\star\overline{c})\star f}=\overline{f}\star(c\star f)$ (Proposition~\ref{prop:polarized-product}\textup{(i)}) gives
+\begin{align*}
+ \bigl(\overline{f}\star(c\star f)\bigr)(x)
+ &=\overline{\bigl((\overline{f}\star\overline{c})\star f\bigr)(x)}\\
+ &=\overline{\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)^*\Theta_0^\#(f)e_1}\\
+ &=\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)\,\Theta_0^\#(f)e_1
+  =\bigl((\overline{f}\star c)\star f\bigr)(x).
+\end{align*}
+Since $x\in K$ is arbitrary, we have $\overline{f}\star(c\star f)=(\overline{f}\star c)\star f$ for all $f,c\in\Aff(K)$.
+For arbitrary $a,c,d\in\Aff(K)$, set $f_k:=d+\mathrm{i}^k\overline{a}$ ($k\in\{0,1,2,3\}$).
+Expanding the equality
+\[
+ \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\overline{f_k}\star(c\star f_k)
+ =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,(\overline{f_k}\star c)\star f_k
+\]
+by complex-bilinearity of $\star$ cancels all cross terms except the $k$-independent factor $\mathrm{i}^k\mathrm{i}^{-k}=1$, giving $a\star(c\star d)=(a\star c)\star d$.
+Thus $\star$ is associative.
+
+To prove submultiplicativity of $\|\cdot\|_{\cG}$, let $b,f\in\Aff(K)$ and $x\in K$, and again let $\Theta_0\in\cG$ attain $\cQ_{\cG}(f)(x)$ with $\Theta_0(e_1 e_1^*)=x$.
+Applying Proposition~\ref{prop:polarized-product}\textup{(i)}, associativity, and \eqref{eq:triple-product-quadratic} with $c:=\overline{b}\star b=\cQ_{\cG}(b)\in\Aff_{\R}(K)$, followed by Lemma~\ref{lem:bloch-pullback}\textup{(iii)}, Proposition~\ref{prop:polarized-product}\textup{(iii)}, and Proposition~\ref{prop:quadratic-envelope}\textup{(ii)}, yields
+\begin{align*}
+ \cQ_{\cG}(b\star f)(x)
+ &=\bigl(\overline{b\star f}\star(b\star f)\bigr)(x)
+  =\bigl((\overline{f}\star\cQ_{\cG}(b))\star f\bigr)(x)\\
+ &=\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(\cQ_{\cG}(b))\,\Theta_0^\#(f)e_1\\
+ &\le\bigl\|\Theta_0^\#(\cQ_{\cG}(b))\bigr\|\,\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2\\
+ &\le\|\cQ_{\cG}(b)\|_\infty\,\cQ_{\cG}(f)(x)
+  =\|b\|_{\cG}^2\,\cQ_{\cG}(f)(x)
+  \le\|b\|_{\cG}^2\|f\|_{\cG}^2.
+\end{align*}
+Taking the supremum over $x\in K$ and applying Proposition~\ref{prop:quadratic-envelope}\textup{(ii)} gives $\|b\star f\|_{\cG}^2\le\|b\|_{\cG}^2\|f\|_{\cG}^2$, so $\|b\star f\|_{\cG}\le\|b\|_{\cG}\|f\|_{\cG}$.
+Together with Proposition~\ref{prop:probe-norm} (completeness and $\|1\|_{\cG}=1$) and Proposition~\ref{prop:polarized-product}\textup{(i),(iii)} (unit, involution, and the $C^*$-norm identity $\|\overline{f}\star f\|_{\cG}=\|f\|_{\cG}^2$), this shows that $\cA_K$ is a unital $C^*$-algebra.
+
+We now verify \eqref{eq:converse-positive-cone}.
+For every $u\in\cA_K$, Proposition~\ref{prop:polarized-product}\textup{(i)} gives $\overline{u}\star u=\cQ_{\cG}(u)\ge 0$ on $K$.
+Conversely, let $h\in\Aff_{\R}(K)$ satisfy $h(x)\ge 0$ for all $x\in K$.
+If $h=0$, then $h\in(\cA_K)_+$.
+Otherwise, put $M:=\|h\|_\infty>0$.
+Then $-\frac{M}{2}\le h(x)-\frac{M}{2}\le\frac{M}{2}$ for every $x\in K$, so Proposition~\ref{prop:probe-norm} gives $\|h-\frac{M}{2}1\|_{\cG}=\|h-\frac{M}{2}1\|_\infty\le\frac{M}{2}$.
+Because $h-\frac{M}{2}1$ is self-adjoint in the unital $C^*$-algebra $\cA_K$, its spectrum lies in $[-\frac{M}{2},\frac{M}{2}]$ \cite[Propositions~2.6 and~2.8]{AS01}.
+Hence the spectrum of $h$ lies in $[0,M]\subseteq[0,\infty)$, so $h\in(\cA_K)_+$ \cite[Corollary~2.7]{AS01}.
+This proves \eqref{eq:converse-positive-cone}.
+
+(ii) By \eqref{eq:converse-positive-cone}, we have $\mathrm{ev}(x)\in S_1(\cA_K)$ for every $x\in K$.
+The map $\mathrm{ev}\colon K\rightarrow S_1(\cA_K)$ is affine and continuous (since $x\mapsto\mathrm{ev}(x)(f)=f(x)$ is continuous on $K$ for each $f\in\cA_K$).
+By Hahn--Banach separation in the real locally convex Hausdorff space $E$ \cite[Theorem~IV.3.9]{Con90}, $\Aff_{\R}(K)$ separates points of $K$, so $\mathrm{ev}$ is injective.
+Since $K$ is compact and $S_1(\cA_K)$ is Hausdorff, $\mathrm{ev}$ is an affine homeomorphism onto the compact convex subset $\mathrm{ev}(K)\subseteq S_1(\cA_K)$ \cite[Theorems~26.5 and~26.6]{Mun00}.
+Suppose for contradiction that there exists $\varphi_0\in S_1(\cA_K)\setminus\mathrm{ev}(K)$.
+Since every state on $\cA_K$ is determined by its restriction to $(\cA_K)_{\mathrm{sa}}=\Aff_{\R}(K)$, restricting states to $(\cA_K)_{\mathrm{sa}}$ embeds $S_1(\cA_K)$ continuously and injectively into the real weak$^*$ dual $((\cA_K)_{\mathrm{sa}}^*,\mathrm{wk}^*)$.
+By Hahn--Banach separation \cite[Theorems~IV.3.9 and~V.1.3]{Con90}, there exist $h\in\Aff_{\R}(K)$ and $\alpha\in\R$ such that $\varphi_0(h)<\alpha<h(x)$ for all $x\in K$.
+Then $h-\alpha 1\ge 0$ on $K$, so $h-\alpha 1\in(\cA_K)_+$ by \eqref{eq:converse-positive-cone}, yielding $\varphi_0(h)-\alpha=\varphi_0(h-\alpha 1)\ge 0$, a contradiction.
+Therefore $\mathrm{ev}\colon K\rightarrow S_1(\cA_K)$ is a surjective affine homeomorphism.
+
+Next we prove \eqref{eq:automatic-saturation}.
+Let $\Theta\in\cG$, and define $\Phi\colon\cA_K\rightarrow M_2(\C)$ by $\Phi(f):=\Theta^\#(f)$.
+By Lemma~\ref{lem:bloch-pullback}\textup{(i)}, $\Phi$ is complex-linear with $\Phi(1)=I_2$.
+By \cite[Lemma~3.13]{Pau02}, every element $A\in M_2(\cA_K)_+$ is a sum of two matrices of the form $(\overline{f_i}\star f_j)_{i,j=1}^2$ ($f_1,f_2\in\cA_K$), so \ref{ax:a3} implies $\Phi^{(2)}(A)\in M_4(\C)_+$ and hence $\Phi\in S_2(\cA_K)$.
+For every $\rho\in B^3$ and $f\in\cA_K$, we have
+\[
+ (\mathrm{ev}\circ\Theta)(\rho)(f)
+ =f\bigl(\Theta(\rho)\bigr)
+ =\Tr_2\bigl(\rho\,\Theta^\#(f)\bigr)
+ =\Theta_\Phi(\rho)(f),
+\]
+so $\mathrm{ev}\circ\Theta=\Theta_\Phi\in\cG(\cA_K)$.
+This proves $\{\mathrm{ev}\circ\Theta\mid\Theta\in\cG\}\subseteq\cG(\cA_K)$.
+
+For the reverse inclusion, let $\Psi\in S_2(\cA_K)$, so $\Theta_\Psi\in\cG(\cA_K)$.
+By \cite[Theorem~6.1]{Pau02}, $\Psi$ is unital completely positive.
+By Stinespring's dilation theorem \cite[Theorem~4.1 and p.~45]{Pau02}, there exist a Hilbert space $\mathcal{H}$ (with inner product $\langle\cdot,\cdot\rangle$ linear in the second variable), a unital $*$-representation $\pi\colon\cA_K\rightarrow\mathcal{B}(\mathcal{H})$ into the $C^*$-algebra $\mathcal{B}(\mathcal{H})$ of bounded linear operators on $\mathcal{H}$, and an isometry $V\colon\C^2\rightarrow\mathcal{H}$ such that $\Psi(b)=V^*\pi(b)V$ for all $b\in\cA_K$.
+Put $v_1:=Ve_1$ and $v_2:=Ve_2$, which are orthonormal vectors in $\mathcal{H}$, so that
+\[
+ \Psi(b)=\begin{pmatrix}\langle v_1,\pi(b)v_1\rangle & \langle v_1,\pi(b)v_2\rangle\\ \langle v_2,\pi(b)v_1\rangle & \langle v_2,\pi(b)v_2\rangle\end{pmatrix}
+ \qquad(b\in\cA_K).
+\]
+Since $b\mapsto\langle v_1,\pi(b)v_1\rangle$ lies in $S_1(\cA_K)$ and $\mathrm{ev}$ is bijective, there is a unique $x\in K$ with $b(x)=\langle v_1,\pi(b)v_1\rangle$ for all $b\in\cA_K$.
+
+We first treat the case where $v_2=\pi(a)v_1$ for some $a\in\cA_K$ satisfying $a(x)=0$ and $\cQ_{\cG}(a)(x)=\|\pi(a)v_1\|^2=1$.
+Choose $\Theta_0\in\cG$ with $\Theta_0(e_1 e_1^*)=x$ and $\|\Theta_0^\#(a)e_1\|_2^2=\cQ_{\cG}(a)(x)=1$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(ii)}), and set $u:=\Theta_0^\#(a)e_1\in\C^2$.
+By \eqref{eq:rank-one-pullback}, $e_1^*u=a(x)=0$, and $\|u\|_2=1$, so $\{e_1,u\}$ is an orthonormal basis of $\C^2$.
+Let $U\in U(2)$ be the unitary matrix satisfying $Ue_1=e_1$ and $Ue_2=u$.
+Then $\Theta_0^U\in\cG$ by Lemma~\ref{lem:a1-compactness-attainment}\textup{(i)}.
+For every $b\in\cA_K$, Lemma~\ref{lem:bloch-pullback}\textup{(v)}, \eqref{eq:rank-one-pullback}, and \eqref{eq:vector-multiplicative} give
+\begin{align*}
+ e_1^*(\Theta_0^U)^\#(b)e_1
+ &=e_1^*\Theta_0^\#(b)e_1=b(x)=\langle v_1,\pi(b)v_1\rangle,\\
+ e_1^*(\Theta_0^U)^\#(b)e_2
+ &=e_1^*\Theta_0^\#(b)u=e_1^*\Theta_0^\#(b\star a)e_1=(b\star a)(x)=\langle v_1,\pi(b)\pi(a)v_1\rangle,\\
+ e_2^*(\Theta_0^U)^\#(b)e_1
+ &=\overline{e_1^*(\Theta_0^U)^\#(\overline{b})e_2}
+  =\overline{\langle v_1,\pi(\overline{b})\pi(a)v_1\rangle}
+  =\langle\pi(a)v_1,\pi(b)v_1\rangle.
+\end{align*}
+Furthermore, applying \eqref{eq:vector-multiplicative} to $\overline{b}$ and taking adjoints gives $u^*\Theta_0^\#(b)=(\Theta_0^\#(\overline{b}\star a)e_1)^*=e_1^*\Theta_0^\#(\overline{a}\star b)$, and applying \eqref{eq:vector-multiplicative} once more gives
+\[
+ e_2^*(\Theta_0^U)^\#(b)e_2
+ =u^*\Theta_0^\#(b)u
+ =e_1^*\Theta_0^\#(\overline{a}\star b)\,\Theta_0^\#(a)e_1
+ =(\overline{a}\star b\star a)(x)
+ =\langle\pi(a)v_1,\pi(b)\pi(a)v_1\rangle.
+\]
+Hence $(\Theta_0^U)^\#(b)=\Psi(b)$ for all $b\in\cA_K$, and therefore $\mathrm{ev}\circ\Theta_0^U=\Theta_\Psi$.
+
+In the general case, let $\mathcal{L}:=\overline{\pi(\cA_K)v_1}\subseteq\mathcal{H}$ and decompose $v_2=w_0+w_1$ with $w_0\in\mathcal{L}$ and $w_1\in\mathcal{L}^\perp$.
+Because $\pi$ is a $*$-representation, both $\mathcal{L}$ and $\mathcal{L}^\perp$ reduce $\pi(\cA_K)$, so $\langle v_1,\pi(b)w_1\rangle=0$ and $\langle w_0,\pi(b)w_1\rangle=0$ for all $b\in\cA_K$.
+Moreover, $v_1\in\mathcal{L}$ and $v_2\perp v_1$ imply $w_0\perp v_1$ and $\|w_0\|^2+\|w_1\|^2=1$.
+If $w_0\ne 0$, set $\widehat{w}_0:=\|w_0\|^{-1}w_0\in\mathcal{L}\cap\{v_1\}^\perp$ and choose a sequence $(b_n)$ in $\cA_K$ with $\pi(b_n)v_1\rightarrow\widehat{w}_0$.
+Putting $\tilde{b}_n:=b_n-b_n(x)1$ gives $\langle v_1,\pi(\tilde{b}_n)v_1\rangle=0$ and $\pi(\tilde{b}_n)v_1=\pi(b_n)v_1-\langle v_1,\pi(b_n)v_1\rangle v_1\rightarrow\widehat{w}_0$, so $\|\pi(\tilde{b}_n)v_1\|\rightarrow 1$.
+For sufficiently large $n$, the normalized elements $a_n:=\|\pi(\tilde{b}_n)v_1\|^{-1}\tilde{b}_n$ satisfy $a_n(x)=0$, $\cQ_{\cG}(a_n)(x)=\|\pi(a_n)v_1\|^2=1$, and $\pi(a_n)v_1\rightarrow\widehat{w}_0$.
+By the cyclic case just established, for each such $n$ there exists $\Theta_n\in\cG$ whose pullback $\Theta_n^\#$ is the compression of $\pi$ to $\{v_1,\pi(a_n)v_1\}$.
+As $n\rightarrow\infty$, $\Theta_n^\#(b)$ converges for every $b\in\cA_K$ to the compression $\Phi_0(b)$ of $\pi(b)$ to $\{v_1,\widehat{w}_0\}$, so $\mathrm{ev}(\Theta_n(\rho))\rightarrow\Theta_{\Phi_0}(\rho)$ in $S_1(\cA_K)$ for every $\rho\in B^3$.
+Since $\mathrm{ev}$ is a homeomorphism, $\Theta_n$ converges pointwise to $\Theta^{(0)}:=\mathrm{ev}^{-1}\circ\Theta_{\Phi_0}$, and \ref{ax:a1} gives $\Theta^{(0)}\in\cG$.
+If $w_0=0$, set $\Theta^{(0)}:=\Theta_x\in\cG$.
+Similarly, if $w_1\ne 0$, let $y\in K$ be the unique point with $b(y)=\|w_1\|^{-2}\langle w_1,\pi(b)w_1\rangle$ ($b\in\cA_K$) and set $\Theta^{(1)}:=\Theta_y\in\cG$; if $w_1=0$, set $\Theta^{(1)}:=\Theta_x\in\cG$.
+
+Define $W_0:=\operatorname{diag}(1,\|w_0\|)$ and $W_1:=\operatorname{diag}(0,\|w_1\|)$ in $M_2(\C)$, so that $W_0^*W_0+W_1^*W_1=I_2$.
+By \ref{ax:a1}, the map $\Theta:=\mathcal{C}_{(W_0,W_1)}(\Theta^{(0)},\Theta^{(1)})$ belongs to $\cG$.
+Using \eqref{eq:m2-convex-pullback} together with $\langle v_1,\pi(b)w_1\rangle=0$ and $\langle w_0,\pi(b)w_1\rangle=0$, we obtain
+\begin{align*}
+ \Theta^\#(b)
+ &=W_0^*(\Theta^{(0)})^\#(b)W_0+W_1^*(\Theta^{(1)})^\#(b)W_1\\
+ &=\begin{pmatrix}\langle v_1,\pi(b)v_1\rangle & \langle v_1,\pi(b)w_0\rangle\\ \langle w_0,\pi(b)v_1\rangle & \langle w_0,\pi(b)w_0\rangle+\langle w_1,\pi(b)w_1\rangle\end{pmatrix}
+  =\Psi(b)
+\end{align*}
+for every $b\in\cA_K$ (including the cases $w_0=0$ and $w_1=0$).
+Thus $\mathrm{ev}\circ\Theta=\Theta_\Psi$, completing the proof of \eqref{eq:automatic-saturation}.
+
+Finally, for every $f\in\cA_K$ and $x\in K$, we have $\Gamma_{\cA_K}(f)(\mathrm{ev}(x))=\mathrm{ev}(x)(f)=f(x)$.
+Applying Theorem~\ref{thm:main} to $\cA_K$ yields $\|\Gamma_{\cA_K}(f)\|_{\cG(\cA_K)}=\|f\|_{\cG}$ and $\cQ_{\cG(\cA_K)}(\Gamma_{\cA_K}(f))=\Gamma_{\cA_K}(\overline{f}\star f)=\Gamma_{\cA_K}(\cQ_{\cG}(f))$.
+\end{proof}
+
+\subsection{Functoriality and contravariant equivalence}\label{subsec:functoriality}
+
+We now determine the morphisms corresponding under Theorem~\ref{thm:main} and Theorem~\ref{thm:converse-reconstruction} to unital $2$-positive maps and unital $*$-homomorphisms.
+For compact convex spaces $K_1,K_2$ and a continuous affine map $\psi\colon K_2\rightarrow K_1$, we write $\psi^*\colon\Aff(K_1)\rightarrow\Aff(K_2)$ for the pullback $(\psi^*f)(y):=f(\psi(y))$ ($f\in\Aff(K_1)$, $y\in K_2$).
+
+\begin{theorem}\label{thm:functoriality-duality}
+Let $K_1,K_2$ be compact convex spaces and let $\cG_1\subseteq\Aff(B^3,K_1)$ and $\cG_2\subseteq\Aff(B^3,K_2)$ satisfy \ref{ax:a1}--\ref{ax:a3}, with associated unital $C^*$-algebras $\cA_{K_1}$ and $\cA_{K_2}$.
+\begin{enumerate}
+\item A continuous affine map $\psi\colon K_2\rightarrow K_1$ satisfies $\psi\circ\Theta\in\cG_1$ for every $\Theta\in\cG_2$ if and only if $\psi^*\colon\cA_{K_1}\rightarrow\cA_{K_2}$ is a unital $2$-positive complex-linear map.
+Moreover, $\psi\mapsto\psi^*$ is a bijection from the set of all continuous affine maps $\psi\colon K_2\rightarrow K_1$ with $\psi\circ\cG_2\subseteq\cG_1$ onto the set of all unital $2$-positive complex-linear maps $\cA_{K_1}\rightarrow\cA_{K_2}$.
+\item A continuous affine map $\psi\colon K_2\rightarrow K_1$ satisfies
+\begin{equation}\label{eq:envelope-preserving}
+ \psi^*\bigl(\cQ_{\cG_1}(f)\bigr)=\cQ_{\cG_2}(\psi^*f)
+ \qquad\bigl(f\in\Aff(K_1)\bigr)
+\end{equation}
+if and only if $\psi^*\colon\cA_{K_1}\rightarrow\cA_{K_2}$ is a unital $*$-homomorphism, and every such map automatically satisfies $\psi\circ\cG_2\subseteq\cG_1$.
+\item The assignments $\cA\mapsto(S_1(\cA),\cG(\cA))$ and $(K,\cG)\mapsto\cA_K$ establish a contravariant equivalence between the category of unital $C^*$-algebras with unital $*$-homomorphisms and the category whose objects are pairs $(K,\cG)$ with $K$ a compact convex space and $\cG\subseteq\Aff(B^3,K)$ satisfying \ref{ax:a1}--\ref{ax:a3} and whose morphisms $(K_2,\cG_2)\rightarrow(K_1,\cG_1)$ are continuous affine maps $\psi\colon K_2\rightarrow K_1$ satisfying \eqref{eq:envelope-preserving}.
+The same assignments establish a contravariant equivalence when morphisms are taken to be unital $2$-positive complex-linear maps on the algebraic side and continuous affine maps satisfying $\psi\circ\cG_2\subseteq\cG_1$ on the geometric side.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+We first note that $\psi\mapsto\psi^*$ is a bijection from the set of all continuous affine maps $\psi\colon K_2\rightarrow K_1$ onto the set of all unital positive complex-linear maps $\Phi\colon\cA_{K_1}\rightarrow\cA_{K_2}$.
+Indeed, by \eqref{eq:converse-positive-cone}, $\psi^*$ is unital, positive, and complex-linear for every continuous affine $\psi\colon K_2\rightarrow K_1$.
+Conversely, if $\Phi\colon\cA_{K_1}\rightarrow\cA_{K_2}$ is unital, positive, and complex-linear, then $\Phi_*(\varphi):=\varphi\circ\Phi$ defines a continuous affine map $\Phi_*\colon S_1(\cA_{K_2})\rightarrow S_1(\cA_{K_1})$.
+Using the affine homeomorphisms $\mathrm{ev}_i\colon K_i\rightarrow S_1(\cA_{K_i})$ of Theorem~\ref{thm:converse-reconstruction}\textup{(ii)}, the composite $\psi:=\mathrm{ev}_1^{-1}\circ\Phi_*\circ\mathrm{ev}_2\colon K_2\rightarrow K_1$ is continuous and affine and satisfies
+\[
+ (\psi^*f)(y)
+ =\mathrm{ev}_1\bigl(\psi(y)\bigr)(f)
+ =\mathrm{ev}_2(y)\bigl(\Phi(f)\bigr)
+ =\Phi(f)(y)
+ \qquad\bigl(f\in\cA_{K_1},\ y\in K_2\bigr),
+\]
+so $\psi^*=\Phi$.
+Since $\Aff_{\R}(K_1)$ separates points of $K_1$, $\psi$ is uniquely determined by $\psi^*$.
+
+(i) Let $\psi\colon K_2\rightarrow K_1$ be continuous and affine.
+For every $\Theta\in\Aff(B^3,K_2)$, $f\in\Aff(K_1)$, and $\rho\in B^3$,
+\[
+ f\bigl((\psi\circ\Theta)(\rho)\bigr)
+ =(\psi^*f)\bigl(\Theta(\rho)\bigr)
+ =\Tr_2\bigl(\rho\,\Theta^\#(\psi^*f)\bigr),
+\]
+so uniqueness in \eqref{eq:matrix-pullback} gives $(\psi\circ\Theta)^\#(f)=\Theta^\#(\psi^*f)$.
+By Theorem~\ref{thm:converse-reconstruction}\textup{(ii)}, a map $\Theta\in\Aff(B^3,K_2)$ belongs to $\cG_2$ if and only if $\Theta^\#\in S_2(\cA_{K_2})$, and $\psi\circ\Theta\in\cG_1$ if and only if $(\psi\circ\Theta)^\#\in S_2(\cA_{K_1})$.
+Hence $\psi\circ\cG_2\subseteq\cG_1$ holds if and only if $\Lambda\circ\psi^*\in S_2(\cA_{K_1})$ for every $\Lambda\in S_2(\cA_{K_2})$.
+
+If $\psi^*$ is $2$-positive, then $(\Lambda\circ\psi^*)^{(2)}=\Lambda^{(2)}\circ(\psi^*)^{(2)}$ maps $M_2(\cA_{K_1})_+$ into $M_4(\C)_+$ for every $\Lambda\in S_2(\cA_{K_2})$, so $\psi\circ\cG_2\subseteq\cG_1$.
+Conversely, suppose that $\Lambda\circ\psi^*\in S_2(\cA_{K_1})$ for all $\Lambda\in S_2(\cA_{K_2})$, and let $A\in M_2(\cA_{K_1})_+$.
+Choose a faithful unital $*$-representation $\pi_0\colon\cA_{K_2}\rightarrow\mathcal{B}(\mathcal{H}_0)$ \cite[Theorem~VIII.5.17]{Con90}.
+Since $\|1\|_{\cG_2}=1$, we have $\dim\mathcal{H}_0\ge 1$.
+Set $\mathcal{H}:=\mathcal{H}_0\oplus\mathcal{H}_0$ (so $\dim\mathcal{H}\ge 2$) and $\pi(b):=\pi_0(b)\oplus\pi_0(b)\in\mathcal{B}(\mathcal{H})$ ($b\in\cA_{K_2}$).
+Then $\pi$ is a faithful unital $*$-representation, so $\pi(\cA_{K_2})$ is a norm-closed unital $C^*$-subalgebra of $\mathcal{B}(\mathcal{H})$ \cite[Theorem~VIII.4.8]{Con90}.
+Its entrywise amplification $\pi^{(2)}\colon M_2(\cA_{K_2})\rightarrow\mathcal{B}(\mathcal{H}\oplus\mathcal{H})$ is an injective unital $*$-homomorphism whose image $\mathcal{B}_2:=\pi^{(2)}(M_2(\cA_{K_2}))$ consists of all $T\in\mathcal{B}(\mathcal{H}\oplus\mathcal{H})$ whose four block entries lie in $\pi(\cA_{K_2})$, and is therefore a norm-closed unital $C^*$-subalgebra of $\mathcal{B}(\mathcal{H}\oplus\mathcal{H})$.
+
+Let $\xi_1,\xi_2\in\mathcal{H}$.
+Since $\dim\mathcal{H}\ge 2$, choose an orthonormal pair $\{u_1,u_2\}\subseteq\mathcal{H}$ with $\xi_1,\xi_2\in\operatorname{span}\{u_1,u_2\}$, write $\xi_q=c_{1q}u_1+c_{2q}u_2$ ($q\in\{1,2\}$), and define the isometry $V\colon\C^2\rightarrow\mathcal{H}$ by $V(\alpha_1,\alpha_2)^{\mathsf T}:=\alpha_1 u_1+\alpha_2 u_2$.
+Then $\Lambda(b):=V^*\pi(b)V$ belongs to $S_2(\cA_{K_2})$ \cite[Chapter~3, pp.~28--29]{Pau02}, so $(\Lambda\circ\psi^*)^{(2)}(A)\in M_4(\C)_+$.
+Evaluating $(\Lambda\circ\psi^*)^{(2)}(A)$ at $(c_{11},c_{21},c_{12},c_{22})^{\mathsf T}\in\C^4$ gives
+\[
+ \bigl\langle\xi_1\oplus\xi_2,\;\pi^{(2)}\bigl((\psi^*)^{(2)}(A)\bigr)(\xi_1\oplus\xi_2)\bigr\rangle\ge 0.
+\]
+Since $\xi_1,\xi_2\in\mathcal{H}$ were arbitrary, $\pi^{(2)}((\psi^*)^{(2)}(A))\in\mathcal{B}(\mathcal{H}\oplus\mathcal{H})_+$ \cite[Theorem~VIII.3.8]{Con90}.
+By spectral permanence in the $C^*$-subalgebra $\mathcal{B}_2\subseteq\mathcal{B}(\mathcal{H}\oplus\mathcal{H})$ \cite[Proposition~VIII.1.14, Definition~VIII.3.1, and Theorem~VIII.3.6]{Con90}, there exists $D\in M_2(\cA_{K_2})$ such that $\pi^{(2)}((\psi^*)^{(2)}(A))=\pi^{(2)}(D)^*\pi^{(2)}(D)=\pi^{(2)}(D^*D)$.
+Injectivity of $\pi^{(2)}$ yields $(\psi^*)^{(2)}(A)=D^*D\in M_2(\cA_{K_2})_+$.
+Thus $\psi^*$ is $2$-positive, proving \textup{(i)}.
+
+(ii) For any continuous affine map $\psi\colon K_2\rightarrow K_1$, the pullback $\psi^*$ is complex-linear, unital, and satisfies $\psi^*(\overline{f})=\overline{\psi^*f}$ for all $f\in\Aff(K_1)$.
+If \eqref{eq:envelope-preserving} holds, then applying $\psi^*$ to \eqref{eq:polarized-product} gives
+\[
+ \psi^*(f\star_1 g)
+ =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\psi^*\bigl(\cQ_{\cG_1}(g+\mathrm{i}^k\overline{f})\bigr)
+ =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG_2}\bigl(\psi^*g+\mathrm{i}^k\overline{\psi^*f}\bigr)
+ =(\psi^*f)\star_2(\psi^*g)
+\]
+for all $f,g\in\cA_{K_1}$, so $\psi^*$ is a unital $*$-homomorphism; in particular $\psi^*$ is completely positive \cite[Chapter~3, p.~28]{Pau02} and hence $\psi\circ\cG_2\subseteq\cG_1$ by part~\textup{(i)}.
+Conversely, if $\psi^*$ is a unital $*$-homomorphism, then Proposition~\ref{prop:polarized-product}\textup{(i)} gives
+\[
+ \psi^*\bigl(\cQ_{\cG_1}(f)\bigr)
+ =\psi^*(\overline{f}\star_1 f)
+ =\overline{\psi^*f}\star_2(\psi^*f)
+ =\cQ_{\cG_2}(\psi^*f)
+ \qquad\bigl(f\in\Aff(K_1)\bigr),
+\]
+proving \eqref{eq:envelope-preserving}.
+
+(iii) By Proposition~\ref{prop:forward-axioms}, Theorem~\ref{thm:converse-reconstruction}, and parts~\textup{(i)}--\textup{(ii)}, the two assignments are contravariant functors between the stated categories (sending $\Phi\colon\cA\rightarrow\mathcal{B}$ to $\Phi_*\colon S_1(\mathcal{B})\rightarrow S_1(\cA)$ and $\psi\colon K_2\rightarrow K_1$ to $\psi^*\colon\cA_{K_1}\rightarrow\cA_{K_2}$).
+For every unital $C^*$-algebra $\cA$ and every pair $(K,\cG)$ satisfying \ref{ax:a1}--\ref{ax:a3}, Theorem~\ref{thm:main} and Theorem~\ref{thm:converse-reconstruction}\textup{(ii)} provide isomorphisms $\Gamma_{\cA}\colon\cA\xrightarrow{\sim}\cA_{S_1(\cA)}$ and $\mathrm{ev}_K\colon(K,\cG)\xrightarrow{\sim}(S_1(\cA_K),\cG(\cA_K))$.
+These isomorphisms are natural: for any unital $2$-positive map $\Phi\colon\cA\rightarrow\mathcal{B}$, $a\in\cA$, and $\varphi\in S_1(\mathcal{B})$,
+\[
+ \bigl(\Phi_*^*(\Gamma_{\cA}(a))\bigr)(\varphi)
+ =\Gamma_{\cA}(a)(\varphi\circ\Phi)
+ =\varphi\bigl(\Phi(a)\bigr)
+ =\Gamma_{\mathcal{B}}\bigl(\Phi(a)\bigr)(\varphi),
+\]
+so $\Phi_*^*\circ\Gamma_{\cA}=\Gamma_{\mathcal{B}}\circ\Phi$; similarly, for any morphism $\psi\colon(K_2,\cG_2)\rightarrow(K_1,\cG_1)$, $y\in K_2$, and $f\in\cA_{K_1}$,
+\[
+ \bigl((\psi^*)_*(\mathrm{ev}_{K_2}(y))\bigr)(f)
+ =\mathrm{ev}_{K_2}(y)(\psi^*f)
+ =f\bigl(\psi(y)\bigr)
+ =\mathrm{ev}_{K_1}\bigl(\psi(y)\bigr)(f),
+\]
+so $(\psi^*)_*\circ\mathrm{ev}_{K_2}=\mathrm{ev}_{K_1}\circ\psi$.
+This establishes both contravariant equivalences.
+\end{proof}
