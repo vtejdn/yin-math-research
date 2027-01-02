@@ -29,6 +29,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_J_A0022](programs/Yin_J_A0022/readme.md) | Simultaneous identities and signed class counts when the first negative word has length eight | [C2906](../claims/Yin_C_A2906_v1.md#simultaneous-identities) |
 | [Yin_J_A0023](programs/Yin_J_A0023/readme.md) | Complete local forms and integer witnesses at the first negative word of length seven | [C2907](../claims/Yin_C_A2907_v1.md#the-complete-lists) |
 | [Yin_J_A0024](programs/Yin_J_A0024/readme.md) | Two coefficient tests for the stationary series at twelve primes of order greater than one | [C2940](../claims/Yin_C_A2940_v1.md#the-two-coefficient-tests) |
+| [Yin_J_A0025](programs/Yin_J_A0025/readme.md) | Three increases in normalized power traces below four phases | [C3077](../claims/Yin_C_A3077_v1.md#the-unitary-and-the-smaller-phase-counts) |
 | [Yin_J_F0001](programs/Yin_J_F0001/readme.md) | dr97-tree-commutator — finite free-group endpoint/suffix and auxiliary scalar-column comparisons |  |
 | [Yin_J_F0002](programs/Yin_J_F0002/readme.md) | miy22-commutators — finite exact Fock word-action and adjoint-sign comparisons |  |
 | [Yin_J_F0003](programs/Yin_J_F0003/readme.md) | ms23-dual-combinatorics — finite exact q-polynomial dual, crossing and one-variable checks |  |

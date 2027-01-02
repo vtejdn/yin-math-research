@@ -3047,6 +3047,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3069](Yin_R_A3069_v1.md) | Independent review of the two unitary tests in C3074 | [v1](Yin_R_A3069_v1.md) |
 | [Yin_R_A3070](Yin_R_A3070_v1.md) | Independent review of the scalar unitary in C3075 | [v1](Yin_R_A3070_v1.md) |
 | [Yin_R_A3071](Yin_R_A3071_v1.md) | Independent review of the entropy bounds in C3076 | [v1](Yin_R_A3071_v1.md) |
+| [Yin_R_A3072](Yin_R_A3072_v1.md) | Independent review of real frequencies and the three lower-phase witnesses in C3077 | [v1](Yin_R_A3072_v1.md) |
+| [Yin_R_A3073](Yin_R_A3073_v1.md) | Independent review of finite trace recovery and the entropy bounds in C3078 | [v1](Yin_R_A3073_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

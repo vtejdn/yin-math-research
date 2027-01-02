@@ -226,7 +226,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3074](../claims/Yin_C_A3074_v1.md#decision-reviewed-unitaries) measures the logarithmic deviation of C1191 with one scalar unitary and recovers absolute size in a two by two test.
    [C3075](../claims/Yin_C_A3075_v1.md#decision-reviewed-trace-column) gives the single scalar test over two central variables with a sharp trace comparison at every cutoff.
    [C3076](../claims/Yin_C_A3076_v1.md#decision-reviewed-opposite-corrections) gives opposite entropy corrections in the angle and in the distribution of Fourier energy.
-   For the finite unitary of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers), test monotonicity at successive powers and whether the same two entropy estimates have forms involving just rational traces.
+   [C3077](../claims/Yin_C_A3077_v1.md#decision-reviewed-consecutive-powers) proves strict decrease at all positive frequencies for the finite unitary of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers).
+   [C3078](../claims/Yin_C_A3078_v1.md#decision-reviewed-finite-observations) gives a finite observation test with increasing accuracy, no kernel input and the two entropy comparisons.
+   Find the best rate away from zero for monotone polynomial estimates that respect the omitted value at zero.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.

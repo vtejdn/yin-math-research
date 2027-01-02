@@ -1923,6 +1923,14 @@ The relative entropy of the circle law and the Shannon entropy of the probabilit
 Their sum differs from twice the series by at most twenty when finite.
 Both are infinite on the unrestricted divergent example of C1114.
 
+[C3077](../claims/Yin_C_A3077_v1.md#decision-reviewed-consecutive-powers) gives strictly decreasing normalized power traces for the finite group ring unitary of C2207.
+The real cosine transform decreases at every positive frequency.
+Four phases are necessary for the consecutive-power assertion in that recursion by [J25](../computations/programs/Yin_J_A0025/readme.md#results-and-limits).
+[C3078](../claims/Yin_C_A3078_v1.md#decision-reviewed-finite-observations) uses the differences as probabilities, leaving the kernel contribution at infinity.
+From the rational traces through stage \(m\ge18\) it gives increasing lower approximations to \(-\mathcal P_G(A)/(4k)\) for sparse inputs without a nullity oracle.
+The entropy of these differences and the relative entropy of the circle law each test the two integral bounds, including on a single group.
+The divergent example of C2209 still meets its arithmetic congruences and the stronger monotonicity.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
