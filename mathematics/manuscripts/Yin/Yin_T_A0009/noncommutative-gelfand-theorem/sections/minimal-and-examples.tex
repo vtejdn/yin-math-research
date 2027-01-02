@@ -134,7 +134,8 @@ By convexity of $z\mapsto|z|^2$ on $\C$ and continuity of $f$ and $h_0$,
 By \eqref{eq:minimal-upper-set}, $h_0\in\cU_{\cG_{\mathrm{min}}(K)}(f)$, so for every $\Theta\in\cG_{\mathrm{min}}(K)$ and unit vector $u\in\C^2$ with $\Theta(uu^*)=x$, the positivity of $\Theta^\#(h_0)-\Theta^\#(f)^*\Theta^\#(f)$ gives $h_0(x)=u^*\Theta^\#(h_0)u\ge\|\Theta^\#(f)u\|_2^2$.
 Taking the supremum yields $\cQ_{\cG_{\mathrm{min}}(K)}(f)(x)\le h_0(x)$ for all $x\in K$.
 Conversely, for every $e\in X$, Proposition~\ref{prop:quadratic-envelope}\textup{(i)} gives $\cQ_{\cG_{\mathrm{min}}(K)}(f)(e)\ge|f(e)|^2=h_0(e)$.
-By concavity of $\cQ_{\cG_{\mathrm{min}}(K)}(f)$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}), we have $\cQ_{\cG_{\mathrm{min}}(K)}(f)(y)\ge h_0(y)$ for every $y\in\operatorname{co}(X)$, and by upper semicontinuity (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}), the closed set $\{x\in K\mid\cQ_{\cG_{\mathrm{min}}(K)}(f)(x)\ge h_0(x)\}$ contains $\overline{\operatorname{co}}(X)=K$.
+By concavity of $\cQ_{\cG_{\mathrm{min}}(K)}(f)$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}), we have $\cQ_{\cG_{\mathrm{min}}(K)}(f)(y)\ge h_0(y)$ for every $y\in\operatorname{co}(X)$.
+By upper semicontinuity (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}), the closed set $\{x\in K\mid\cQ_{\cG_{\mathrm{min}}(K)}(f)(x)\ge h_0(x)\}$ contains $\overline{\operatorname{co}}(X)=K$.
 Hence $\cQ_{\cG_{\mathrm{min}}(K)}(f)=h_0=R^{-1}(|R(f)|^2)\in\Aff_{\R}(K)$, proving \textup{(i)}.
 
 Applying $R$ to \eqref{eq:polarized-product} then yields
@@ -173,7 +174,8 @@ Then $B^3$ and $\cG_{\mathrm{unor}}$ satisfy \ref{ax:a1}, whereas \ref{ax:a2} fa
 In both parts, the same composition and continuity argument as in Lemma~\ref{lem:minimal-family-properties}\textup{(i)} shows that $\cG_{\mathrm{sym}}$ and $\cG_{\mathrm{unor}}$ satisfy \ref{ax:a1}.
 
 (i) Write $K_{\mathrm{sym}}=\{\frac{1}{2}(I_2+r_1\sigma_1+r_3\sigma_3)\mid r_1^2+r_3^2\le 1\}$.
-Every $h\in\Aff_{\R}(K_{\mathrm{sym}})$ has the form $h_C(\rho):=\Tr_2(\rho C)$ for a unique real symmetric matrix $C=c_0 I_2+c_1\sigma_1+c_3\sigma_3$ ($c_0,c_1,c_3\in\R$), and since $C^{\mathsf T}=C$ we have $\Theta_{\mathrm{inc}}^\#(h_C)=C$.
+Every $h\in\Aff_{\R}(K_{\mathrm{sym}})$ has the form $h_C(\rho):=\Tr_2(\rho C)$ for a unique real symmetric matrix $C=c_0 I_2+c_1\sigma_1+c_3\sigma_3$ ($c_0,c_1,c_3\in\R$).
+Since $C^{\mathsf T}=C$, we have $\Theta_{\mathrm{inc}}^\#(h_C)=C$.
 Put $A_0:=\sigma_1+\mathrm{i}\sigma_3$ (so $A_0^{\mathsf T}=A_0$ and $\Theta_{\mathrm{inc}}^\#(f_0)=A_0$).
 Direct calculation gives
 \[
@@ -186,7 +188,8 @@ For any $h_C\in\cU_{\cG_{\mathrm{sym}}}(f_0)$, evaluating at $\Theta_{\mathrm{in
  C-A_0^*A_0=(c_0-2)I_2+c_1\sigma_1-2\sigma_2+c_3\sigma_3\in M_2(\C)_+,
 \]
 which holds if and only if $c_0-2\ge(c_1^2+4+c_3^2)^{1/2}$; in particular, $c_{*,0}\ge 4$.
-Conversely, whenever $c_0=2+(c_1^2+4+c_3^2)^{1/2}$, we have $C\ge A_0^*A_0$ in $M_2(\C)$, and hence for every $\rho\in K_{\mathrm{sym}}$, applying Lemma~\ref{lem:choi-schwarz} to $\Phi(A):=\Tr_2(\rho A)I_2\in S_2(M_2(\C))$ gives $h_C(\rho)=\Tr_2(\rho C)\ge\Tr_2(\rho A_0^*A_0)\ge|\Tr_2(\rho A_0)|^2=|f_0(\rho)|^2$, so $\Theta_\rho^\#(h_C)\ge\Theta_\rho^\#(f_0)^*\Theta_\rho^\#(f_0)$.
+Conversely, whenever $c_0=2+(c_1^2+4+c_3^2)^{1/2}$, we have $C\ge A_0^*A_0$ in $M_2(\C)$.
+For every $\rho\in K_{\mathrm{sym}}$, applying Lemma~\ref{lem:choi-schwarz} to $\Phi(A):=\Tr_2(\rho A)I_2\in S_2(M_2(\C))$ then gives $h_C(\rho)=\Tr_2(\rho C)\ge\Tr_2(\rho A_0^*A_0)\ge|\Tr_2(\rho A_0)|^2=|f_0(\rho)|^2$, so $\Theta_\rho^\#(h_C)\ge\Theta_\rho^\#(f_0)^*\Theta_\rho^\#(f_0)$.
 By the same block-isometry inequality as in Lemma~\ref{lem:minimal-family-properties}\textup{(ii)} and closedness of $M_2(\C)_+$, it follows that $h_C\in\cU_{\cG_{\mathrm{sym}}}(f_0)$.
 Choosing $c_1=0$ and $c_3=\mp t$ ($t>0$) and evaluating the pointwise least element $h_{C_*}$ at $\rho_3^\pm\in K_{\mathrm{sym}}$ yields
 \[
@@ -278,7 +281,8 @@ By cyclicity of $\Tr_2$, we have $\operatorname{Re}(pr\overline{q}s)=\operatorna
 Identify $\R^7$ with the $7$-dimensional subspace $\{(p,q)\in\mathbb{O}\mid\operatorname{Re}(p)=0\}=(1,0)^\perp$.
 For every $a=(p,q)\in\R^7$, we have $\overline{p}=-p$ and hence $a^2=(p^2-\overline{q}q,q(p+\overline{p}))=-|a|^2(1,0)$.
 For $a,b\in\R^7$, the $(1,0)$-component of $ab$ is $-\langle a,b\rangle$, and we define $a\times b\in\R^7$ to be the $\R^7$-component of $ab$, so that $ab=-\langle a,b\rangle(1,0)+a\times b$.
-Then $\times\colon\R^7\times\R^7\rightarrow\R^7$ is real-bilinear and alternating ($a\times a=0$), norm multiplicativity gives $|a\times b|^2=|a|^2|b|^2-\langle a,b\rangle^2$, and polarizing $|xy|^2=|x|^2|y|^2$ yields $\langle ab,a\rangle=|a|^2\langle b,(1,0)\rangle=0$ and similarly $\langle ab,b\rangle=0$, so $a\times b\perp a,b$.
+Then $\times\colon\R^7\times\R^7\rightarrow\R^7$ is real-bilinear and alternating ($a\times a=0$), and norm multiplicativity gives $|a\times b|^2=|a|^2|b|^2-\langle a,b\rangle^2$.
+Moreover, polarizing $|xy|^2=|x|^2|y|^2$ yields $\langle ab,a\rangle=|a|^2\langle b,(1,0)\rangle=0$ and similarly $\langle ab,b\rangle=0$, so $a\times b\perp a,b$.
 Consequently, the trilinear form $\langle a\times b,c\rangle$ is completely alternating, and for every unit vector $x\in\R^7$ the linear operator $J_x(b):=x\times b$ is a skew-adjoint orthogonal operator on $x^\perp$ satisfying $J_x^2=-I_{x^\perp}$.
 In particular, for any orthonormal pair $u,v\in\R^7$, the $3$-plane $P:=\operatorname{span}\{u,v,u\times v\}$ satisfies $u\times v\perp u,v$, $(u\times v)\times u=v$, $v\times(u\times v)=u$, and $P\times P^\perp\subseteq P^\perp$.
 
@@ -313,7 +317,8 @@ For any orthonormal pair $u,v\in\R^7$ with $P:=\operatorname{span}\{u,v,u\times 
 \]
 so that $\Theta_{u,v}^\#(u)=\sigma_1$, $\Theta_{u,v}^\#(v)=\sigma_2$, $\Theta_{u,v}^\#(u\times v)=\sigma_3$, and $\Theta_{u,v}^\#(w)=0$ for all $w\in P^\perp$.
 Writing $\sigma(z):=z_1\sigma_1+z_2\sigma_2+z_3\sigma_3$ for $z=z_1 u+z_2 v+z_3(u\times v)\in P$, Pauli multiplication gives $\sigma(z)\sigma(w)=\langle z,w\rangle I_2+\mathrm{i}\sigma(z\times w)$ ($z,w\in P$).
-Decomposing $a=a_P+a'$ and $b=b_P+b'$ along $P\oplus P^\perp$ and writing $\operatorname{pr}_P$ for the orthogonal projection of $\R^7$ onto $P$, since $P\times P^\perp\subseteq P^\perp$ we have $\operatorname{pr}_P(a\times b)=a_P\times b_P+\operatorname{pr}_P(a'\times b')$, and hence
+Decompose $a=a_P+a'$ and $b=b_P+b'$ along $P\oplus P^\perp$, and write $\operatorname{pr}_P$ for the orthogonal projection of $\R^7$ onto $P$.
+Since $P\times P^\perp\subseteq P^\perp$, we have $\operatorname{pr}_P(a\times b)=a_P\times b_P+\operatorname{pr}_P(a'\times b')$, and hence
 \[
  \Theta_{u,v}^\#(q(a+\mathrm{i}b))-\Theta_{u,v}^\#(a+\mathrm{i}b)^*\Theta_{u,v}^\#(a+\mathrm{i}b)
  =\bigl(|a'|^2+|b'|^2\bigr)I_2-2\sigma\bigl(\operatorname{pr}_P(a'\times b')\bigr).
@@ -352,7 +357,8 @@ Substituting $\cQ_{\cG_7}=q$ into \eqref{eq:polarized-product} gives the complex
 Fix an orthonormal pair $v_1,v_2\in\R^7$, put $v_3:=v_1\times v_2$, choose a unit vector $v_4\in\operatorname{span}\{v_1,v_2,v_3\}^\perp$, and set $v_{4+j}:=v_j\times v_4$ for $j\in\{1,2,3\}$.
 Because $-J_{v_4}$ is an orthogonal operator on $v_4^\perp$ mapping $P:=\operatorname{span}\{v_1,v_2,v_3\}$ into $P^\perp\cap v_4^\perp$, $\{v_1,\dots,v_7\}$ is an orthonormal basis of $\R^7$ with $v_4\times v_{4+j}=v_j$ ($j=1,2,3$).
 For any pairwise orthogonal unit vectors $x,y,z\in\R^7$, applying $J_s^2=-I_{s^\perp}$ to $s:=(x+y)/\sqrt{2}$ yields $x\times(y\times z)=-y\times(x\times z)$.
-Applying this to $(v_4,v_1,v_6)$, $(v_4,v_2,v_7)$, and $(v_4,v_3,v_5)$ gives $v_4\times(v_1\times v_6)=-v_1\times v_2=-v_3=v_4\times(-v_7)$ (and cyclically), whence injectivity of $J_{v_4}$ on $v_4^\perp$ yields $v_1\times v_6=-v_7$, $v_2\times v_7=-v_5$, and $v_3\times v_5=-v_6$, and hence also $v_5\times v_6=-v_3$, $v_6\times v_7=-v_1$, and $v_7\times v_5=-v_2$.
+Applying this to $(v_4,v_1,v_6)$, $(v_4,v_2,v_7)$, and $(v_4,v_3,v_5)$ gives $v_4\times(v_1\times v_6)=-v_1\times v_2=-v_3=v_4\times(-v_7)$ (and cyclically).
+By injectivity of $J_{v_4}$ on $v_4^\perp$, it follows that $v_1\times v_6=-v_7$, $v_2\times v_7=-v_5$, and $v_3\times v_5=-v_6$, and hence also $v_5\times v_6=-v_3$, $v_6\times v_7=-v_1$, and $v_7\times v_5=-v_2$.
 In particular,
 \[
  (v_1\star v_2)\star v_4=(\mathrm{i}v_3)\star v_4=-v_7

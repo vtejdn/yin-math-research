@@ -99,7 +99,8 @@ defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in
 
 \begin{proof}
 (i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
-Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$.
+Since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
 In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
 
 Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map, and set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
@@ -305,7 +306,8 @@ For each $f\in\Aff(K)$, we define $\cQ_{\cG}(f)\colon K\rightarrow[0,\infty)$ po
 \end{equation}
 \end{definition}
 
-Note that for every $x\in K$ and every unit vector $u\in\C^2$, the constant map $\Theta_x\in\cG$ satisfies $\Theta_x(uu^*)=x$, so the index set in \eqref{eq:explicit-envelope} is non-empty, while $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ (Lemma~\ref{lem:bloch-pullback}\textup{(iii)}) ensures that \eqref{eq:explicit-envelope} is finite.
+Note that for every $x\in K$ and every unit vector $u\in\C^2$, the constant map $\Theta_x\in\cG$ satisfies $\Theta_x(uu^*)=x$, so the index set in \eqref{eq:explicit-envelope} is non-empty.
+Moreover, $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ (Lemma~\ref{lem:bloch-pullback}\textup{(iii)}) ensures that \eqref{eq:explicit-envelope} is finite.
 
 \begin{proposition}\label{prop:quadratic-envelope}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ contain $\{\Theta_x\mid x\in K\}$.
