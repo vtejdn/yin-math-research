@@ -121,6 +121,12 @@ for a fixed \(\gamma>0\).
 The fixed finitely presented torsion-free group \(V_*\) also realizes all computable reals, without an assertion of decidability there.
 These results use varying sizes.
 
+[C3032](../claims/Yin_C_A3032_v1.md#decision-reviewed-uniform-lists) characterizes the sets of finite values realizable on groups with uniformly decidable word problems using a finite logarithmic moment of some order above one for each input.
+They are exactly the subsets of uniformly computable sequences.
+For any prescribed such list of groups there are computable real values in every open interval forcing infinite moments of all orders above one on every representation on that list.
+One can include the group of C3020, where these values occur on injective scalar squares.
+The logarithmic integral over the positive spectrum near zero can be forced to decay slower than a prescribed uniform family of rates on every such representation.
+
 [C3029](../claims/Yin_C_A3029_v1.md#decision-reviewed-weighted-intervals) uses a positive contraction with two endpoint masses to select a sum of regularized logarithmic losses on finite intervals.
 It includes the costs at all intermediate values of the contraction, with an additive error uniform in the subsets, regularization and lower spectral bound of the positive input.
 The test includes the kernel at zero.

@@ -3001,6 +3001,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3023](Yin_R_A3023_v1.md) | Independent review of the interval weights and the uniform error in C3029 | [v1](Yin_R_A3023_v1.md) |
 | [Yin_R_A3024](Yin_R_A3024_v1.md) | Independent review of absolute precision with one moving entry in C3030 | [v1](Yin_R_A3024_v1.md) |
 | [Yin_R_A3025](Yin_R_A3025_v1.md) | Independent review of exact values with two entries and density in C3031 | [v1](Yin_R_A3025_v1.md) |
+| [Yin_R_A3026](Yin_R_A3026_v1.md) | Independent review of uniform lists of logarithms and slow tails in C3032 | [v1](Yin_R_A3026_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
