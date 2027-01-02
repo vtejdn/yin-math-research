@@ -1896,6 +1896,13 @@ If the derivative series in C3067 diverges at order \(q\) and the output has fin
 When \(g\) lies outside the Laurent fraction field, the rank equals the smaller of the two augmented ranks in C3070 (2).
 This gives a test for divergence at order one and does not supply the needed finiteness.
 
+[C3071](../claims/Yin_C_A3071_v1.md#decision-reviewed-character-extensions) applies this test using the order \(n\) of the action on the lattice, even if the cyclic quotient is larger.
+It covers squarefree \(n\) in particular.
+If a finite term acts nontrivially on the lattice, simultaneous invertibility at all character extensions gives an open set of full rank over the original lattice under the stated differentiability hypothesis.
+[C3072](../claims/Yin_C_A3072_v1.md#decision-reviewed-square-index) gives index \(n^2\) examples with a single finite term centralizing the lattice, no invertible character and regular rank \(1-(n-1)/n^2\).
+They have infinite Fourier support and fail the moment hypothesis whenever the series diverges.
+For a single shifting letter of even order modulo the lattice the same construction is impossible with real coefficients.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

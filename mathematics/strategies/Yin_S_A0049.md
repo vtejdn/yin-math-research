@@ -220,8 +220,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3068](../claims/Yin_C_A3068_v1.md#decision-reviewed-complex-rank) shows why the real assumption matters, by a complex dyadic example of rank one half with a square root positive count and only three powers of the inverted generator.
    [C3069](../claims/Yin_C_A3069_v1.md#decision-reviewed-finite-cosets) forces an open set of full coset rank for one smooth coefficient and \(N\) finite terms on the remaining cosets, already at \(N-1\) continuous derivatives, under its distinct residue condition.
    [C3070](../claims/Yin_C_A3070_v1.md#decision-reviewed-one-input) recovers the single occurrence rank formula under a moment condition at a finite cyclic quotient with the coprimality hypothesis.
-   Determine which quotient hypotheses are needed by testing the passage to a larger abelian normal subgroup and separating a full-rank open set from full rank almost everywhere.
-   The rank test alone supplies no bound on the positive count at the smallest scales.
+   [C3071](../claims/Yin_C_A3071_v1.md#decision-reviewed-character-extensions) passes the test to the action on the lattice and gives simultaneous invertibility over the original lattice when some finite term acts nontrivially.
+   [C3072](../claims/Yin_C_A3072_v1.md#decision-reviewed-square-index) separates the open-set question from the moment test with one finite term at square index.
+   Test whether approximation on just one region in the index two example of C3066 could force failure for integral matrices of bounded size.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
