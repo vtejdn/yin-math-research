@@ -1734,8 +1734,26 @@ The acting group may retain the original data while its action on the lamps fact
 All these assertions about rational replacements concern restricted markings.
 
 [C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) separates the repeated comparison \(p I_k\) and smooth coefficient \(D I_k\) from fixed rational expressions on marks of length \(o(R)\), even for arbitrarily varying complex parameters.
-For the trace of the singular values of the difference above any threshold tending to zero, the lower limits are at least \(k/2\) and \(k/4\), respectively.
-The latter bound applies to the whole smooth system after subtracting the integral part.
+The lower limit for the trace of the singular values of the difference above any threshold tending to zero is at least \(k/2\) for the comparison.
+For the smooth coefficient [C3042](../claims/Yin_C_A3042_v1.md#decision-reviewed-sharp-separation) raises the bound from \(k/4\) to \(\lceil k/2\rceil\), also for the full smooth system after subtracting the integral part.
+The bounds are attained in every applicable size.
+
+When the division closure on a normal subgroup is a division ring and the quotient is locally indicable, [C3041](../claims/Yin_C_A3041_v1.md#decision-reviewed-specialization) specializes a finite family of rational subspaces to the normal subgroup, preserving dimensions and comparing ranks for all joint tests over that subgroup.
+Under determinant class there, the logarithms counting zero satisfy the same comparison up to a finite cost per occurrence of a subspace.
+For a torsion-free abelian normal subgroup containing the six lamps, C3042 gives a finite integral of the negative log part on the largest \(\lceil k/2\rceil\) units of trace of the difference of a rational matrix from \(D I_k\).
+In particular the scalar difference from any rational element in that extension is injective with finite logarithm.
+
+[C3043](../claims/Yin_C_A3043_v1.md#decision-reviewed-finite-specialization) gives computable finite tests for making one such specialization.
+Under the length conditions of C3035, [C3044](../claims/Yin_C_A3044_v1.md#decision-reviewed-uniform-integrals) bounds the same integral at marks of length at most a fixed fraction of \(R\).
+For a fixed form with integer parameters the cost is at most logarithmic in two plus their maximum modulus.
+For scalar integral Schur complements of bounded size and coefficient sum, a relative trace square norm error at most \(e^{-T}\) on any projection \(E\) implies \(T\,\mathrm t(E)\le C\) at those lengths.
+Thus the growth in [C2712 (1)](../claims/Yin_C_A2712_v1.md#a-sufficient-test-for-negative-uniformity) cannot occur there.
+For the full smooth system the portion beyond the largest \(\lceil k/2\rceil\) units of trace can still have infinite negative logarithmic integral.
+
+Under the same group and length hypotheses, [C3045](../claims/Yin_C_A3045_v1.md#decision-reviewed-polynomial-action) treats \(A+B\Phi(D)C\) for rational \(A,B,C\) and a polynomial matrix with positive row degrees and invertible leading rows over the lamp field.
+Rank loss is bounded using arbitrary affiliated substitutions over the lamp subgroup.
+When \(B\) is one column and \(C\) one row, the rank equals the smaller of the ranks of \([A\ B]\) and the vertical stack of \(A,C\).
+The estimate then controls the entire negative logarithmic integral omitting zero, with the same type of parameter cost.
 
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
@@ -1743,6 +1761,12 @@ For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md
 At finite rational rank denominator the two groups have equivalent individual integral determinant class.
 Uniform lower bounds for every fixed integral template transfer in both directions at a common finite denominator, with no restriction on the lengths of the labels.
 The separate factor tests for individual finiteness use the joint field of the rank loci.
+
+For the original induced actions, [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) and [C3040](../claims/Yin_C_A3040_v1.md#decision-reviewed-induced-actions) give a choice of the additional permutations for which the comparison group is \(\mathbb Z\wr W\), where \(W\) is the free product just described.
+The rational rank denominators agree even when infinite.
+Individual determinant class is equivalent at finite denominator, and the property of having a bound for every fixed template is equivalent across families at a common finite denominator.
+A bound for one template can use several others.
+This leaves open the transfer from \(W\) to \(\mathbb Z\wr W\).
 
 For the direct trial columns of C1108, [C2798](../claims/Yin_C_A2798_v1.md#more-general-outputs) bounds the number of different binomial weights compatible with the specified short outputs.
 [C2799](../claims/Yin_C_A2799_v1.md#output-condition-and-cost) counts the necessary input positions.
