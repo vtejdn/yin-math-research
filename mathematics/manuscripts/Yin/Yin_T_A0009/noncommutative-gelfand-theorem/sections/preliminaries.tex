@@ -62,6 +62,99 @@ For each $x\in K$, we write $\Theta_x\in\Aff(B^3,K)$ for the constant map $\Thet
 For each $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, since $U\rho U^*\in B^3$ for all $\rho\in B^3$, we define $\Theta^U\colon B^3\rightarrow K$ by $\Theta^U(\rho):=\Theta(U\rho U^*)$ ($\rho\in B^3$).
 \end{definition}
 
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$, the Bloch ball $B^3$ identifies with the state space $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}.
+For a compact convex space $K$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$.
+We also record the Pauli matrices
+\[
+ \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
+ \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\]
+the center $\rho_0:=\frac{1}{2}I_2$ of $B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
+Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
+
+\begin{lemma}\label{lem:bloch-compactness-and-combinations}
+Let $K$ be a compact convex space in a real locally convex Hausdorff topological vector space $E$.
+\begin{enumerate}
+\item Every affine map $\Theta\colon B^3\rightarrow K$ satisfies
+\begin{equation}\label{eq:bloch-affine-expansion}
+ \Theta(\rho)
+ =\Theta(\rho_0)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\bigl(\Theta(\rho_k^+)-\Theta(\rho_k^-)\bigr)
+ \qquad(\rho\in B^3).
+\end{equation}
+\item Every affine map $\Theta\colon B^3\rightarrow K$ is automatically continuous.
+\item The space $\Aff(B^3,K)$ is compact Hausdorff in the pointwise topology.
+\item Let $r\ge 1$ be an integer, let $\Theta_1,\dots,\Theta_r\in\Aff(B^3,K)$, and let $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+Set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)\ge 0$ ($\rho\in B^3$).
+Then the formula
+\begin{equation}\label{eq:m2-convex-combination}
+ \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)
+ :=\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
+ \qquad(\rho\in B^3)
+\end{equation}
+defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
+\item For fixed $W_1,\dots,W_r\in M_2(\C)$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$, the map $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ from $\Aff(B^3,K)^r$ to $\Aff(B^3,K)$ is continuous for the pointwise topology.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
+Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
+
+Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map, and set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
+Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
+\[
+ \Theta(\rho)
+ =(1-s)\Theta(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\Theta(\rho_0)+\varepsilon_k v_k\bigr)
+ =\Theta(\rho_0)+\sum_{k=1}^3 r_k v_k.
+\]
+For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$, so $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
+Applying the preceding identity to $\tilde{\rho}$ and using $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\rho_0)+\frac{1}{2}\Theta(\rho)$ yields
+\[
+ \Theta(\rho)=\Theta(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k
+ \qquad(\rho\in B^3),
+\]
+which is \eqref{eq:bloch-affine-expansion}.
+
+(ii) By part~\textup{(i)}, every affine map $\Theta\colon B^3\rightarrow K$ is given by \eqref{eq:bloch-affine-expansion}.
+Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
+
+(iii) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
+By part~\textup{(ii)},
+\[
+ \Aff(B^3,K)
+ =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
+\]
+Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
+Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+
+(iv) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
+\[
+ \sum_{j=1}^r t_j(\rho)
+ =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*W_j\Biggr)
+ =\Tr_2(\rho)=1.
+\]
+Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
+By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta\colon B^3\rightarrow K$.
+
+To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
+For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
+If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
+\[
+ t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
+ =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
+  +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
+\]
+If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
+Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by part~\textup{(ii)}, so $\Theta\in\Aff(B^3,K)$.
+
+(v) For fixed $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
+Hence each coordinate evaluation $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is continuous on $\Aff(B^3,K)^r$, so $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ is continuous for the pointwise topology.
+\end{proof}
+
+We refer to a map of the form \eqref{eq:m2-convex-combination} as a finite $M_2$-convex combination of $\Theta_1,\dots,\Theta_r$.
+
 \begin{lemma}\label{lem:bloch-pullback}
 Let $K$ be a compact convex space.
 Every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$ determine a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying
@@ -78,12 +171,24 @@ Moreover:
 \end{equation}
 \item for every $\Theta\in\Aff(B^3,K)$, $\|\Theta^\#(h)\|\le\|h\|_\infty$ for all $h\in\Aff_{\R}(K)$, and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for all $f\in\Aff(K)$;
 \item $\Theta_x^\#(f)=f(x)I_2$ for all $x\in K$ and $f\in\Aff(K)$;
-\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, one has $\Theta^U\in\Aff(B^3,K)$ and $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$.
+\item for every $\Theta\in\Aff(B^3,K)$ and $U\in U(2)$, one has $\Theta^U\in\Aff(B^3,K)$ and $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$ for all $f\in\Aff(K)$;
+\item for every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$,
+\begin{equation}\label{eq:pauli-pullback}
+ \Theta^\#(f)
+ =f\bigl(\Theta(\rho_0)\bigr)I_2
+  +\frac{1}{2}\sum_{k=1}^3\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)\sigma_k;
+\end{equation}
+\item for every $f\in\Aff(K)$, the map $\Theta\mapsto\Theta^\#(f)$ from $\Aff(B^3,K)$ to $M_2(\C)$ is continuous;
+\item for every integer $r\ge 1$, all $\Theta_1,\dots,\Theta_r\in\Aff(B^3,K)$, all $W_1,\dots,W_r\in M_2(\C)$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$, and every $f\in\Aff(K)$,
+\begin{equation}\label{eq:m2-convex-pullback}
+ \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)^\#(f)
+ =\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j.
+\end{equation}
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Lemma~\ref{lem:kadison-surjectivity} applied to $\cA=M_2(\C)$ and the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
+Under the identification $B^3\cong S_1(M_2(\C))$ via $\rho\mapsto\Tr_2(\rho\,\cdot\,)$, Lemma~\ref{lem:kadison-surjectivity} applied to $\cA=M_2(\C)$ and the continuous affine function $f\circ\Theta\colon B^3\rightarrow\C$ yields a unique matrix $\Theta^\#(f)\in M_2(\C)$ satisfying \eqref{eq:matrix-pullback}.
 
 (i) Complex-linearity of $f\mapsto\Theta^\#(f)$ together with $\Theta^\#(1)=I_2$ and $\Theta^\#(\overline{f})=\Theta^\#(f)^*$ follows directly from uniqueness in \eqref{eq:matrix-pullback}.
 
@@ -123,90 +228,10 @@ For every $\rho\in B^3$,
  =\Tr_2\bigl(\rho\,U^*\Theta^\#(f)U\bigr).
 \]
 Uniqueness in \eqref{eq:matrix-pullback} yields $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$.
-\end{proof}
 
-For a compact convex space $K$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$.
-We also record the Pauli matrices
-\[
- \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
- \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
- \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
-\]
-the center $\rho_0:=\frac{1}{2}I_2$ of $B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
-Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
-
-\begin{lemma}\label{lem:bloch-compactness-and-combinations}
-Let $K$ be a compact convex space in a real locally convex Hausdorff topological vector space $E$.
-\begin{enumerate}
-\item Every affine map $\Theta\colon B^3\rightarrow K$ satisfies
-\begin{equation}\label{eq:bloch-affine-expansion}
- \Theta(\rho)
- =\Theta(\rho_0)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\bigl(\Theta(\rho_k^+)-\Theta(\rho_k^-)\bigr)
- \qquad(\rho\in B^3).
-\end{equation}
-\item Every affine map $\Theta\colon B^3\rightarrow K$ is automatically continuous.
-\item The space $\Aff(B^3,K)$ is compact Hausdorff in the pointwise topology.
-\item For every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$,
-\begin{equation}\label{eq:pauli-pullback}
- \Theta^\#(f)
- =f\bigl(\Theta(\rho_0)\bigr)I_2
-  +\frac{1}{2}\sum_{k=1}^3\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)\sigma_k.
-\end{equation}
-\item For every $f\in\Aff(K)$, the map $\Theta\mapsto\Theta^\#(f)$ from $\Aff(B^3,K)$ to $M_2(\C)$ is continuous.
-\item Let $r\ge 1$ be an integer, let $\Theta_1,\dots,\Theta_r\in\Aff(B^3,K)$, and let $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
-Set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)\ge 0$ ($\rho\in B^3$).
-Then the formula
-\begin{equation}\label{eq:m2-convex-combination}
- \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)
- :=\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
- \qquad(\rho\in B^3)
-\end{equation}
-defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
-\item Under the hypotheses of \textup{(vi)}, one has
-\begin{equation}\label{eq:m2-convex-pullback}
- \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)^\#(f)
- =\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j
- \qquad\bigl(f\in\Aff(K)\bigr).
-\end{equation}
-\item For fixed $W_1,\dots,W_r\in M_2(\C)$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$, the map $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ from $\Aff(B^3,K)^r$ to $\Aff(B^3,K)$ is continuous for the pointwise topology.
-\end{enumerate}
-\end{lemma}
-
-\begin{proof}
-(i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
-Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
-In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
-
-Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map, and set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
-Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
-\[
- \Theta(\rho)
- =(1-s)\Theta(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\Theta(\rho_0)+\varepsilon_k v_k\bigr)
- =\Theta(\rho_0)+\sum_{k=1}^3 r_k v_k.
-\]
-For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$, so $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
-Applying the preceding identity to $\tilde{\rho}$ and using $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\rho_0)+\frac{1}{2}\Theta(\rho)$ yields
-\[
- \Theta(\rho)=\Theta(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k
- \qquad(\rho\in B^3),
-\]
-which is \eqref{eq:bloch-affine-expansion}.
-
-(ii) By part~\textup{(i)}, every affine map $\Theta\colon B^3\rightarrow K$ is given by \eqref{eq:bloch-affine-expansion}.
-Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
-
-(iii) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
-By part~\textup{(ii)},
-\[
- \Aff(B^3,K)
- =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
-\]
-Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
-Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
-
-(iv) Let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
+(vi) Let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
 Because $f$ is continuous and affine on the compact convex space $K$, its image $f(K)$ is a compact convex space in $\C$ and $f\circ\Theta\colon B^3\rightarrow f(K)$ is affine.
-Applying \eqref{eq:bloch-affine-expansion} from part~\textup{(i)} to $f\circ\Theta$ gives
+Applying \eqref{eq:bloch-affine-expansion} from Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(i)} to $f\circ\Theta$ gives
 \[
  f\bigl(\Theta(\rho)\bigr)
  =f\bigl(\Theta(\rho_0)\bigr)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)
@@ -215,30 +240,10 @@ Applying \eqref{eq:bloch-affine-expansion} from part~\textup{(i)} to $f\circ\The
 for every $\rho\in B^3$.
 Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta^\#(f)=M$, proving \eqref{eq:pauli-pullback}.
 
-(v) Formula \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$ ($k\in\{1,2,3\}$).
+(vii) Formula \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$ ($k\in\{1,2,3\}$).
 Since $f$ is continuous on $K$ and each evaluation $\Theta\mapsto\Theta(\rho)$ is continuous for the pointwise topology, the map $\Theta\mapsto\Theta^\#(f)$ is continuous on $\Aff(B^3,K)$.
 
-(vi) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
-\[
- \sum_{j=1}^r t_j(\rho)
- =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*W_j\Biggr)
- =\Tr_2(\rho)=1.
-\]
-Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
-By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta\colon B^3\rightarrow K$.
-
-To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
-For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
-If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
-\[
- t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
- =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
-  +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
-\]
-If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
-Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by part~\textup{(ii)}, so $\Theta\in\Aff(B^3,K)$.
-
-(vii) Let $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
+(viii) Let $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}), and set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)$ ($\rho\in B^3$, $1\le j\le r$).
 For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and \eqref{eq:matrix-pullback} yields
 \[
  f\bigl(\Theta(\rho)\bigr)
@@ -246,12 +251,7 @@ For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j
  =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j\Biggr).
 \]
 Uniqueness in \eqref{eq:matrix-pullback} gives \eqref{eq:m2-convex-pullback}.
-
-(viii) For fixed $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
-Hence each coordinate evaluation $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is continuous on $\Aff(B^3,K)^r$, so $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ is continuous for the pointwise topology.
 \end{proof}
-
-We refer to a map of the form \eqref{eq:m2-convex-combination} as a finite $M_2$-convex combination of $\Theta_1,\dots,\Theta_r$.
 
 \subsection{Norms and products induced by affine maps from \texorpdfstring{$B^3$}{B3}}\label{subsec:bloch-functionals}
 
