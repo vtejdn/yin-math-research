@@ -96,6 +96,7 @@ Then the formula
  \qquad(\rho\in B^3)
 \end{equation}
 defines a map $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\in\Aff(B^3,K)$.
+We call $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ the \emph{$M_2$-convex combination} of $\boldsymbol{\Theta}$ with coefficients $\mathbf{W}$.
 \item For any fixed $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$, the map $\boldsymbol{\Theta}\mapsto\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ from $\Aff(B^3,K)^r$ to $\Aff(B^3,K)$ is continuous for the pointwise topology.
 \end{enumerate}
 \end{lemma}
@@ -157,8 +158,8 @@ Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theo
 Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
 By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta:=\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\colon B^3\rightarrow K$.
 
-To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$ (the cases $\lambda\in\{0,1\}$ are immediate).
-We verify term by term that the $j$-th summand in \eqref{eq:m2-convex-combination} (taken to be $0$ when $t_j$ vanishes) is affine in $\rho$, from which summing over $j\in\{1,\dots,r\}$ will give $\Theta(\rho)=\lambda\Theta(\rho_1)+(1-\lambda)\Theta(\rho_2)$.
+To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
+We verify term by term that the $j$-th summand in \eqref{eq:m2-convex-combination} is affine in $\rho$, from which summing over $j\in\{1,\dots,r\}$ will give $\Theta(\rho)=\lambda\Theta(\rho_1)+(1-\lambda)\Theta(\rho_2)$.
 Fix $j\in\{1,\dots,r\}$.
 We have $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$, which vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$; in that case the $j$-th summand vanishes at $\rho$, $\rho_1$, and $\rho_2$.
 If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, then $t_j(\rho)>0$ and
@@ -182,11 +183,19 @@ Thus the $j$-th summand at $\rho$ equals $(1-\lambda)t_j(\rho_2)\,\Theta_j(t_j(\
 The case $t_j(\rho_2)=0<t_j(\rho_1)$ is symmetric.
 Summing over $j\in\{1,\dots,r\}$ yields $\Theta(\rho)=\lambda\Theta(\rho_1)+(1-\lambda)\Theta(\rho_2)$, so $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\in\Aff(B^3,K)$.
 
-(v) For fixed $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
-Hence each coordinate evaluation $\boldsymbol{\Theta}\mapsto\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})(\rho)$ is continuous on $\Aff(B^3,K)^r$, so $\boldsymbol{\Theta}\mapsto\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ is continuous for the pointwise topology.
+(v) Fix $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$.
+Let $(\boldsymbol{\Theta}^{(\alpha)})$ be a net in $\Aff(B^3,K)^r$ with components $\boldsymbol{\Theta}^{(\alpha)}=(\Theta_1^{(\alpha)},\dots,\Theta_r^{(\alpha)})$ converging to $\boldsymbol{\Theta}=(\Theta_1,\dots,\Theta_r)$, so that $\Theta_j^{(\alpha)}(\sigma)\rightarrow\Theta_j(\sigma)$ in $K$ for all $j\in\{1,\dots,r\}$ and $\sigma\in B^3$.
+For any $\rho\in B^3$, set $\rho_j:=t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ whenever $t_j(\rho)>0$.
+Since addition and scalar multiplication on $E$ are continuous, it follows that
+\[
+ \mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta}^{(\alpha)})(\rho)
+ =\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j^{(\alpha)}(\rho_j)
+ \longrightarrow\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,\Theta_j(\rho_j)
+ =\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})(\rho)
+\]
+in $K$.
+Since $\rho\in B^3$ is arbitrary, $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta}^{(\alpha)})\rightarrow\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ in the pointwise topology.
 \end{proof}
-
-We call $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ the \emph{$M_2$-convex combination} of $\boldsymbol{\Theta}$ with coefficients $\mathbf{W}$, and refer generally to any map of the form \eqref{eq:m2-convex-combination} as a finite $M_2$-convex combination of $\Theta_1,\dots,\Theta_r$.
 
 \begin{lemma}\label{lem:bloch-pullback}
 Let $K$ be a compact convex space.
