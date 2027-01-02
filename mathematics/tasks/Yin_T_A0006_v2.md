@@ -1844,6 +1844,14 @@ Rank loss is bounded using arbitrary affiliated substitutions over the lamp subg
 When \(B\) is one column and \(C\) one row, the rank equals the smaller of the ranks of \([A\ B]\) and the vertical stack of \(A,C\).
 The estimate then controls the entire negative logarithmic integral omitting zero, with the same type of parameter cost.
 
+[C3061](../claims/Yin_C_A3061_v1.md#decision-reviewed-amplitude) adjusts the smooth reciprocal pair while retaining its comparison, dyadic bounds and nonflatness under all the single-variable tests.
+The ratio under a second reflection has no atoms and can be made as close to one as prescribed on a sequence of fixed sets.
+[C3062](../claims/Yin_C_A3062_v1.md#decision-reviewed-two-entries) uses this pair in \(D=dF/F'\) with \(\mathcal P(D)=0\), retaining uniform estimates for polynomial matrices over torsion-free abelian extensions.
+On a fixed torsion-free group with an abelian subgroup of index two, a fixed integral selfadjoint \(X\) of size two suffices.
+For any prescribed \(p(t)\to0\) one choice of \(D\) gives injective \(X-D I_2\) with positive singular count at \(e^{-t}\) at least \(p(t)\) for all sufficiently large \(t\) and infinite negative logarithmic moments of every positive order.
+Scalar differences from this \(D\) over the division closure have finite logarithms.
+The coefficient \(D\) still has infinite support.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

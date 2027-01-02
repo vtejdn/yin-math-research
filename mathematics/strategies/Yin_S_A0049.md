@@ -205,7 +205,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    This rules out the growth required by [C2712](../claims/Yin_C_A2712_v1.md#decision-reviewed-reflected-approximation) there.
    [C3045](../claims/Yin_C_A3045_v1.md#decision-reviewed-polynomial-action) gives a rank lower bound from every measurable substitution over the normal subgroup, together with the logarithmic bound up to that rank.
    In particular a nonconstant polynomial in the smooth coefficient between a single column and row has the full estimate.
-   For two repeated scalar entries examine the equality case of the half-dimensional comparison, including the effect of exchanging the two lamp pairs.
+   [C3061](../claims/Yin_C_A3061_v1.md#decision-reviewed-amplitude) preserves the comparison under the first reflection while prescribing small changes under a second reflection with atomless ratio.
+   [C3062](../claims/Yin_C_A3062_v1.md#decision-reviewed-two-entries) uses the exchange of pairs twisted by this reflection.
+   Two occurrences already allow arbitrarily slow decay on the positive spectrum at full rank with the adjusted smooth coefficient.
+   The group can have an abelian subgroup of index two and the commuting estimates are uniform over these choices.
+   Test how far one can strengthen the Fourier decay without the comparison, and whether the same two occurrences can give prescribed ranks while retaining the slow positive tail.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
