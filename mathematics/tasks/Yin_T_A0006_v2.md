@@ -334,6 +334,18 @@ For the cubic templates the bound is \(\tfrac12\log20\) plus an arbitrarily smal
 Only the specified differences of binary lattice indices are made small.
 The bounds are available on a template with infinite loss when torsion is allowed.
 
+[C3007](../claims/Yin_C_A3007_v1.md#decision-reviewed-operator-weights) compares the volume of a sum with positive operator weights to the sum of the separate volumes obtained by keeping just one letter at a time and replacing the others by the identity.
+Use positive invertible contractions and weights summing to the identity.
+For fixed letter count \(m\), bounded extra loss over a family at all these weights is equivalent to a lower bound for the volume of the block diagonal compressed to vectors of coordinate sum zero.
+It suffices to test the \(m\) numerical coordinate projections compressed to that hyperplane.
+
+[C3008](../claims/Yin_C_A3008_v1.md#decision-reviewed-correlations) bounds the extra loss by the integral of half the negative logarithm on the lowest one trace unit of this compression, of total mass \(m-1\).
+For a list of powers with distinct residues as in C3006 v2 it gives a single dyadic table and choice of columns for all path distributions at every tensor order, allowing arbitrary correlations.
+Use the compression of the lower envelope divided by \(R\).
+The error per position is at most the indicated integral plus \((2m)^{-1}\log(m^m/m!)\) and an arbitrarily small tolerance.
+The factorial term can be omitted for consecutive powers starting at zero at infinite table order.
+Only the real comparison holds for all orders.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

@@ -236,6 +236,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3004](../claims/Yin_C_A3004_v1.md#additivity-on-product-tests) takes the best uniform error over ordinary tuples of unrestricted common dimension.
 [C3005](../claims/Yin_C_A3005_v1.md#a-reference-value-and-a-simultaneous-model) uses the worst pair and the volume at opposite spectral quantiles.
 [C3006 v2](../claims/Yin_C_A3006_v2.md#data-on-one-finite-table) uses different functions of the same original Gram matrix on a list of powers.
+[C3007](../claims/Yin_C_A3007_v1.md#positive-operator-weights) defines the excess loss for operator weights and the compression to vectors of coordinate sum zero.
+[C3008](../claims/Yin_C_A3008_v1.md#a-bound-for-positive-operator-weights) integrates the loss on the lowest one trace unit of the compression.
 
 ### Approximate groups and the trace norm
 

@@ -133,8 +133,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3005](../claims/Yin_C_A3005_v1.md#decision-reviewed-worst-pair) bounds the simultaneous error by the worst pair deficit from the spectral bound.
    [C3006 v2](../claims/Yin_C_A3006_v2.md#decision-reviewed-mixed-precisions) permits mixed precisions at the letters and gives a fixed bound on the cubic templates for distinct residues with relative elements in the evaluation group.
    Set aside a lower bound from this product comparison alone.
-   For correlated paths, group the other positions as positive operator weights.
-   Test whether compression to vectors with coordinate sum zero controls the extra loss at all such weights, then check whether the original determinant questions persist under a lower bound on that compression.
+   [C3007](../claims/Yin_C_A3007_v1.md#decision-reviewed-operator-weights) characterizes bounded excess loss at positive operator weights by one compression to coordinate sum zero.
+   [C3008](../claims/Yin_C_A3008_v1.md#decision-reviewed-correlations) controls all correlated paths by the lowest one trace unit of this compression and a choice of phases.
+   Test whether an integral enlargement preserves the original determinant questions even with small errors after division by the fraction of coordinates carrying the original input.
+   Check the role of two labels forced to agree in the table separately.
+   Also test a longer path in the cubic graph to obtain a lower bound on the compressed operator for any prescribed number of translates.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
