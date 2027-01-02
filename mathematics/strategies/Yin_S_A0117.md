@@ -105,8 +105,11 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C3056](../claims/Yin_C_A3056_v1.md#decision-reviewed-scalar-test) applies this to arbitrary site permutations and commuting automorphisms for lamps with torsion-free center.
    All positive orders and bounded relative loss follow if the scalar test has zero limiting mass.
    For torsion-free lamps a positive limiting mass would itself give a divergent integral Gram matrix on a finitely generated torsion-free group.
-   Test whether growth strictly faster than linear on the noncentral sites already suffices without this scalar condition.
-   At linear growth distinguish small classes of positions with equal central parts from the case where all the parts agree.
+   [C3057](../claims/Yin_C_A3057_v1.md#decision-reviewed-superlinear) only requires superlinear growth at the tested sites for all logarithmic moments after normalization.
+   [C3058](../claims/Yin_C_A3058_v1.md#decision-reviewed-quotient-pairs) gives an explicit cost independent of the number of sites if at most two positions have each image in an equivariant torsion-free abelian quotient with torsion-free kernel and the required infinite orbits.
+   [C3059](../claims/Yin_C_A3059_v1.md#decision-reviewed-three-positions) proves the relative loss bound and all positive orders after normalization at three arbitrary positions over torsion-free lamps, with the site count fixed.
+   Identify the possible actions on sites with linear inverse growth, starting from the [word count in R3052](../audits/reviews/Yin_R_A3052_v1.md#qualification-on-growth).
+   For larger configurations test whether the remaining scalar condition at a repeated part can be reduced further using the row relations across heights.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

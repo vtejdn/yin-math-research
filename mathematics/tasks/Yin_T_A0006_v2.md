@@ -1753,6 +1753,21 @@ Keep the torsion-free lamp center and the quadratic inequality of C2995.
 At \(m\) positions using at most \(s\) sites, test a site only when some ratio is noncentral there and the stabilizer has at most \(2s^2\) conjugates.
 If inverse words of length at most \(n\) reach at least \(c n^\lambda\) images at each tested site with \(\lambda>8s(m-1)\) for all large \(n\), the relative loss is uniformly bounded at common growth and presentation data.
 This includes an example where a different site has just \(n+1\) images and a stabilizer containing a conjugate at infinite index.
+
+[C3057](../claims/Yin_C_A3057_v1.md#decision-reviewed-superlinear) improves this test to growth strictly faster than linear.
+More precisely, the normalized cut at \(e^{-t}\) has an exponential bound in the minimum of the tested image counts at length \(\lfloor A\log t\rfloor\), capped at two to that length.
+The estimate uses the second moment within a block of \(32m^2\) rows.
+[C3058](../claims/Yin_C_A3058_v1.md#decision-reviewed-quotient-pairs) instead uses an equivariant torsion-free abelian quotient with torsion-free kernel.
+If each quotient value occurs at most twice and the indicated ratios have infinite orbits, the short translated square has full rank and nonnegative logarithm.
+This gives an explicit relative loss independent of the number of sites in the lamp examples, even without commutation in the kernel.
+
+[C3059](../claims/Yin_C_A3059_v1.md#decision-reviewed-three-positions) gives all positive logarithmic moments after normalization for three arbitrary positions on torsion-free lamps with any commuting automorphisms by \(J\).
+Under the quadratic inequality the explicit first moment gives a bounded relative loss for the original Gram at fixed matrix sizes, tuple orbit bound, scale and site count.
+This leaves the logarithm on \(K\) in the formula.
+For more positions, after the first restriction in C3056 one only needs the scalar kernel test up to the largest multiplicity among the central parts on sites with many conjugate stabilizers.
+If all those parts are equal, the counting proof works directly on the quotient by functions on finite orbits.
+Otherwise the multiplicity is at most \(m-1\).
+
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).

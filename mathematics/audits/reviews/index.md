@@ -3027,6 +3027,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3049](Yin_R_A3049_v1.md) | Independent review of sparse interpolation between two trace levels in C3054 | [v1](Yin_R_A3049_v1.md) |
 | [Yin_R_A3050](Yin_R_A3050_v1.md) | Independent review of translated blocks with shared abelian coordinates in C3055 | [v1](Yin_R_A3050_v1.md) |
 | [Yin_R_A3051](Yin_R_A3051_v1.md) | Independent review of the scalar kernel criterion for arbitrary site permutations in C3056 | [v1](Yin_R_A3051_v1.md) |
+| [Yin_R_A3052](Yin_R_A3052_v1.md) | Independent review of the superlinear inverse growth test in C3057 | [v1](Yin_R_A3052_v1.md) |
+| [Yin_R_A3053](Yin_R_A3053_v1.md) | Independent review of separating pairs in the ordered quotient in C3058 | [v1](Yin_R_A3053_v1.md) |
+| [Yin_R_A3054](Yin_R_A3054_v1.md) | Independent review of the three positions and the smaller scalar support in C3059 | [v1](Yin_R_A3054_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
