@@ -205,7 +205,21 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    This rules out the growth required by [C2712](../claims/Yin_C_A2712_v1.md#decision-reviewed-reflected-approximation) there.
    [C3045](../claims/Yin_C_A3045_v1.md#decision-reviewed-polynomial-action) gives a rank lower bound from every measurable substitution over the normal subgroup, together with the logarithmic bound up to that rank.
    In particular a nonconstant polynomial in the smooth coefficient between a single column and row has the full estimate.
-   For two repeated scalar entries examine the equality case of the half-dimensional comparison, including the effect of exchanging the two lamp pairs.
+   [C3061](../claims/Yin_C_A3061_v1.md#decision-reviewed-amplitude) preserves the comparison under the first reflection while prescribing small changes under a second reflection with atomless ratio.
+   [C3062](../claims/Yin_C_A3062_v1.md#decision-reviewed-two-entries) uses the exchange of pairs twisted by this reflection.
+   Two occurrences already allow arbitrarily slow decay on the positive spectrum at full rank with the adjusted smooth coefficient.
+   The group can have an abelian subgroup of index two and the commuting estimates are uniform over these choices.
+   [C3063](../claims/Yin_C_A3063_v1.md#decision-reviewed-constant-arc) controls the determinant factor by a smooth nonnegative circle function, provided it has a constant positive arc at zero.
+   Its correction keeps the analytic multiplier of that function separate from the function itself.
+   [C3064](../claims/Yin_C_A3064_v1.md#decision-reviewed-levels) gives the distance needed to reach a specified value from a flat zero, up to absolute factors.
+   [C3065](../claims/Yin_C_A3065_v1.md#decision-reviewed-variable-rank) identifies the series deciding when pointwise ranks on the torus can vary with a finite negative logarithmic moment of given order.
+   [C3066](../claims/Yin_C_A3066_v1.md#decision-reviewed-klein-scalar) realizes any scalar rank in \((1/2,1]\) on the Klein bottle group by imposing one central relation on the two-occurrence example.
+   The same rank permits a positive count tending to zero arbitrarily slowly at every strict relaxation of the logarithmic Fourier threshold.
+   [C3067](../claims/Yin_C_A3067_v1.md#decision-reviewed-real-minors) gives the sharp integer rank criterion at any positive moment order for real coefficients on all the inversion extensions.
+   It uses even rank over the formal Laurent field at \(s^2=-1\).
+   [C3068](../claims/Yin_C_A3068_v1.md#decision-reviewed-complex-rank) shows why the real assumption matters, by a complex dyadic example of rank one half with a square root positive count and only three powers of the inverted generator.
+   Examine complex coefficients with arbitrary support on just one coset and finitely many terms on the others.
+   Test whether following a circle fixed by the cyclic quotient can give an obstruction at a finite derivative order in this case.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.

@@ -3031,6 +3031,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3053](Yin_R_A3053_v1.md) | Independent review of separating pairs in the ordered quotient in C3058 | [v1](Yin_R_A3053_v1.md) |
 | [Yin_R_A3054](Yin_R_A3054_v1.md) | Independent review of the three positions and the smaller scalar support in C3059 | [v1](Yin_R_A3054_v1.md) |
 | [Yin_R_A3055](Yin_R_A3055_v1.md) | Independent review of growth in the quotient and simultaneous translations in C3060 | [v1](Yin_R_A3055_v1.md) |
+| [Yin_R_A3056](Yin_R_A3056_v1.md) | Independent review of the simultaneous rounding and the two reflections in C3061 | [v1](Yin_R_A3056_v1.md) |
+| [Yin_R_A3057](Yin_R_A3057_v1.md) | Independent review of uniform commuting estimates and the two diagonal occurrences in C3062 | [v1](Yin_R_A3057_v1.md) |
+| [Yin_R_A3058](Yin_R_A3058_v1.md) | Independent review of the prescribed factor and simultaneous dyadic bounds in C3063 | [v1](Yin_R_A3058_v1.md) |
+| [Yin_R_A3059](Yin_R_A3059_v1.md) | Independent check of the level distances and the three interval lower estimates in C3064 | [v1](Yin_R_A3059_v1.md) |
+| [Yin_R_A3060](Yin_R_A3060_v1.md) | Independent review of the rank change and moment criterion on the torus in C3065 | [v1](Yin_R_A3060_v1.md) |
+| [Yin_R_A3061](Yin_R_A3061_v1.md) | Independent review of the Klein bottle scalar, the two diagonal occurrences and their positive counts in C3066 | [v1](Yin_R_A3061_v1.md) |
+| [Yin_R_A3062](Yin_R_A3062_v1.md) | Independent review of real coefficients and even formal rank in C3067 | [v1](Yin_R_A3062_v1.md) |
+| [Yin_R_A3063](Yin_R_A3063_v1.md) | Independent review of the positive scalar of rank one half with complex dyadic coefficients in C3068 | [v1](Yin_R_A3063_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

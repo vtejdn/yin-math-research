@@ -7,6 +7,16 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Growth of derivatives
+
+[Weight sequences and derivative bounds](../audits/literature/Rai22/Yin_U001.md#weight-classes) distinguish the Roumieu and Beurling quantifiers on the derivative growth constant, and log-convexity from strong log-convexity.
+The [interval density](../audits/literature/Rai22/Yin_U001.md#interval-density) uses normalized Lebesgue measure on each interval before convolution.
+The [extremum for a regular sequence](../audits/literature/Gai18/Yin_U001.md#normalization-and-weights) uses a fixed derivative bound at each order.
+The [one-endpoint normalization](../audits/literature/Gai23/Yin_U001.md#normalized-flat-functions) distinguishes the interval from the whole line and the supremum of the weight terms from their sum.
+[C3064](../claims/Yin_C_A3064_v1.md#distances) computes the distance to a fixed level using the ratios of the derivative bounds and tests the two interval normalizations.
+[C3065](../claims/Yin_C_A3065_v1.md#variable-rank) uses these derivative bounds and the [product cutoff](../audits/literature/Rai22/Yin_U001.md#product-cutoff) to test negative logarithmic moments when the rank varies.
+[C3066](../claims/Yin_C_A3066_v1.md#prescribing-the-rank-and-the-positive-count) uses the same bounds on both circles and the stronger log-convexity condition for the reciprocal.
+
 ### Word factors and covers of balls
 
 [Factor complexity and right extensions](../audits/literature/CN09/Yin_U001.md#factor-count) use contiguous subwords over a finite alphabet, with the factor set distinguished from the language itself.
