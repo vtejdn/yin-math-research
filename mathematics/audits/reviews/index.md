@@ -3024,6 +3024,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3046](Yin_R_A3046_v1.md) | Independent review of the sharp weight for successive averages in C3051 | [v1](Yin_R_A3046_v1.md) |
 | [Yin_R_A3047](Yin_R_A3047_v1.md) | Independent review of common truncations and the polar loss in C3052 | [v1](Yin_R_A3047_v1.md) |
 | [Yin_R_A3048](Yin_R_A3048_v1.md) | Independent review of the odd period and polar loss for permutation actions in C3053 | [v1](Yin_R_A3048_v1.md) |
+| [Yin_R_A3049](Yin_R_A3049_v1.md) | Independent review of sparse interpolation between two trace levels in C3054 | [v1](Yin_R_A3049_v1.md) |
+| [Yin_R_A3050](Yin_R_A3050_v1.md) | Independent review of translated blocks with shared abelian coordinates in C3055 | [v1](Yin_R_A3050_v1.md) |
+| [Yin_R_A3051](Yin_R_A3051_v1.md) | Independent review of the scalar kernel criterion for arbitrary site permutations in C3056 | [v1](Yin_R_A3051_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

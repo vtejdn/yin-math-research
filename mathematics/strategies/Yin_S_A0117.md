@@ -100,8 +100,13 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C3052](../claims/Yin_C_A3052_v1.md#decision-reviewed-common-cuts) tests the two successors by the weight \(1/\log(e+t)\) on their relative logarithm and any fixed inverse logarithmic power on the original one.
    [C3053](../claims/Yin_C_A3053_v1.md#decision-reviewed-odd-period) gets the critical relative weight from even powers on the infinite cycles and a weaker weight from disjoint images along a path.
    This gives full polar loss for arbitrary lamps when \(c\) fixes the Gram and the successor restricted to the finite cycles has odd period.
-   For an ordinary logarithmic bound under the quadratic inequality, separate the noncentral supports in independent blocks and test the remaining central variables at a fixed spectral quantile.
-   Determine which rank assumptions on the lamp groups are needed to handle repeated coset parts at arbitrary heights.
+   [C3054](../claims/Yin_C_A3054_v1.md#decision-reviewed-two-torus-cuts) bounds the probability of a second cut on the torus from the probability of the first, independently of the frequencies and operator dimensions.
+   [C3055](../claims/Yin_C_A3055_v1.md#decision-reviewed-shared-coordinates) permits independent blocks of rows to use shared torsion-free abelian coordinates.
+   [C3056](../claims/Yin_C_A3056_v1.md#decision-reviewed-scalar-test) applies this to arbitrary site permutations and commuting automorphisms for lamps with torsion-free center.
+   All positive orders and bounded relative loss follow if the scalar test has zero limiting mass.
+   For torsion-free lamps a positive limiting mass would itself give a divergent integral Gram matrix on a finitely generated torsion-free group.
+   Test whether growth strictly faster than linear on the noncentral sites already suffices without this scalar condition.
+   At linear growth distinguish small classes of positions with equal central parts from the case where all the parts agree.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

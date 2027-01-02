@@ -1730,6 +1730,22 @@ For each \(0<q<1\), the negative logarithms of \(X\) and its finite-orbit restri
 In the action with \(H_+\), arbitrary line entries and arbitrary lamps at nonpositive coset heights give a uniform bound with weight \(1/(\log(e+t))^2\) after normalization.
 The bound uses only \(k,w,m,d\), without an assertion of ordinary logarithmic integrability.
 
+[C3054](../claims/Yin_C_A3054_v1.md#decision-reviewed-two-torus-cuts) compares two singular cuts at different trace levels for a sum of torus characters with arbitrary operator coefficients.
+The power bound depends only on the gap between the trace levels and the number of characters.
+In particular a cut of small average mass gives small conditional mass outside an exponentially small set at lower logarithmic thresholds.
+[C3055](../claims/Yin_C_A3055_v1.md#decision-reviewed-shared-coordinates) uses this bound when different blocks of translated rows share all their abelian variables.
+Only the copies inside each fixed block must be independent in full.
+After evaluating the common variables one can trace the product of low projections over separate factors.
+This retains the scalar rate threshold of C2993 when the maximum word length is bounded by a constant times the total number of rows plus an arbitrary cost at fixed block length.
+
+[C3056](../claims/Yin_C_A3056_v1.md#decision-reviewed-scalar-test) treats arbitrary site permutations and arbitrary commuting actions of \(J\) for lamps with torsion-free center.
+Under the quadratic inequality and a positive lower bound on the finite-orbit restriction, the normalized Gram has a uniform positive range of logarithmic moment orders.
+For \(m\) positions on at most \(s\) sites, test the limiting small singular mass of normalized complex sums on at most \(m\) distinct elements in the \(s\)-th power of the lamp group.
+Zero limiting mass gives all positive orders after normalization and uniformly bounded loss on returning to the original omitted logarithm.
+For a fixed tuple, injectivity on a finite list of supports for all nonzero coefficient vectors suffices.
+Positive limiting mass for a family of torsion-free lamp groups gives fractional rank on a torsion-free marked limit, hence a single divergent integral Gram matrix on a finitely generated torsion-free group by C1396.
+This alternative does not decide which case holds, and the bound in the first case still uses \(s\) and a scalar spectral threshold.
+
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
 [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
