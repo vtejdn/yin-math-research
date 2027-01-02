@@ -304,7 +304,7 @@ Since $\langle a_\perp,x\times b_\perp\rangle=\langle a,x\times b\rangle=-\langl
  =|a|^2+|b|^2-2\langle a\times b,x\rangle
  =|(a+\mathrm{i}b)(x)|^2+|a_\perp+x\times b_\perp|^2.
 \end{equation}
-Shifting by $\lambda 1$ leaves $q(f)(x)-|f(x)|^2$ unchanged, so $q(f)(x)\ge|f(x)|^2$ on $S^6$, and hence on the convex hull $B^7=\operatorname{co}(S^6)$ by affinity of $q(f)$ and convexity of $|f|^2$.
+Shifting by $\lambda 1$ leaves $q(f)(x)-|f(x)|^2$ unchanged, so $q(f)(x)\ge|f(x)|^2$ on $S^6$, and hence on the convex hull $B^7=\operatorname{co}(S^6)$ since $q(f)$ is affine and $|f|^2$ is convex.
 Thus $\cG_7$ contains all constant maps and satisfies \ref{ax:a1}.
 
 We next verify that $\cQ_{\cG_7}(f)=q(f)$ for every $f\in\Aff(B^7)$, establishing \ref{ax:a2}.
@@ -339,7 +339,7 @@ Using $\langle b,v\rangle=\langle b,x\times u\rangle=-\langle x\times b_\perp,u\
 \]
 By \eqref{eq:rank-one-pullback} and \eqref{eq:b7-sphere-identity}, we obtain $\|\Theta_{u,v}^\#(a+\mathrm{i}b)e_1\|_2^2=|(a+\mathrm{i}b)(x)|^2+|w|^2=q(a+\mathrm{i}b)(x)$, so $\cQ_{\cG_7}(f)(x)=q(f)(x)$ for every $x\in S^6$.
 For an arbitrary $x\in B^7$, choose a unit vector $y\in S^6$ with $x=|x|y$, so that $x=ty+(1-t)(-y)$ with $t:=\frac{1+|x|}{2}\in[0,1]$.
-By concavity of $\cQ_{\cG_7}(f)$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}) and affinity of $q(f)$,
+Since $\cQ_{\cG_7}(f)$ is concave (Lemma~\ref{lem:a1-compactness-attainment}\textup{(iii)}) and $q(f)$ is affine,
 \[
  q(f)(x)
  \ge\cQ_{\cG_7}(f)(x)

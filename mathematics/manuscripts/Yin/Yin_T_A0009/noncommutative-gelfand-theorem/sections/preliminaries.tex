@@ -102,9 +102,10 @@ defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in
 
 \begin{proof}
 (i) Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map.
-For each $k\in\{1,2,3\}$, since $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$, affinity of $\Theta$ gives $\Theta(\rho_k^+)-\Theta(\rho_0)=\Theta(\rho_0)-\Theta(\rho_k^-)=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))$.
+For each $k\in\{1,2,3\}$, since $\Theta$ is affine and $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$, we have $\Theta(\rho_k^+)-\Theta(\rho_0)=\Theta(\rho_0)-\Theta(\rho_k^-)=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))$.
 Set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))\in E$, so that $\Theta(\rho_k^\pm)=\Theta(\rho_0)\pm v_k$.
-Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
+Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$.
+Since $\Theta$ is affine, it follows that
 \[
  \Theta(\rho)
  =(1-s)\Theta(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\Theta(\rho_0)+\varepsilon_k v_k\bigr)
@@ -141,7 +142,7 @@ By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Th
 
 To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
 For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
-If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
+If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, then because $\Theta_j$ is affine, we have
 \[
  t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
  =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
