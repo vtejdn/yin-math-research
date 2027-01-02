@@ -7,7 +7,7 @@ In this section, we examine how the axiomatic framework of Section~\ref{sec:axio
 
 \begin{definition}\label{def:minimal-family}
 Let $K$ be a compact convex space.
-We denote by $\cG_0(K)\subseteq\Aff(B^3,K)$ the set of all finite $M_2$-convex combinations $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{y_1},\dots,\Theta_{y_r})$ with $r\ge 1$, $y_1,\dots,y_r\in K$, and $W_1,\dots,W_r\in M_2(\C)$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$.
+We denote by $\cG_0(K)\subseteq\Aff(B^3,K)$ the set of all finite $M_2$-convex combinations $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})$ with $r\ge 1$, $\boldsymbol{\Theta}=(\Theta_{y_1},\dots,\Theta_{y_r})$ ($y_1,\dots,y_r\in K$), and $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ satisfying $\sum_{j=1}^r W_j^*W_j=I_2$.
 We define $\cG_{\mathrm{min}}(K)$ to be the pointwise closure of $\cG_0(K)$ in $\Aff(B^3,K)$.
 \end{definition}
 
@@ -25,18 +25,18 @@ Let $K$ be a compact convex space.
 
 \begin{proof}
 (i) Clearly $\cG_0(K)$ contains $\{\Theta_x\mid x\in K\}$ (taking $r=1$ and $W_1=I_2$).
-Given $\Theta^{(m)}=\mathcal{C}_{(U_{m,1},\dots,U_{m,s_m})}(\Theta_{y_{m,1}},\dots,\Theta_{y_{m,s_m}})\in\cG_0(K)$ ($1\le m\le r$) and $V_1,\dots,V_r\in M_2(\C)$ with $\sum_{m=1}^r V_m^*V_m=I_2$, the matrices $W_{m,\ell}:=U_{m,\ell}V_m$ satisfy
+Given $\Theta^{(m)}=\mathcal{C}_{\mathbf{U}^{(m)}}(\boldsymbol{\Theta}^{(m)})\in\cG_0(K)$ with $\mathbf{U}^{(m)}=(U_{m,1},\dots,U_{m,s_m})$ and $\boldsymbol{\Theta}^{(m)}=(\Theta_{y_{m,1}},\dots,\Theta_{y_{m,s_m}})$ ($1\le m\le r$) and $\mathbf{V}=(V_1,\dots,V_r)\in M_2(\C)^r$ with $\sum_{m=1}^r V_m^*V_m=I_2$, the matrices $W_{m,\ell}:=U_{m,\ell}V_m$ satisfy
 \[
  \sum_{m=1}^r\sum_{\ell=1}^{s_m} W_{m,\ell}^*W_{m,\ell}
  =\sum_{m=1}^r V_m^*\Biggl(\sum_{\ell=1}^{s_m} U_{m,\ell}^*U_{m,\ell}\Biggr)V_m
  =\sum_{m=1}^r V_m^*V_m=I_2.
 \]
-For every $f\in\Aff(K)$, applying \eqref{eq:m2-convex-pullback} twice shows that $\mathcal{C}_{(V_1,\dots,V_r)}(\Theta^{(1)},\dots,\Theta^{(r)})$ and $\mathcal{C}_{(W_{m,\ell})_{m,\ell}}((\Theta_{y_{m,\ell}})_{m,\ell})$ have the same pullback on $f$.
-Since $\Aff_{\R}(K)$ separates points of $K$ \cite[Theorem~IV.3.9]{Con90}, these two maps coincide, so $\cG_0(K)$ is closed under finite $M_2$-convex combinations.
-By joint pointwise continuity of $\mathcal{C}_{(V_1,\dots,V_r)}$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(v)}), the pointwise closure $\cG_{\mathrm{min}}(K)$ satisfies \ref{ax:a1}.
+Collecting these entries into tuples $\mathbf{W}:=(W_{m,\ell})_{m,\ell}$ and $\boldsymbol{\Psi}:=(\Theta_{y_{m,\ell}})_{m,\ell}$, and setting $\widetilde{\boldsymbol{\Theta}}:=(\Theta^{(1)},\dots,\Theta^{(r)})$, applying \eqref{eq:m2-convex-pullback} twice shows that $\mathcal{C}_{\mathbf{V}}(\widetilde{\boldsymbol{\Theta}})$ and $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Psi})$ have the same pullback on every $f\in\Aff(K)$.
+Since $\Aff_{\R}(K)$ separates points of $K$ \cite[Theorem~IV.3.9]{Con90}, these two maps coincide by \eqref{eq:matrix-pullback}, so $\cG_0(K)$ is closed under finite $M_2$-convex combinations.
+By joint pointwise continuity of $\mathcal{C}_{\mathbf{V}}$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(v)}), the pointwise closure $\cG_{\mathrm{min}}(K)$ satisfies \ref{ax:a1}.
 Conversely, every subset of $\Aff(B^3,K)$ satisfying \ref{ax:a1} contains $\cG_0(K)$ and therefore contains $\cG_{\mathrm{min}}(K)$.
 
-(ii) Let $f\in\Aff(K)$, and let $\Theta=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{y_1},\dots,\Theta_{y_r})\in\cG_0(K)$.
+(ii) Let $f\in\Aff(K)$, and let $\Theta=\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\in\cG_0(K)$ with $\mathbf{W}=(W_1,\dots,W_r)$ and $\boldsymbol{\Theta}=(\Theta_{y_1},\dots,\Theta_{y_r})$.
 Form the block column isometry $V:=(W_1^*\ \,\cdots\ \,W_r^*)^*\in M_{2r,2}(\C)$ (so $V^*V=I_2$ and $I_{2r}-VV^*\in M_{2r}(\C)_+$) and put $Z_f:=\bigoplus_{j=1}^r f(y_j)I_2\in M_{2r}(\C)$.
 By \eqref{eq:m2-convex-pullback} and Lemma~\ref{lem:bloch-pullback}\textup{(iv)}, we have $\Theta^\#(f)=V^*Z_f V$, and hence
 \[
@@ -155,7 +155,7 @@ By Lemma~\ref{lem:minimal-family-properties}\textup{(ii)} and $K=\overline{\oper
 Finally, to verify \ref{ax:a3}, let $f_1,f_2\in\Aff(K)$.
 For every $e\in X$, the $2\times 2$ matrix $((\overline{f_i}\star f_j)(e))_{i,j=1}^2=(\overline{f_i(e)}f_j(e))_{i,j=1}^2$ belongs to $M_2(\C)_+$.
 Since $M_2(\C)_+$ is a closed convex cone and $K=\overline{\operatorname{co}}(X)$, we have $((\overline{f_i}\star f_j)(y))_{i,j=1}^2\in M_2(\C)_+$ for every $y\in K$, whence $M_{\Theta_y}(f_1,f_2)=((\overline{f_i}\star f_j)(y))_{i,j=1}^2\otimes I_2\in M_4(\C)_+$.
-For every $\Theta=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{y_1},\dots,\Theta_{y_r})\in\cG_0(K)$, setting $\widetilde{W}_m:=\operatorname{diag}(W_m,W_m)\in M_4(\C)$ and using \eqref{eq:m2-convex-pullback} yields $M_\Theta(f_1,f_2)=\sum_{m=1}^r\widetilde{W}_m^*M_{\Theta_{y_m}}(f_1,f_2)\widetilde{W}_m\in M_4(\C)_+$.
+For every $\Theta=\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\in\cG_0(K)$ with $\mathbf{W}=(W_1,\dots,W_r)$ and $\boldsymbol{\Theta}=(\Theta_{y_1},\dots,\Theta_{y_r})$, setting $\widetilde{W}_m:=\operatorname{diag}(W_m,W_m)\in M_4(\C)$ and using \eqref{eq:m2-convex-pullback} yields $M_\Theta(f_1,f_2)=\sum_{m=1}^r\widetilde{W}_m^*M_{\Theta_{y_m}}(f_1,f_2)\widetilde{W}_m\in M_4(\C)_+$.
 By Lemma~\ref{lem:bloch-pullback}\textup{(vii)} and closedness of $M_4(\C)_+$ \cite[Proposition~VIII.3.7]{Con90}, this extends to all $\Theta\in\cG_{\mathrm{min}}(K)$, proving \ref{ax:a3}.
 \end{proof}
 

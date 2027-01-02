@@ -5,9 +5,9 @@ In this section, we characterize intrinsically which compact convex spaces $K$ a
 
 \subsection{Intrinsic axioms and basic properties}\label{subsec:axioms}
 
-Using the pointwise topology on $\Aff(B^3,K)$ and the finite $M_2$-convex combinations $\mathcal{C}_{(W_1,\dots,W_r)}$ of Lemma~\ref{lem:bloch-compactness-and-combinations}, we state the three intrinsic axioms on a compact convex space $K$ and a subset $\cG\subseteq\Aff(B^3,K)$:
+Using the pointwise topology on $\Aff(B^3,K)$ and the finite $M_2$-convex combinations $\mathcal{C}_{\mathbf{W}}$ of Lemma~\ref{lem:bloch-compactness-and-combinations}, we state the three intrinsic axioms on a compact convex space $K$ and a subset $\cG\subseteq\Aff(B^3,K)$:
 \begin{enumerate}[label=\textup{(A\arabic*)},ref=\textup{(A\arabic*)}]
-\item\label{ax:a1} The subset $\cG$ is closed in $\Aff(B^3,K)$ for the pointwise topology, contains all constant maps $\{\Theta_x\mid x\in K\}$, and satisfies $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\cG$ whenever $r\ge 1$, $\Theta_1,\dots,\Theta_r\in\cG$, and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+\item\label{ax:a1} The subset $\cG$ is closed in $\Aff(B^3,K)$ for the pointwise topology, contains all constant maps $\{\Theta_x\mid x\in K\}$, and satisfies $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})\in\cG$ whenever $r\ge 1$, $\boldsymbol{\Theta}=(\Theta_1,\dots,\Theta_r)\in\cG^r$, and $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
 \item\label{ax:a2} For every $f\in\Aff(K)$, the function $\cQ_{\cG}(f)$ defined in \eqref{eq:explicit-envelope} belongs to $\Aff_{\R}(K)$.
 \item\label{ax:a3} For every $\Theta\in\cG$ and all $f_1,f_2\in\Aff(K)$, the block matrix
 \begin{equation}\label{eq:forward-2-pos}
@@ -99,18 +99,18 @@ For every $\rho\in B^3$ and $a\in\cA$, \eqref{eq:matrix-pullback} gives
 \]
 so $\Theta=\Theta_\Phi\in\cG(\cA)$.
 
-Now let $\Phi_1,\dots,\Phi_r\in S_2(\cA)$ and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+Now let $\Phi_1,\dots,\Phi_r\in S_2(\cA)$, set $\boldsymbol{\Theta}:=(\Theta_{\Phi_1},\dots,\Theta_{\Phi_r})\in\cG(\cA)^r$, and let $\mathbf{W}=(W_1,\dots,W_r)\in M_2(\C)^r$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
 Define $\Phi(a):=\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ ($a\in\cA$).
 Then $\Phi$ is complex-linear with $\Phi(1)=\sum_{j=1}^r W_j^*W_j=I_2$.
 For any $A\in M_2(\cA)_+$, setting $\widetilde{W}_j:=\operatorname{diag}(W_j,W_j)\in M_4(\C)$ gives $\Phi^{(2)}(A)=\sum_{j=1}^r\widetilde{W}_j^*\Phi_j^{(2)}(A)\widetilde{W}_j\in M_4(\C)_+$, so $\Phi\in S_2(\cA)$.
-By \eqref{eq:m2-convex-pullback} and \eqref{eq:probe-pullback-is-phi}, for every $a\in\cA$ and $\rho\in B^3$,
+By \eqref{eq:matrix-pullback}, \eqref{eq:m2-convex-pullback}, and \eqref{eq:probe-pullback-is-phi}, for every $a\in\cA$ and $\rho\in B^3$,
 \[
- \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{\Phi_1},\dots,\Theta_{\Phi_r})(\rho)(a)
+ \mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})(\rho)(a)
  =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Phi_j(a)W_j\Biggr)
  =\Tr_2\bigl(\rho\,\Phi(a)\bigr)
  =\Theta_\Phi(\rho)(a),
 \]
-so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_{\Phi_1},\dots,\Theta_{\Phi_r})=\Theta_\Phi\in\cG(\cA)$.
+so $\mathcal{C}_{\mathbf{W}}(\boldsymbol{\Theta})=\Theta_\Phi\in\cG(\cA)$.
 This proves \ref{ax:a1}.
 
 \ref{ax:a2} By Lemma~\ref{lem:kadison-surjectivity} and Proposition~\ref{prop:cstar-quadratic-envelope}, every $f=\Gamma(a)\in\Aff(S_1(\cA))$ satisfies $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)\in\Aff_{\R}(S_1(\cA))$.
