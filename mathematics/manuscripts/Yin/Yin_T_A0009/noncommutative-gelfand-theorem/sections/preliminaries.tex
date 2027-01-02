@@ -68,10 +68,12 @@ We also record the Pauli matrices
 \[
  \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
  \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
- \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+ \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 \]
-the center $\rho_0:=\frac{1}{2}I_2$ of $B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
-Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
+The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
+Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$.
+Since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+In particular, the center $\rho_0:=\frac{1}{2}I_2$ and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)$ ($k\in\{1,2,3\}$) belong to $B^3$, with $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
 
 \begin{lemma}\label{lem:bloch-compactness-and-combinations}
 Let $K$ be a compact convex space in a real locally convex Hausdorff topological vector space $E$.
@@ -98,12 +100,9 @@ defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in
 \end{lemma}
 
 \begin{proof}
-(i) The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
-Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$.
-Since $\det\rho=\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, we have $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
-In particular, $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for each $k\in\{1,2,3\}$.
-
-Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map, and set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))=\Theta(\rho_k^+)-\Theta(\rho_0)\in E$ for $k\in\{1,2,3\}$.
+(i) Let $\Theta\colon B^3\rightarrow K\subseteq E$ be an affine map.
+For each $k\in\{1,2,3\}$, since $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$, affinity of $\Theta$ gives $\Theta(\rho_k^+)-\Theta(\rho_0)=\Theta(\rho_0)-\Theta(\rho_k^-)=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))$.
+Set $v_k:=\frac{1}{2}(\Theta(\rho_k^+)-\Theta(\rho_k^-))\in E$, so that $\Theta(\rho_k^\pm)=\Theta(\rho_0)\pm v_k$.
 Whenever $\rho=\frac{1}{2}(I_2+\sum_{k=1}^3 r_k\sigma_k)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$, so affinity of $\Theta$ yields
 \[
  \Theta(\rho)
