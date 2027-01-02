@@ -128,8 +128,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3000](../claims/Yin_C_A3000_v1.md#decision-reviewed-three-translates) obstructs vanishing simultaneous error at three translates of one integral shear even with all pairwise table orders infinite.
    [C3001](../claims/Yin_C_A3001_v1.md#decision-reviewed-fourth-table) detects a forbidden projection assignment by scalar fourth moments even in the presence of the specified extra summands.
    [C3002](../claims/Yin_C_A3002_v1.md#decision-reviewed-cyclic-shear) forces a positive error for ordinary single-position volumes with finitely many powers of one shift on an integral six-dimensional shear.
-   Test whether a positive scalar suffices and whether the signed inequality can be amplified across separate sets of coordinates without allowing different matrices at different weights.
-   Keep the dependence on the number of powers separate from that on the coefficient sum.
+   [C3003](../claims/Yin_C_A3003_v1.md#decision-reviewed-positive-scalar) obtains a positive scalar on an interval independent of the cycle length.
+   [C3004](../claims/Yin_C_A3004_v1.md#decision-reviewed-amplified-error) adds the optimal errors exactly and gives logarithmic error in the coefficient sum on one fixed shift with a growing number of powers.
+   Test whether lower bounds on pairwise joins give an upper estimate independent of the number of powers at infinite table order.
+   Compare all product weights first, then correlated paths when the small spectral subspaces of the translates form a direct sum.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.

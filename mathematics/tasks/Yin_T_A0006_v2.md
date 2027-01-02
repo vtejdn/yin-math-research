@@ -317,6 +317,14 @@ One signed comparison of a fixed finite set of rational weights near uniform sep
 The gap holds for all sufficiently late terms of the sequence, but its size is not computed.
 The weights can also be organized into two product distributions without correlations between tensor positions.
 
+[C3003](../claims/Yin_C_A3003_v1.md#decision-reviewed-positive-scalar) obtains a signed separation at a positive integral scalar on a fixed interval of a variable cycle.
+[C3004](../claims/Yin_C_A3004_v1.md#decision-reviewed-amplified-error) shows that the best uniform error of the ordinary log volumes on a finite family of weights adds exactly on product tests.
+The ordinary matrices at the product labels may be completely unrelated.
+On a fixed finitely presented torsion-free group with one fixed shift there are positive integral scalars \(Y_d\) of norm \(R^d\) and coefficient sum \(C^d\), where \(C\ge R\ge2\) are fixed.
+For a list of \(m^d\) powers the best error is exactly \(\alpha d\) for the stated product tests, with fixed \(m\ge3,\ \alpha>0\).
+The order of growth remains logarithmic in the coefficient sum after regularization and the specified constant-path subtractions.
+The number of powers grows and the original inputs satisfy \(\mathcal P_G(Y_d)\ge d\log 2\).
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

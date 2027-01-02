@@ -232,6 +232,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3000](../claims/Yin_C_A3000_v1.md#simultaneous-tests) uses one common ordinary triple for all tests at the given order.
 [C3001](../claims/Yin_C_A3001_v1.md#allowing-other-summands) takes the probability trace of a fourth power before reading its coefficients in real variables.
 [C3002](../claims/Yin_C_A3002_v1.md#the-comparison-at-one-position) uses a signed sum of one-position volumes with the same power list and coefficients of total sum zero.
+[C3003](../claims/Yin_C_A3003_v1.md#a-scalar-word-independent-of-the-period) tests the difference between expectations over two finite sets of weights.
+[C3004](../claims/Yin_C_A3004_v1.md#additivity-on-product-tests) takes the best uniform error over ordinary tuples of unrestricted common dimension.
 
 ### Approximate groups and the trace norm
 
