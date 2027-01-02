@@ -230,6 +230,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C2998](../claims/Yin_C_A2998_v1.md#centering-by-the-arithmetic-mean) subtracts the volume of the mean and uses word moments after congruence by its inverse square root.
 [C2999](../claims/Yin_C_A2999_v1.md#a-distance-from-three-volumes) pairs one normalized tuple with the conjugate of another.
 [C3000](../claims/Yin_C_A3000_v1.md#simultaneous-tests) uses one common ordinary triple for all tests at the given order.
+[C3001](../claims/Yin_C_A3001_v1.md#allowing-other-summands) takes the probability trace of a fourth power before reading its coefficients in real variables.
+[C3002](../claims/Yin_C_A3002_v1.md#the-comparison-at-one-position) uses a signed sum of one-position volumes with the same power list and coefficients of total sum zero.
 
 ### Approximate groups and the trace norm
 

@@ -126,8 +126,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2998](../claims/Yin_C_A2998_v1.md#decision-reviewed-tensor-order) recovers the joint moments after normalization by the mean, up to simultaneous reversal, from scalar correlated tensor tests.
    [C2999](../claims/Yin_C_A2999_v1.md#decision-reviewed-two-position) detects the difference of two moment lists by a fixed two-position distribution and separates three-letter mixtures from their one-position data.
    [C3000](../claims/Yin_C_A3000_v1.md#decision-reviewed-three-translates) obstructs vanishing simultaneous error at three translates of one integral shear even with all pairwise table orders infinite.
-   Test whether a longer finite list already obstructs simultaneous approximation of the single-position function.
-   Keep the same acting element and the integral inverse if possible.
+   [C3001](../claims/Yin_C_A3001_v1.md#decision-reviewed-fourth-table) detects a forbidden projection assignment by scalar fourth moments even in the presence of the specified extra summands.
+   [C3002](../claims/Yin_C_A3002_v1.md#decision-reviewed-cyclic-shear) forces a positive error for ordinary single-position volumes with finitely many powers of one shift on an integral six-dimensional shear.
+   Test whether a positive scalar suffices and whether the signed inequality can be amplified across separate sets of coordinates without allowing different matrices at different weights.
+   Keep the dependence on the number of powers separate from that on the coefficient sum.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.

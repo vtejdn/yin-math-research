@@ -309,6 +309,14 @@ For all sufficiently large tensor orders, a bounded number of strictly positive 
 This persists under the stated constant-path subtractions and high-precision regularization.
 It obstructs vanishing simultaneous error and gives no divergence of the original logarithm.
 
+[C3001](../claims/Yin_C_A3001_v1.md#decision-reviewed-fourth-table) uses the fourth moments of real linear combinations of a finite projection list and their complements to enforce multiplication on three vertices.
+Two copies suffice to recover a common corner even with extra summands on which at most one variable is nonzero.
+[C3002](../claims/Yin_C_A3002_v1.md#decision-reviewed-cyclic-shear) realizes the obstruction for ordinary weighted means of a longer list of conjugates by consecutive powers of one shift.
+The inputs are six-dimensional integral shears with integral inverses and zero logarithm on one finitely presented torsion-free group.
+One signed comparison of a fixed finite set of rational weights near uniform separates the regular volumes from every ordinary tuple by a positive constant.
+The gap holds for all sufficiently late terms of the sequence, but its size is not computed.
+The weights can also be organized into two product distributions without correlations between tensor positions.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
