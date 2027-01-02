@@ -11,6 +11,7 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 [Factor complexity and right extensions](../audits/literature/CN09/Yin_U001.md#factor-count) use contiguous subwords over a finite alphabet, with the factor set distinguished from the language itself.
 [The two coset covering functions](../audits/literature/GMT24/Yin_U001.md#coset-covering-functions) concern symmetric word balls and distinguish one subgroup from an unrestricted family.
+[C3060](../claims/Yin_C_A3060_v1.md#positive-products-in-a-group-quotient) counts the factors of shortest representatives in the proof of its growth bound and uses the two covering functions only for comparison.
 
 ### Power series on a nonarchimedean disk
 

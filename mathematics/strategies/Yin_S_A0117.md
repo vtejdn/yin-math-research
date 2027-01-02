@@ -108,7 +108,9 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C3057](../claims/Yin_C_A3057_v1.md#decision-reviewed-superlinear) only requires superlinear growth at the tested sites for all logarithmic moments after normalization.
    [C3058](../claims/Yin_C_A3058_v1.md#decision-reviewed-quotient-pairs) gives an explicit cost independent of the number of sites if at most two positions have each image in an equivariant torsion-free abelian quotient with torsion-free kernel and the required infinite orbits.
    [C3059](../claims/Yin_C_A3059_v1.md#decision-reviewed-three-positions) proves the relative loss bound and all positive orders after normalization at three arbitrary positions over torsion-free lamps, with the site count fixed.
-   Identify the possible actions on sites with linear inverse growth, starting from the [word count in R3052](../audits/reviews/Yin_R_A3052_v1.md#qualification-on-growth).
+   [C3060](../claims/Yin_C_A3060_v1.md#decision-reviewed-lines) shows that the tested sites have a uniform quadratic lower bound unless the corresponding finite-index quotient is virtually cyclic.
+   In the remaining case one finite-index normal subgroup acts on the linear orbits by integer translations and one inverse word moves all of these lines.
+   Test whether restricting to the kernel of all these displacements leaves a comparison to which the common translation can be applied.
    For larger configurations test whether the remaining scalar condition at a repeated part can be reduced further using the row relations across heights.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.

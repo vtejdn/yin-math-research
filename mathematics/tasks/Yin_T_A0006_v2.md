@@ -1757,6 +1757,11 @@ This includes an example where a different site has just \(n+1\) images and a st
 [C3057](../claims/Yin_C_A3057_v1.md#decision-reviewed-superlinear) improves this test to growth strictly faster than linear.
 More precisely, the normalized cut at \(e^{-t}\) has an exponential bound in the minimum of the tested image counts at length \(\lfloor A\log t\rfloor\), capped at two to that length.
 The estimate uses the second moment within a block of \(32m^2\) rows.
+[C3060](../claims/Yin_C_A3060_v1.md#decision-reviewed-lines) identifies the sites where this growth hypothesis can fail.
+At each tested site let the kernel of the conjugation action on the conjugate stabilizers act on its own orbit.
+Its image is either virtually cyclic or supplies a uniform quadratic lower bound for inverse images.
+If the latter holds at every tested site, the cut is at most \(C\exp(-c(\log t)^2)\) for \(t\ge1\) at the same parameters.
+On the exceptional orbits a single finite-index normal subgroup acts by translations on finitely many copies of \(\mathbb Z\).
 [C3058](../claims/Yin_C_A3058_v1.md#decision-reviewed-quotient-pairs) instead uses an equivariant torsion-free abelian quotient with torsion-free kernel.
 If each quotient value occurs at most twice and the indicated ratios have infinite orbits, the short translated square has full rank and nonnegative logarithm.
 This gives an explicit relative loss independent of the number of sites in the lamp examples, even without commutation in the kernel.
