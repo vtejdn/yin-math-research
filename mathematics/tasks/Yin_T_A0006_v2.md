@@ -1733,6 +1733,17 @@ The same groups have the divergent examples with one comparison or one smooth co
 The acting group may retain the original data while its action on the lamps factors through the quotient killing those data.
 All these assertions about rational replacements concern restricted markings.
 
+[C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) separates the repeated comparison \(p I_k\) and smooth coefficient \(D I_k\) from fixed rational expressions on marks of length \(o(R)\), even for arbitrarily varying complex parameters.
+For the trace of the singular values of the difference above any threshold tending to zero, the lower limits are at least \(k/2\) and \(k/4\), respectively.
+The latter bound applies to the whole smooth system after subtracting the integral part.
+
+[C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
+It identifies the field required in the determinant test after adjoining a free generator.
+For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
+At finite rational rank denominator the two groups have equivalent individual integral determinant class.
+Uniform lower bounds for every fixed integral template transfer in both directions at a common finite denominator, with no restriction on the lengths of the labels.
+The separate factor tests for individual finiteness use the joint field of the rank loci.
+
 For the direct trial columns of C1108, [C2798](../claims/Yin_C_A2798_v1.md#more-general-outputs) bounds the number of different binomial weights compatible with the specified short outputs.
 [C2799](../claims/Yin_C_A2799_v1.md#output-condition-and-cost) counts the necessary input positions.
 [C2801](../claims/Yin_C_A2801_v1.md#statement) instead attains

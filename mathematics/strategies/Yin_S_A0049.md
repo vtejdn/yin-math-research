@@ -194,8 +194,10 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3033](../claims/Yin_C_A3033_v1.md#decision-reviewed-total-length) controls whole subgroups of stable letters when the active addresses are disjoint.
    [C3034](../claims/Yin_C_A3034_v1.md#decision-reviewed-single-generator) permits unbounded intervening words around powers of a single generator, with a bound on the number of powers.
    [C3035](../claims/Yin_C_A3035_v1.md#decision-reviewed-all-scales) retains this test through all scales and allows the lamp action to factor through a quotient killing the original data.
-   Test whether arbitrary coefficients can remove the obstruction to approximating the comparison and the smooth diagonal input in measure.
-   For the quotient action, identify exactly which coefficient fields on the original groups must still be tested for integral determinant class.
+   [C3036](../claims/Yin_C_A3036_v1.md#decision-reviewed-measure-separation) gives separation in measure even with unbounded complex parameters, by counting independent coordinates on a limiting graph.
+   [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
+   [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
+   For an action induced before taking quotients, test whether the augmented lamp modules over the kernel can be compared with regular lamps by choosing the additional permutations suitably.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**
