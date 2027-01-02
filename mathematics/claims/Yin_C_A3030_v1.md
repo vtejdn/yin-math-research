@@ -254,7 +254,7 @@ This argument uses existence of a suitable index for each target, with no algori
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-one-entry-precision)
 
 ## Assessment history
 
@@ -282,3 +282,29 @@ This argument uses existence of a suitable index for each target, with no algori
 | dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Graph subspaces at the given threshold. |
 | dependency | [C248 v2](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | Integer coordinate law for the auxiliary commutator groups. |
 | dependency | [Chi14](../audits/literature/Chi14/readme.md#yin) | Theorem 2.2 with preservation of torsion orders, as used in C3024. |
+
+### Decision reviewed-one-entry-precision
+
+| Field | Value |
+| --- | --- |
+| date | 2027-01-02T05:50 |
+| status | proved |
+| reason | R3024 verifies the order of the uniform choices, including the small total mass and the positive atom at zero, and the independence of all auxiliary costs from the assigned logarithms. The infinite targets keep a common spectral lower bound and finite presentation is used at the separate list scope. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All nonpositive targets to arbitrary fixed absolute precision on one varying entry, with bounded inverses at the finite targets, an injective infinite loss with the stated tail, and the separate finite presentation assertion. |
+| argument | [Argument](#argument) | A small total mass in the distribution of regularizations while retaining an atom at zero, a relative bound for the mixed terms, and a fixed additive cost in the sparse realization. Selection of finite subsets and the count at the infinite input. |
+| dependency | [C3029](Yin_C_A3029_v1.md#decision-reviewed-weighted-intervals) | Integrated formula for a sum of selected losses with uniform error and the full interval of sums. |
+| dependency | [C3024](Yin_C_A3024_v1.md#decision-reviewed-invertible-orbit) | Unbounded invertible inputs, marked pair construction, mixed term inequality, sparse equations and presentation control. |
+| dependency | [C3021](Yin_C_A3021_v1.md#decision-reviewed-bounded-gates) | Positive endpoint masses with bounded rational gates. |
+| dependency | [C1114](Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) | Injective input with the required tail and exponent two torsion. |
+| dependency | [C1396](Yin_C_A1396_v1.md#decision-reviewed-endpoint-circuits) | Injective tail in the torsion-free case including the finite presentation option. |
+| dependency | [C1222](Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) | Free tree lower bound for the two added differences. |
+| dependency | [C3020](Yin_C_A3020_v1.md#decision-reviewed-value-range) | The assigned copies on a common sequence of conjugates. |
+| dependency | [C3017](Yin_C_A3017_v1.md#decision-reviewed-moving-term) | Multiplication equations, integer costs, sparse operations and thresholds. |
+| dependency | [C513](Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) | Multiplicativity including infinite loss and zero logarithms of block shears. |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Graph subspaces at the given threshold. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | Integer coordinate law for the auxiliary commutator groups. |
+| dependency | [Chi14](../audits/literature/Chi14/readme.md#yin) | Theorem 2.2 with preservation of torsion orders, as used in C3024. |
+| review | [R3024](../audits/reviews/Yin_R_A3024_v1.md#finding) | Independent review of the entire statement and argument, with confirmation of the uniform errors, finite presentation and tail estimates. |

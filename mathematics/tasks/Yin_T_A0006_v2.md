@@ -120,6 +120,19 @@ One can use pencils in the two generators with at most three terms per row and c
 for a fixed \(\gamma>0\).
 The fixed finitely presented torsion-free group \(V_*\) also realizes all computable reals, without an assertion of decidability there.
 These results use varying sizes.
+
+[C3029](../claims/Yin_C_A3029_v1.md#decision-reviewed-weighted-intervals) uses a positive contraction with two endpoint masses to select a sum of regularized logarithmic losses on finite intervals.
+It includes the costs at all intermediate values of the contraction, with an additive error uniform in the subsets, regularization and lower spectral bound of the positive input.
+The test includes the kernel at zero.
+The matrices in the following uses are injective.
+
+Allow torsion of order dividing two, or require torsion-free groups and assume failure of complex strong Atiyah on torsion-free groups.
+[C3030](../claims/Yin_C_A3030_v1.md#decision-reviewed-one-entry-precision) uses one changing entry \(-s^e x s^{-e}\) to approximate any sequence in \((-\infty,0]\) within a prescribed absolute error, with the size fixed before the choice of targets.
+[C3031](../claims/Yin_C_A3031_v1.md#decision-reviewed-two-entries) gives exact values with the same conjugate in two entries and at most three signed terms per row and column.
+One finitely generated group works for the entire prescribed sequence.
+The finite values are attained with bounded inverses, and one may intersperse any set of indices with logarithm \(-\infty\) and the tail bound of C1114.
+With torsion allowed there are also exact versions using one changing entry or one term of a scalar.
+For a fixed finitely presented group the corresponding lists give density, assuming failure already on a finitely presented group in the torsion-free case.
 The Task remains active.
 
 ## A Brown radius criterion for both levels

@@ -186,8 +186,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    A general torsion-free bound on these invertible orbits would therefore already prove the rank assertion.
    [C3027](../claims/Yin_C_A3027_v1.md#decision-reviewed-interval) supplies an interval with one varying term and an absolutely summable inverse on torsion-free solvable groups.
    [C3028](../claims/Yin_C_A3028_v1.md#decision-reviewed-all-finite-logarithms) attains all finite logarithms by varying size, with a sublinear size bound for large negative targets.
-   Test whether the rounded choices of C3021 on intervals as in C248 v2 give a fixed template attaining all nonpositive logarithms under rank failure.
-   Account for the contribution from values strictly between the two endpoints, since their negative logarithms need not be integrable.
+   [C3029](../claims/Yin_C_A3029_v1.md#decision-reviewed-weighted-intervals) retains the full distribution of the intermediate values as regularization parameters, with error independent of the lower spectral bound.
+   [C3030](../claims/Yin_C_A3030_v1.md#decision-reviewed-one-entry-precision) gets prescribed absolute precision with a single entry by making the total mass in the estimate small while retaining an atom at zero.
+   [C3031](../claims/Yin_C_A3031_v1.md#decision-reviewed-two-entries) uses a second occurrence of the same conjugate for exact correction.
+   The torsion-free version still uses rank failure.
+   For one occurrence a correction sharing the same multiplication would require control of the mixed terms even at the smallest scale of the interval in C3027.
    Check which exact label operations of the list construction are lost when all marker spectra are diffuse.
    In particular test the effect of replacing induced actions by their quotients on the data groups and the cost of allowing long words within each of the two lists.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
