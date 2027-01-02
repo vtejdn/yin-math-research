@@ -280,6 +280,8 @@ For [C2985](../claims/Yin_C_A2985_v1.md#permutation-actions-and-an-additional-gr
 For [C2986](../claims/Yin_C_A2986_v1.md#a-relative-formula-before-omitting-zero) the relative operator equals the identity on the kernel of the conditional expectation.
 Its logarithmic loss charges a kernel, while the formula for the original pair at a common kernel omits zero.
 [C2987](../claims/Yin_C_A2987_v1.md#square-integral-input) multiplies the normalized loss by the matrix size to compare the original summed logarithms.
+The [rows in C2988](../claims/Yin_C_A2988_v1.md#short-words-fixing-a-prescribed-finite-state) translate the ratios from the first position and use words fixing the specified finite state.
+[C2989](../claims/Yin_C_A2989_v1.md#a-single-matrix-of-differences) uses the orbit size of the coefficient tuple and the summed logarithmic loss.
 
 ### Twists and the two reductions
 

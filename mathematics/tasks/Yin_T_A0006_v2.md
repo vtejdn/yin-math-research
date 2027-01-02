@@ -1467,6 +1467,13 @@ Under either set of hypotheses of [C2987](../claims/Yin_C_A2987_v1.md#decision-r
 The cost \(D\) is the integral of a squared norm and is defined independently of the finiteness of the two individual logarithms.
 The comparison preserves the matrix size, at most squares the coefficient budget, and gives an explicit bound for \(D\) in the permutation case with the additional parameters of C2985.
 It does not control the number of occupied sites by the coefficient budget.
+
+[C2988](../claims/Yin_C_A2988_v1.md#decision-reviewed-orbit-rows) selects translates of a single row at short inverse words.
+With \(m\ge2\) occupied right cosets, either a noninteger rank occurs or one obtains an injective square of size \(m-1\) whose entries are group elements minus the identity.
+On a torsion-free input the first alternative would give a divergent Gram matrix on some finitely generated torsion-free group by [C1396](../claims/Yin_C_A1396_v1.md#statement).
+In the other alternative [C2989](../claims/Yin_C_A2989_v1.md#decision-reviewed-row-loss) bounds the loss in passing to \(K\) by the logarithm of this one square, without any bound on site supports.
+For two cosets the difference has logarithm zero by torsion-freeness.
+The argument gives no occurrence of a noninteger rank and leaves the logarithm of larger squares to be controlled.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
