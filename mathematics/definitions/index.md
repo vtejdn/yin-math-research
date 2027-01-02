@@ -7,6 +7,11 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Growth of derivatives
+
+[Weight sequences and derivative bounds](../audits/literature/Rai22/Yin_U001.md#weight-classes) distinguish the Roumieu and Beurling quantifiers on the derivative growth constant, and log-convexity from strong log-convexity.
+The [interval density](../audits/literature/Rai22/Yin_U001.md#interval-density) uses normalized Lebesgue measure on each interval before convolution.
+
 ### Word factors and covers of balls
 
 [Factor complexity and right extensions](../audits/literature/CN09/Yin_U001.md#factor-count) use contiguous subwords over a finite alphabet, with the factor set distinguished from the language itself.

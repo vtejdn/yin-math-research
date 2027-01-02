@@ -1026,3 +1026,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CN09/Yin_U001](CN09/Yin_U001.md#cn09-u001) | Proof of the language gap in Theorem 1 and the factor-set convention in Lemma 2. |
 | [GMT24 unaudited discovery overview](GMT24/readme.md#unaudited-discovery-overview) | Quantitative Neumann lemma, coset coverings of symmetric balls and reversible walks. |
 | [GMT24/Yin_U001](GMT24/Yin_U001.md#gmt24-u001) | The two covering functions, the union bound and the order of the ratio in Question 1.2 of arXiv v2. |
+| [Rai22 unaudited discovery overview](Rai22/readme.md#unaudited-discovery-overview) | Growth of derivatives, quasianalyticity and smooth cutoffs. |
+| [Rai22/Yin_U001](Rai22/Yin_U001.md#rai22-u001) | Weight sequences, the criterion in Theorem 3.6 and the proof of Lemma 3.3 on interval convolutions. |
