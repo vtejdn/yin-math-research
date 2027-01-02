@@ -1028,3 +1028,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GMT24/Yin_U001](GMT24/Yin_U001.md#gmt24-u001) | The two covering functions, the union bound and the order of the ratio in Question 1.2 of arXiv v2. |
 | [Rai22 unaudited discovery overview](Rai22/readme.md#unaudited-discovery-overview) | Growth of derivatives, quasianalyticity and smooth cutoffs. |
 | [Rai22/Yin_U001](Rai22/Yin_U001.md#rai22-u001) | Weight sequences, the criterion in Theorem 3.6 and the proof of Lemma 3.3 on interval convolutions. |
+| [MS02 unaudited discovery overview](MS02/readme.md#unaudited-discovery-overview) | Extremal values at flat points on the line and weighted transforms. |
+| [Gai18 unaudited discovery overview](Gai18/readme.md#unaudited-discovery-overview) | Nonquasianalytic classes and approximation by exponentials. |
+| [Gai18/Yin_U001](Gai18/Yin_U001.md#gai18-u001) | Bounds for arbitrary regular sequences in Theorem 3 and the use of Lemma 2. |
+| [Gai23 unaudited discovery overview](Gai23/readme.md#unaudited-discovery-overview) | The interval extremum near a flat point and analytic functions off a segment. |
+| [Gai23/Yin_U001](Gai23/Yin_U001.md#gai23-u001) | The derivative normalization, Theorems 3.2 and 3.3, and the step using normality. |

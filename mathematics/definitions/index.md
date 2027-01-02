@@ -11,6 +11,8 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 [Weight sequences and derivative bounds](../audits/literature/Rai22/Yin_U001.md#weight-classes) distinguish the Roumieu and Beurling quantifiers on the derivative growth constant, and log-convexity from strong log-convexity.
 The [interval density](../audits/literature/Rai22/Yin_U001.md#interval-density) uses normalized Lebesgue measure on each interval before convolution.
+The [extremum for a regular sequence](../audits/literature/Gai18/Yin_U001.md#normalization-and-weights) uses a fixed derivative bound at each order.
+The [one-endpoint normalization](../audits/literature/Gai23/Yin_U001.md#normalized-flat-functions) distinguishes the interval from the whole line and the supremum of the weight terms from their sum.
 
 ### Word factors and covers of balls
 
