@@ -1931,6 +1931,16 @@ From the rational traces through stage \(m\ge18\) it gives increasing lower appr
 The entropy of these differences and the relative entropy of the circle law each test the two integral bounds, including on a single group.
 The divergent example of C2209 still meets its arithmetic congruences and the stronger monotonicity.
 
+[C3079](../claims/Yin_C_A3079_v1.md#decision-reviewed-profile) gives the precise integrability criterion for the error profile of monotone polynomial estimates from \(N\) Gram moments that vanish at zero.
+It gives one effective sequence with the unknown-kernel order of C1755 for every power-law exponent.
+The necessity concerns approximation on the whole interval.
+
+[C3080](../claims/Yin_C_A3080_v1.md#decision-reviewed-two-points) applies OpenAI's tensor comparison at two fixed positions.
+A single change of integral basis works for every positive order of the logarithmic moment.
+All finite local values equal the geometric value, including at the divergent and finite inputs in the order-one comparison.
+The normalized exponential of the archimedean value has a limit comparable with one plus the chosen moment.
+At order one, a common bound on these expressions at bounded input complexity is equivalent to the required uniform lower bound.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

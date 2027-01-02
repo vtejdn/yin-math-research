@@ -228,7 +228,9 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3076](../claims/Yin_C_A3076_v1.md#decision-reviewed-opposite-corrections) gives opposite entropy corrections in the angle and in the distribution of Fourier energy.
    [C3077](../claims/Yin_C_A3077_v1.md#decision-reviewed-consecutive-powers) proves strict decrease at all positive frequencies for the finite unitary of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers).
    [C3078](../claims/Yin_C_A3078_v1.md#decision-reviewed-finite-observations) gives a finite observation test with increasing accuracy, no kernel input and the two entropy comparisons.
-   Find the best rate away from zero for monotone polynomial estimates that respect the omitted value at zero.
+   [C3079](../claims/Yin_C_A3079_v1.md#decision-reviewed-profile) gives the sharp profile criterion on the full spectral interval.
+   [C3080](../claims/Yin_C_A3080_v1.md#decision-reviewed-two-points) recovers each positive logarithmic moment up to comparison at two fixed positions while all finite local values equal the geometric value.
+   Estimate the least real norm of a single map taking all columns through a prescribed dyadic scale from a fixed reference to the original input.
    [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) descends the regular closure over the original coefficient ring and compares the fields in the free product tests.
    [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) gives the two determinant reductions at a common finite denominator for the quotient action, with the original marks unrestricted.
    [C3039](../claims/Yin_C_A3039_v1.md#decision-reviewed-orbit-sums) embeds the zero sums over the kernel orbits into regular modules when the stabilizers are free factors.
