@@ -98,8 +98,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    Its projection permits arbitrary heights when the line entries lie in one abelian subgroup, the coset entries lie in a torsion-free abelian subgroup and at most one coset part is repeated.
    [C3051](../claims/Yin_C_A3051_v1.md#decision-reviewed-successive-averages) estimates a weighted moment by increasing the number of translates once per interval of spectral cutoffs.
    [C3052](../claims/Yin_C_A3052_v1.md#decision-reviewed-common-cuts) tests the two successors by the weight \(1/\log(e+t)\) on their relative logarithm and any fixed inverse logarithmic power on the original one.
-   Test the critical weight by taking even powers on the infinite cycles of \(c\), then use disjoint images of the entire support to control the original matrix.
-   For a direct logarithmic bound under the quadratic inequality, test several repeated coset parts at once.
+   [C3053](../claims/Yin_C_A3053_v1.md#decision-reviewed-odd-period) gets the critical relative weight from even powers on the infinite cycles and a weaker weight from disjoint images along a path.
+   This gives full polar loss for arbitrary lamps when \(c\) fixes the Gram and the successor restricted to the finite cycles has odd period.
+   For an ordinary logarithmic bound under the quadratic inequality, separate the noncentral supports in independent blocks and test the remaining central variables at a fixed spectral quantile.
+   Determine which rank assumptions on the lamp groups are needed to handle repeated coset parts at arbitrary heights.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

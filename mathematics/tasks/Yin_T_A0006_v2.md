@@ -1721,6 +1721,15 @@ The relative logarithms must have finite absolute tail integral with weight \(1/
 The resulting product rule gives \(\eta=d\) in the exact identity if this comparison holds between the two successors.
 Finite cycles show that the weight on the relative change is sharp for the general assertion on pairs.
 
+[C3053](../claims/Yin_C_A3053_v1.md#decision-reviewed-odd-period) proves \(\eta=d\) in the exact identity for arbitrary groups of lamps with a commuting action of \(J\), subject to two hypotheses.
+The element \(c=b a^{-1}\) fixes \(X\), and the restriction of \(aX\) to the subgroup of finite \(c\)-orbits has odd period under \(c\).
+The second condition holds whenever every finite site cycle of \(c\) is odd.
+Counting ordered sets of displacements gives exponential concentration for the average over the even powers.
+A single path of length \(O(n^2)\) supplies \(n\) disjoint images of the entire support for a separate bound on the normalized Gram.
+For each \(0<q<1\), the negative logarithms of \(X\) and its finite-orbit restriction under \(\Gamma\) have finite moments of order \(q\) together.
+In the action with \(H_+\), arbitrary line entries and arbitrary lamps at nonpositive coset heights give a uniform bound with weight \(1/(\log(e+t))^2\) after normalization.
+The bound uses only \(k,w,m,d\), without an assertion of ordinary logarithmic integrability.
+
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
 [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
