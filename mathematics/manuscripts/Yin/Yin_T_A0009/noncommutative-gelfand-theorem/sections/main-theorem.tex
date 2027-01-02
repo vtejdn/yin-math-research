@@ -221,56 +221,53 @@ Whenever \textup{(i)}--\textup{(v)} hold, one has $\|f\|_{\cG(\cA)}=\|f\|_\infty
 \end{corollary}
 
 \begin{proof}
-We first establish the equivalences among \textup{(i)}--\textup{(v)}.
+We establish \textup{(i)} $\Longleftrightarrow$ \textup{(ii)} and the cycle \textup{(iv)} $\Longrightarrow$ \textup{(v)} $\Longrightarrow$ \textup{(iii)} $\Longrightarrow$ \textup{(i)} $\Longrightarrow$ \textup{(iv)}, together with the final norm equality.
 
 \textup{(i)} $\Longleftrightarrow$ \textup{(ii)}.
 By Theorem~\ref{thm:main}, $\Gamma\colon\cA\rightarrow(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is a $*$-isomorphism; in particular, it is a bijection satisfying $\Gamma(ab)=\Gamma(a)\star\Gamma(b)$ for all $a,b\in\cA$.
 Hence $\cA$ is commutative if and only if $f\star g=g\star f$ for all $f,g\in\Aff(S_1(\cA))$.
 
-\textup{(i)} $\Longrightarrow$ \textup{(iii)}.
-This follows immediately from Theorem~\ref{thm:main}.
-
-\textup{(iii)} $\Longrightarrow$ \textup{(i)}.
-Suppose \textup{(iii)} holds.
-By Theorem~\ref{thm:main}, we have $a^*a=aa^*$ for every $a\in\cA$.
-For any $a_1,a_2\in\cA_{\mathrm{sa}}$, expanding
+\textup{(iv)} $\Longrightarrow$ \textup{(v)}.
+Suppose \textup{(iv)} holds, and let $f\in\Aff(S_1(\cA))$.
+Write $f=\Gamma(a)$ with $a\in\cA$ (Lemma~\ref{lem:kadison-surjectivity}).
+By Proposition~\ref{prop:cstar-quadratic-envelope} and Proposition~\ref{prop:quadratic-envelope}\textup{(i)}, we have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)\in\Aff_{\R}(S_1(\cA))$ and $\cQ_{\cG(\cA)}(f)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(\cA)$.
+Now let $h\in\Aff_{\R}(S_1(\cA))$ satisfy $h(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(\cA)$.
+By \textup{(iv)}, we have
 \[
- (a_1+\mathrm{i}a_2)^*(a_1+\mathrm{i}a_2)=(a_1+\mathrm{i}a_2)(a_1+\mathrm{i}a_2)^*
+ \bigl(h-\cQ_{\cG(\cA)}(f)\bigr)(\psi)
+ =h(\psi)-|f(\psi)|^2\ge 0
+ \qquad\bigl(\psi\in\partial_{\mathrm{e}}S_1(\cA)\bigr).
 \]
-yields $a_1a_2=a_2a_1$.
-Hence $\cA$ is commutative.
-
-\textup{(iv)} $\Longrightarrow$ \textup{(ii)}.
-Suppose \textup{(iv)} holds, and let $f,g\in\Aff(S_1(\cA))$.
-For every $\psi\in\partial_{\mathrm{e}}S_1(\cA)$, substituting $\cQ_{\cG(\cA)}(g+\mathrm{i}^k\overline{f})(\psi)=|g(\psi)+\mathrm{i}^k\overline{f(\psi)}|^2$ into \eqref{eq:intro-polarized-product} gives
-\[
- (f\star g)(\psi)=f(\psi)g(\psi)=(g\star f)(\psi).
-\]
-Thus $f\star g-g\star f\in\Aff(S_1(\cA))$ vanishes on $\partial_{\mathrm{e}}S_1(\cA)$.
-By the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90}, we obtain $f\star g=g\star f$ on $S_1(\cA)$.
+Since $h-\cQ_{\cG(\cA)}(f)$ is continuous and affine on $S_1(\cA)$ and $S_1(\cA)$ is the closed convex hull of $\partial_{\mathrm{e}}S_1(\cA)$ by the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90}, it follows that $h-\cQ_{\cG(\cA)}(f)\ge 0$ on $S_1(\cA)$, i.e., $h(\varphi)\ge\cQ_{\cG(\cA)}(f)(\varphi)$ for all $\varphi\in S_1(\cA)$.
+Thus \textup{(v)} holds.
 
 \textup{(v)} $\Longrightarrow$ \textup{(iii)}.
 Suppose \textup{(v)} holds.
 Since $|\overline{f}(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S_1(\cA)$, the majorant sets in \textup{(v)} for $f$ and $\overline{f}$ coincide.
 Hence $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(\overline{f})$.
 
+\textup{(iii)} $\Longrightarrow$ \textup{(i)}.
+Suppose \textup{(iii)} holds.
+For every $a\in\cA$, Theorem~\ref{thm:main} gives
+\[
+ \Gamma(a^*a)
+ =\cQ_{\cG(\cA)}(\Gamma(a))
+ =\cQ_{\cG(\cA)}\bigl(\overline{\Gamma(a)}\bigr)
+ =\cQ_{\cG(\cA)}(\Gamma(a^*))
+ =\Gamma(aa^*),
+\]
+and hence $a^*a=aa^*$ by injectivity of $\Gamma$.
+For any $a_1,a_2\in\cA_{\mathrm{sa}}$, expanding
+\[
+ (a_1+\mathrm{i}a_2)^*(a_1+\mathrm{i}a_2)=(a_1+\mathrm{i}a_2)(a_1+\mathrm{i}a_2)^*
+\]
+yields $a_1a_2=a_2a_1$.
+Since $\cA=\cA_{\mathrm{sa}}+\mathrm{i}\cA_{\mathrm{sa}}$, it follows that $\cA$ is commutative.
+
+\textup{(i)} $\Longrightarrow$ \textup{(iv)} and the norm equality.
 Assume now that \textup{(i)} holds.
-We prove \textup{(v)}, \textup{(iv)}, and the norm equality.
 By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we may identify $\cA$ isometrically and $*$-isomorphically with $C(\Sigma)$ for a non-empty compact Hausdorff space $\Sigma$.
 For each $\chi\in\Sigma$, let $\delta_\chi\in S_1(C(\Sigma))$ denote point evaluation $\delta_\chi(a):=a(\chi)$.
-
-To prove \textup{(v)}, let $a\in C(\Sigma)$ and set $f:=\Gamma(a)$.
-By Theorem~\ref{thm:main} and Proposition~\ref{prop:quadratic-envelope}\textup{(i)}, we have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
-Conversely, suppose that $h\in\Aff_{\R}(S_1(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
-By Lemma~\ref{lem:kadison-surjectivity}, we may write $h=\Gamma(b)$ with $b\in C(\Sigma)_{\mathrm{sa}}$.
-Evaluating at each $\delta_\chi$ gives
-\[
- b(\chi)=h(\delta_\chi)\ge|a(\chi)|^2=(a^*a)(\chi)
- \qquad(\chi\in\Sigma).
-\]
-Thus $b-a^*a\in C(\Sigma)_+$.
-Applying any state $\varphi\in S_1(C(\Sigma))$ gives $h(\varphi)=\varphi(b)\ge\varphi(a^*a)=\Gamma(a^*a)(\varphi)$, proving \textup{(v)}.
-
 By \cite[Example~VIII.5.13]{Con90}, the state space $S_1(C(\Sigma))$ identifies affinely and homeomorphically with the space of regular Borel probability measures on $\Sigma$.
 By \cite[Theorem~V.8.4]{Con90} (see also \cite[Corollary~II.4.2]{Alf71}), its extreme points are $\partial_{\mathrm{e}}S_1(C(\Sigma))=\{\delta_\chi\mid\chi\in\Sigma\}$.
 Hence for every $f=\Gamma(a)\in\Aff(S_1(C(\Sigma)))$ and every $\delta_\chi\in\partial_{\mathrm{e}}S_1(C(\Sigma))$,
