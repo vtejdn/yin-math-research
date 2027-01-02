@@ -3051,6 +3051,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A3073](Yin_R_A3073_v1.md) | Independent review of finite trace recovery and the entropy bounds in C3078 | [v1](Yin_R_A3073_v1.md) |
 | [Yin_R_A3074](Yin_R_A3074_v1.md) | Independent review of the error profile for the omitted logarithm in C3079 | [v1](Yin_R_A3074_v1.md) |
 | [Yin_R_A3075](Yin_R_A3075_v1.md) | Independent review of two fixed tensor positions and the logarithmic moments in C3080 | [v1](Yin_R_A3075_v1.md) |
+| [Yin_R_A3076](Yin_R_A3076_v1.md) | Independent review of the least norm comparison from the identity input in C3081 | [v1](Yin_R_A3076_v1.md) |
+| [Yin_R_A3077](Yin_R_A3077_v1.md) | Independent review of the polynomial column comparison and fixed budgets in C3082 | [v1](Yin_R_A3077_v1.md) |
+| [Yin_R_A3078](Yin_R_A3078_v1.md) | Independent review of the optimal integral shear in C3083 | [v1](Yin_R_A3078_v1.md) |
+| [Yin_R_A3079](Yin_R_A3079_v1.md) | Independent review of comparison on consecutive translates in C3084 | [v1](Yin_R_A3079_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

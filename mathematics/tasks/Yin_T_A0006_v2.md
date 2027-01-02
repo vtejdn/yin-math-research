@@ -1941,6 +1941,29 @@ All finite local values equal the geometric value, including at the divergent an
 The normalized exponential of the archimedean value has a limit comparable with one plus the chosen moment.
 At order one, a common bound on these expressions at bounded input complexity is equivalent to the required uniform lower bound.
 
+[C3081](../claims/Yin_C_A3081_v1.md#decision-reviewed-least-norm) compares all the columns through a fixed scale with the columns of the identity input, using just one real linear map.
+A bounded map on the whole sequence is possible exactly at a finite first inverse moment on the positive spectrum.
+The reverse map is always bounded for a nonzero input.
+The weighted sum in (2) tests the logarithmic moments without requiring such a bounded forward map.
+Even a prescribed finite logarithmic moment permits the full limiting growth exponent \(1/2\) in examples on one finitely presented torsion-free metabelian group.
+
+[C3082](../claims/Yin_C_A3082_v1.md#decision-reviewed-exterior-comparison) requires one real map from zero input at all choices of the integer scale parameter, using odd markers and fixed padding.
+The \(n\)-th root of the optimal norm tends to \((3+\sqrt5)/2\) uniformly over all inputs at each fixed \(k,b\).
+[R3077](../audits/reviews/Yin_R_A3077_v1.md#uniformity-and-logarithms) excludes uniformity over unbounded budgets.
+The factor remaining after exponential normalization still detects the full logarithmic problem.
+
+[C3083](../claims/Yin_C_A3083_v1.md#decision-reviewed-integral-shear) uses one nonconstant entry of the auxiliary column.
+One integral shear, independent of the cutoff, achieves the optimal real comparison norm within fixed factors on every indicated finite coordinate space.
+Its inverse has the same singular values.
+The corresponding excess in the two-position archimedean formula is also optimal up to constants among all admissible unimodular comparisons.
+This leaves the upper bound on the weighted sum in C3083 (4) unresolved.
+
+[C3084](../claims/Yin_C_A3084_v1.md#decision-reviewed-consecutive-translates) measures the additional cost for the odd markers of C3082 when comparison is required on consecutive translates by the auxiliary element.
+At a square root number of translates the normalized squared norm stays between positive constants depending only on the input budgets, already preventing the series test at the scalar one.
+[C3085](../claims/Yin_C_A3085_v1.md#decision-initial) proposes a single solvable group with torsion for each sequence of window lengths tending to infinity, with finite logarithm and divergent enlarged test.
+This candidate remains open pending independent review.
+The two original torsion-free lower bounds are still unresolved.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
