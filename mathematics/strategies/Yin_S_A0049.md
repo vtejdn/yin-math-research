@@ -170,6 +170,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    The zero drift lamp gives positive error rates for every fixed positive replication exponent.
    [C2935](../claims/Yin_C_A2935_v1.md#decision-reviewed-single-median) gives the omitted logarithm from the spectral median of one positive integral coefficient at power \(q^2+1\), shift degree \(q\), with one extra scalar coordinate.
    It bounds the deviation from a regularized quantity uniformly in the input, without a common rate for removing that regularization.
+   [C3012](../claims/Yin_C_A3012_v1.md#decision-reviewed-coefficient-series) gives the equivalent series of ordinary coefficient norms after a partial augmentation.
+   [C3013](../claims/Yin_C_A3013_v1.md#decision-reviewed-compatible-integral-bases) preserves this test with one extra column and simultaneous changes of integral bases through a prescribed interval of translates.
+   [C3014](../claims/Yin_C_A3014_v1.md#decision-reviewed-adelic-coefficients) replaces the norm by the archimedean value with a controlled error, but the geometric and finite-place data before pairing are the same as for the prepared zero input.
+   Test whether just the identity coefficient at one site after augmenting the others retains the same two lower-bound questions.
+   Keep the difference between fixing a basis vector and fixing its coordinate functional.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**

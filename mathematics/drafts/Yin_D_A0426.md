@@ -6,12 +6,14 @@ author: Yin
 
 For Yin on 2 January 2027 UTC along [S49](../strategies/Yin_S_A0049.md#next-discriminating-step-and-decision-conditions) of [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), investigate the independent-site powers of [C2935](../claims/Yin_C_A2935_v1.md#a-single-positive-coefficient) under changes of integral bases.
 The question is whether keeping the multiplication and duplication of group basis vectors can bound a weighted sum of squared coefficient norms.
-The following candidate from agent-S uses only part of the tensor data.
-Its algebraic, real and local price steps require separate checks.
+The initial candidate from agent-S below uses only part of the tensor data.
+The verified versions use a different preparation in [C3012](../claims/Yin_C_A3012_v1.md#statement) and [C3013](../claims/Yin_C_A3013_v1.md#statement).
+[C3014](../claims/Yin_C_A3014_v1.md#statement) verifies the price comparison and distinguishes finite-place data before and after the group basis pairing.
+The original two-block test here is retained as a proposal only.
 
 ### The candidate
 
-Given \(B\in M_k(\mathbb Z G)\) of coefficient sum at most \(b\), use \(G'=G\times\mathbb Z^k\) with new central generators \(z_j\).
+Given \(B\in M_k(\mathbb Z G)\) with \(\|B\|_{\ell^1}\le b\), use \(G'=G\times\mathbb Z^k\) with new central generators \(z_j\).
 Let \(L=\operatorname{diag}(1+z_j)\) and take
 \[
            X=\begin{pmatrix}B&L\\0&I\end{pmatrix},
@@ -53,3 +55,14 @@ A lower bound at infinity would have the wrong direction for that purpose.
 
 The common changes need not intertwine the group basis map \(\delta_g\mapsto\delta_g\otimes\delta_g\) or the translations.
 The next question is which additional estimate uses those two data together with the actual coefficients, retaining the distinction between torsion-free inputs and the [divergent example with torsion](../claims/Yin_C_A1114_v1.md#statement).
+
+### Taking one identity coefficient
+
+The [single-column input of C3013](../claims/Yin_C_A3013_v1.md#a-single-central-variable) has \(h=k+1\) and numerical Gram supported at the last coordinate.
+Use \(T_{i,q}\) of [C3014](../claims/Yin_C_A3014_v1.md#the-series-at-infinity) at \(n=q^2\).
+Test the scalar obtained by taking the identity coefficient at the first site, augmenting the remaining \(q-1\) sites and summing over first rows \(i\).
+The higher-dimensional basis comparison fixes the identity vector, but it does not require the coordinate at that vector to be preserved.
+The numerical factors in C3012 (4) telescope after augmentation.
+With \(N=q^2-q\), the first question is whether dividing this integer by \(m^N(1+1/h)^{q-1}\) gives the correct weighted series with one power of the resolvent and parameter \(m/q^2\).
+For a second question allow the integer \(m\) to vary and check exactly which moments of the original Gram the resulting coefficient polynomials recover.
+The remaining obstacle is a bound involving actual group multiplication or an example that survives removal of torsion.

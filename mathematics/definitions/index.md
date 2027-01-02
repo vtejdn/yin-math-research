@@ -240,6 +240,9 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3008](../claims/Yin_C_A3008_v1.md#a-bound-for-positive-operator-weights) integrates the loss on the lowest one trace unit of the compression.
 [C3009](../claims/Yin_C_A3009_v1.md#loss-for-weights-of-bounded-dimension) takes the largest such excess for weights of bounded dimension.
 [C3011](../claims/Yin_C_A3011_v1.md#ordinary-assignments-on-the-list) tests whether two specified table words approach one another in all approximate assignments.
+[C3012](../claims/Yin_C_A3012_v1.md#coefficients-and-their-norms) forms a weighted series of the real coefficient norms after partial augmentation.
+[C3013](../claims/Yin_C_A3013_v1.md#partial-augmentations-on-the-coefficient-arrays) retains the first copy and any subset of the others at each site.
+[C3014](../claims/Yin_C_A3014_v1.md#placed-coefficient-tensors) places the sites in the plane and uses [Ope26k, Theorem A.1](../literature/pdf/Ope26k.pdf#page=6) in the normalization of that theorem.
 
 ### Approximate groups and the trace norm
 
