@@ -91,6 +91,11 @@ For torsion-free groups the passage to one matrix holds if complex strong Atiyah
 Thus individual determinant class throughout that class implies [A0001](Yin_T_A0001_v1.md#contract).
 Individual determinant class on the finitely presented torsion-free universal group implies [A0004](Yin_T_A0004_v2.md#contract).
 Neither implication decides the torsion-free questions when the corresponding integrality assertion holds.
+
+[C3021](../claims/Yin_C_A3021_v1.md#decision-reviewed-bounded-gates) obtains the two endpoint masses in the rank-failure construction using only bounded inverses.
+Adding a residual for each use of the contraction gives a norm comparison with the rounded system.
+[C3022](../claims/Yin_C_A3022_v1.md#decision-reviewed-return-bounds) separates one marked site per period by comparing three free shifts with the same permutation.
+The power read on that event has a bounded-inverse formula, with bounds allowed to depend on the period.
 The Task remains active.
 
 ## A Brown radius criterion for both levels
