@@ -302,6 +302,16 @@ On arbitrary finite sets of individual columns all normalized inverse moments of
 These moment bounds may depend on the input.
 Allowing torsion, a single evaluation still has infinite loss.
 
+For any prescribed \(M\ge2\), [C3046](../claims/Yin_C_A3046_v1.md#decision-reviewed-translate-sums) and [C3047](../claims/Yin_C_A3047_v1.md#decision-reviewed-cubic-paths) retain both reductions on simple cubic covers with
+\[
+        \sum_{i=1}^m\|Zs_i\xi_i\|^2
+               \ge c_g M^{-7}\sum_{i=1}^m\|\xi_i\|^2
+                      \qquad\left(\sum_i\xi_i=0,\quad m\le M\right)
+\]
+for every list of distinct translates in the evaluation group and for both orientations \(Z\).
+Two cyclic coset partitions give a forest and the sums at its vertices control the individual vectors.
+Chains of invertible blocks can reduce the fraction of singular values below a fixed threshold without changing this bound.
+
 [C2958](../claims/Yin_C_A2958_v1.md#decision-reviewed-all-elements) fixes a finitely presented torsion-free group before prescribing any decreasing nonnegative integrable function.
 At growing sizes there are boundedly invertible cubic biadjacencies \(Y\) with both uniform gaps and the integral finite-column tests.
 After rescaling, the positive and negative logarithms of singular values of \(YsY^{-1}\) both approach the prescribed list in \(L^1\), uniformly over all \(s\ne e\).
@@ -453,6 +463,11 @@ Use the compression of the lower envelope divided by \(R\).
 The error per position is at most the indicated integral plus \((2m)^{-1}\log(m^m/m!)\) and an arbitrarily small tolerance.
 The factorial term can be omitted for consecutive powers starting at zero at infinite table order.
 Only the real comparison holds for all orders.
+
+On the cubic families, [C3047](../claims/Yin_C_A3047_v1.md#decision-reviewed-cubic-paths) gives a bound per position depending only on the girth when no pair of table words is forced to agree.
+It works for all positive operator weights with invertible sum and all correlated paths through any prescribed finite list of spectral precisions.
+The size cost depends on the maximum number of translates.
+On the same inputs, forcing just one pair to agree by extra table tests can recover the full normalized loss in the limiting pair comparison.
 
 [C3009](../claims/Yin_C_A3009_v1.md#decision-reviewed-weight-dimension) gives the leading loss at small overlaps for weights of each size.
 [C3010](../claims/Yin_C_A3010_v1.md#decision-reviewed-integral-enlargement) puts any original \(k\)-square matrix \(B\) on a corner of trace fraction \(1/r\) of an integral \(rk\)-square matrix.
@@ -1676,6 +1691,44 @@ This includes subexponential growth of the inverse monoid on the orbits of the s
 A decrease of the sum of squared marginal probabilities gives one distribution for all the central entries, and a single translation then works for all rows.
 This can hold without the tuple condition even when a noncentral site has only linear growth.
 Both estimates retain the fixed action and support set in the uniformity assumptions.
+
+[C3048](../claims/Yin_C_A3048_v1.md#decision-reviewed-successor-swap) considers the exact identity \(X=e^d U V^*,\ UU^*=aX,\ VV^*=bX\) for an injective \(X\) with \(d>0\).
+The stabilizer of \(X\) acts on the two orbits of successors modulo changes of square root with integrable relative logarithm.
+There is an equivariant involution interchanging the successors, and a fixed point forces the polar loss \(\eta=d\).
+When \(c=b a^{-1}\) fixes \(X\), changing \(aX\) by \(c^{2n}\) costs at most \(2|n|\eta\) in the trace norm of the logarithm of the absolute relative operator.
+
+[C3049 v2](../claims/Yin_C_A3049_v2.md#decision-reviewed-even-powers) uses a finite matrix of these translates to recover the coefficient rows on distinct right cosets of the fixed subgroup of \(c\).
+An integrable left inverse forces \(\eta=d\) and bounds the relative loss.
+The [zero-index example](../audits/reviews/Yin_R_A3043_v1.md#the-zero-index) shows why the distance bound in v2 also retains the single generator cost \(d\).
+In the last action of C3026 with \(H_+\), allow arbitrary entries on the line and entries in a common torsion-free abelian subgroup at nonpositive heights in the coset orbit.
+Under the exact identity there is a uniform bound for the relative loss to \(J\) at fixed matrix sizes, position count, scale and lower bound on the coset heights.
+There is no bound required on the number of sites or on the action of \(J\) commuting with the shifts.
+
+[C3050](../claims/Yin_C_A3050_v1.md#decision-reviewed-repeated-value) treats the last three positions of C3026 with \(H_+\) using only the quadratic inequality.
+More generally, allow entries from one abelian subgroup on the line and from one torsion-free abelian subgroup at arbitrary coset heights, with at most one coset part repeated among the positions.
+The columns for that part can be projected out, even if they lose rank.
+One minor on the complementary space survives in a Laurent determinant at every character of the line subgroup.
+The normalized Gram has a stretched exponential bound on its logarithmic tail.
+The relative loss to \(J\) is uniformly bounded in terms of just \(k,w,m,d\), allowing both original logarithms to be \(-\infty\).
+
+[C3051](../claims/Yin_C_A3051_v1.md#decision-reviewed-successive-averages) uses a lower spectral estimate on the average of \(n\) successive translates of a positive contraction \(P\) under \(\rho\).
+If the mass below a fixed positive level is \(O(\exp(-c n^\epsilon))\), the tail integral for \(-\log P\) with weight \((\log(e+t))^{-\alpha-1/\epsilon}\) is controlled by one plus the tail integral for the positive part of the logarithm of \(|(\rho P)^{1/2}P^{-1/2}|\) with weight \((\log(e+t))^{-\alpha}\).
+Here \(P\) is injective and \(\alpha\ge0\).
+The exponent is sharp on unions of finite cycles for general positive contractions.
+
+[C3052](../claims/Yin_C_A3052_v1.md#decision-reviewed-common-cuts) gives a common sequence of truncations with vanishing trace for changes between equal singular laws.
+The relative logarithms must have finite absolute tail integral with weight \(1/\log(e+t)\), while any fixed inverse logarithmic power suffices for the starting logarithms.
+The resulting product rule gives \(\eta=d\) in the exact identity if this comparison holds between the two successors.
+Finite cycles show that the weight on the relative change is sharp for the general assertion on pairs.
+
+[C3053](../claims/Yin_C_A3053_v1.md#decision-reviewed-odd-period) proves \(\eta=d\) in the exact identity for arbitrary groups of lamps with a commuting action of \(J\), subject to two hypotheses.
+The element \(c=b a^{-1}\) fixes \(X\), and the restriction of \(aX\) to the subgroup of finite \(c\)-orbits has odd period under \(c\).
+The second condition holds whenever every finite site cycle of \(c\) is odd.
+Counting ordered sets of displacements gives exponential concentration for the average over the even powers.
+A single path of length \(O(n^2)\) supplies \(n\) disjoint images of the entire support for a separate bound on the normalized Gram.
+For each \(0<q<1\), the negative logarithms of \(X\) and its finite-orbit restriction under \(\Gamma\) have finite moments of order \(q\) together.
+In the action with \(H_+\), arbitrary line entries and arbitrary lamps at nonpositive coset heights give a uniform bound with weight \(1/(\log(e+t))^2\) after normalization.
+The bound uses only \(k,w,m,d\), without an assertion of ordinary logarithmic integrability.
 
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
