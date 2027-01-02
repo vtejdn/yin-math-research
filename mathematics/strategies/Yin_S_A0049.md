@@ -191,8 +191,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3031](../claims/Yin_C_A3031_v1.md#decision-reviewed-two-entries) uses a second occurrence of the same conjugate for exact correction.
    The torsion-free version still uses rank failure.
    For one occurrence a correction sharing the same multiplication would require control of the mixed terms even at the smallest scale of the interval in C3027.
-   Check which exact label operations of the list construction are lost when all marker spectra are diffuse.
-   In particular test the effect of replacing induced actions by their quotients on the data groups and the cost of allowing long words within each of the two lists.
+   [C3033](../claims/Yin_C_A3033_v1.md#decision-reviewed-total-length) controls whole subgroups of stable letters when the active addresses are disjoint.
+   [C3034](../claims/Yin_C_A3034_v1.md#decision-reviewed-single-generator) permits unbounded intervening words around powers of a single generator, with a bound on the number of powers.
+   [C3035](../claims/Yin_C_A3035_v1.md#decision-reviewed-all-scales) retains this test through all scales and allows the lamp action to factor through a quotient killing the original data.
+   Test whether arbitrary coefficients can remove the obstruction to approximating the comparison and the smooth diagonal input in measure.
+   For the quotient action, identify exactly which coefficient fields on the original groups must still be tested for integral determinant class.
    Further use of the coefficient criterion needs an upper bound using torsion-freeness, beyond positivity and separation into independent sites.
    Resume the restriction construction itself only with a way of keeping a net loss after the changes.
 2. **Test the remaining short supports.**

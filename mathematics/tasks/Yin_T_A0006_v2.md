@@ -1721,6 +1721,18 @@ For the groups in C2619, C2620 and C2622, [C2795](../claims/Yin_C_A2795_v1.md#un
 The multiple and the necessary starting scale can depend on the expression.
 With the actual infinite support inputs in the two individual examples, [C2796](../claims/Yin_C_A2796_v1.md#statement) gives divergence at every stage and a nonnegative logarithm at the locally indicable marked limit for the indicated choices.
 
+[C3033](../claims/Yin_C_A3033_v1.md#decision-reviewed-total-length) charges only the total length of a finite set needed together in the final kernel.
+The retraction at each free prefix allows an arbitrary product of stable letters to cost one for lists using disjoint sets of conjugates.
+[C3034](../claims/Yin_C_A3034_v1.md#decision-reviewed-single-generator) splits each unsigned entry into \(R\) factors so that every proper subcollection of the positions generates a free group.
+One generator suffices outside a locally indicable subgroup, and even an arbitrary power of that generator costs at most one.
+Any additional finitely generated torsion-free group with a prescribed number of generators may be included at length exactly \(R\) off the identity.
+
+[C3035](../claims/Yin_C_A3035_v1.md#decision-reviewed-all-scales) keeps this form of the length across all scales, with \(R=2^{j_0}\) at the initial scale.
+Every fixed rational expression on marks of length at most \(c_X R\) has integral rank and the two logarithmic bounds of C3033.
+The same groups have the divergent examples with one comparison or one smooth coefficient of infinite support.
+The acting group may retain the original data while its action on the lamps factors through the quotient killing those data.
+All these assertions about rational replacements concern restricted markings.
+
 For the direct trial columns of C1108, [C2798](../claims/Yin_C_A2798_v1.md#more-general-outputs) bounds the number of different binomial weights compatible with the specified short outputs.
 [C2799](../claims/Yin_C_A2799_v1.md#output-condition-and-cost) counts the necessary input positions.
 [C2801](../claims/Yin_C_A2801_v1.md#statement) instead attains
