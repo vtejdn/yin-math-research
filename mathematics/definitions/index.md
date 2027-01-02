@@ -243,6 +243,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3012](../claims/Yin_C_A3012_v1.md#coefficients-and-their-norms) forms a weighted series of the real coefficient norms after partial augmentation.
 [C3013](../claims/Yin_C_A3013_v1.md#partial-augmentations-on-the-coefficient-arrays) retains the first copy and any subset of the others at each site.
 [C3014](../claims/Yin_C_A3014_v1.md#placed-coefficient-tensors) places the sites in the plane and uses [Ope26k, Theorem A.1](../literature/pdf/Ope26k.pdf#page=6) in the normalization of that theorem.
+[C3015](../claims/Yin_C_A3015_v1.md#a-single-positive-integer) takes the identity coefficient at one site and divides by a numerical coefficient depending on the two lengths.
+[C3016](../claims/Yin_C_A3016_v1.md#a-single-fixed-matrix) takes the positive integers on the diagonal \(N=q-1\).
 
 ### Approximate groups and the trace norm
 
