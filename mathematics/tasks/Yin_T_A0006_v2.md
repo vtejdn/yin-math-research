@@ -1704,6 +1704,23 @@ In the last action of C3026 with \(H_+\), allow arbitrary entries on the line an
 Under the exact identity there is a uniform bound for the relative loss to \(J\) at fixed matrix sizes, position count, scale and lower bound on the coset heights.
 There is no bound required on the number of sites or on the action of \(J\) commuting with the shifts.
 
+[C3050](../claims/Yin_C_A3050_v1.md#decision-reviewed-repeated-value) treats the last three positions of C3026 with \(H_+\) using only the quadratic inequality.
+More generally, allow entries from one abelian subgroup on the line and from one torsion-free abelian subgroup at arbitrary coset heights, with at most one coset part repeated among the positions.
+The columns for that part can be projected out, even if they lose rank.
+One minor on the complementary space survives in a Laurent determinant at every character of the line subgroup.
+The normalized Gram has a stretched exponential bound on its logarithmic tail.
+The relative loss to \(J\) is uniformly bounded in terms of just \(k,w,m,d\), allowing both original logarithms to be \(-\infty\).
+
+[C3051](../claims/Yin_C_A3051_v1.md#decision-reviewed-successive-averages) uses a lower spectral estimate on the average of \(n\) successive translates of a positive contraction \(P\) under \(\rho\).
+If the mass below a fixed positive level is \(O(\exp(-c n^\epsilon))\), the tail integral for \(-\log P\) with weight \((\log(e+t))^{-\alpha-1/\epsilon}\) is controlled by one plus the tail integral for the positive part of the logarithm of \(|(\rho P)^{1/2}P^{-1/2}|\) with weight \((\log(e+t))^{-\alpha}\).
+Here \(P\) is injective and \(\alpha\ge0\).
+The exponent is sharp on unions of finite cycles for general positive contractions.
+
+[C3052](../claims/Yin_C_A3052_v1.md#decision-reviewed-common-cuts) gives a common sequence of truncations with vanishing trace for changes between equal singular laws.
+The relative logarithms must have finite absolute tail integral with weight \(1/\log(e+t)\), while any fixed inverse logarithmic power suffices for the starting logarithms.
+The resulting product rule gives \(\eta=d\) in the exact identity if this comparison holds between the two successors.
+Finite cycles show that the weight on the relative change is sharp for the general assertion on pairs.
+
 [C2996](../claims/Yin_C_A2996_v1.md#decision-reviewed-across-parts) compares the lower cuts before and after removing all cross terms between parts of any partition of the positions.
 It requires a distribution on short inverse words spreading the ratios across the partition, with a separate orbit estimate for all ratios.
 [C2997](../claims/Yin_C_A2997_v1.md#decision-reviewed-site-growth) uses this comparison to allow varying actions without assuming that every element is an inverse word.
