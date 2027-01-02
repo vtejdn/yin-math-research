@@ -130,8 +130,11 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C3002](../claims/Yin_C_A3002_v1.md#decision-reviewed-cyclic-shear) forces a positive error for ordinary single-position volumes with finitely many powers of one shift on an integral six-dimensional shear.
    [C3003](../claims/Yin_C_A3003_v1.md#decision-reviewed-positive-scalar) obtains a positive scalar on an interval independent of the cycle length.
    [C3004](../claims/Yin_C_A3004_v1.md#decision-reviewed-amplified-error) adds the optimal errors exactly and gives logarithmic error in the coefficient sum on one fixed shift with a growing number of powers.
-   Test whether lower bounds on pairwise joins give an upper estimate independent of the number of powers at infinite table order.
-   Compare all product weights first, then correlated paths when the small spectral subspaces of the translates form a direct sum.
+   [C3005](../claims/Yin_C_A3005_v1.md#decision-reviewed-worst-pair) bounds the simultaneous error by the worst pair deficit from the spectral bound.
+   [C3006 v2](../claims/Yin_C_A3006_v2.md#decision-reviewed-mixed-precisions) permits mixed precisions at the letters and gives a fixed bound on the cubic templates for distinct residues with relative elements in the evaluation group.
+   Set aside a lower bound from this product comparison alone.
+   For correlated paths, group the other positions as positive operator weights.
+   Test whether compression to vectors with coordinate sum zero controls the extra loss at all such weights, then check whether the original determinant questions persist under a lower bound on that compression.
    For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.

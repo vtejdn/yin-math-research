@@ -325,6 +325,15 @@ For a list of \(m^d\) powers the best error is exactly \(\alpha d\) for the stat
 The order of growth remains logarithmic in the coefficient sum after regularization and the specified constant-path subtractions.
 The number of powers grows and the original inputs satisfy \(\mathcal P_G(Y_d)\ge d\log 2\).
 
+[C3005](../claims/Yin_C_A3005_v1.md#decision-reviewed-worst-pair) bounds the simultaneous error at every weight by the largest deficit of an equal pair from half the log of the common upper spectral bound.
+[C3006 v2](../claims/Yin_C_A3006_v2.md#decision-reviewed-mixed-precisions) uses a single dyadic assignment and identity columns with exact transport for all the powers at once.
+The exponents must be distinct modulo the order seen by the finite table, or just distinct at infinite order.
+The same comparison holds for products of such weights and for different regularization precisions at different letters through any prescribed finite precision.
+For the cubic templates the bound is \(\tfrac12\log20\) plus an arbitrarily small error when all relative powers belong to the group of evaluation.
+[R2999](../audits/reviews/Yin_R_A2999_v1.md#the-group-in-the-cubic-application) excludes extending this last assertion of v1 to arbitrary new shifts in an overgroup.
+Only the specified differences of binary lattice indices are made small.
+The bounds are available on a template with infinite loss when torsion is allowed.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

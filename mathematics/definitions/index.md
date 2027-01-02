@@ -234,6 +234,8 @@ The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-
 [C3002](../claims/Yin_C_A3002_v1.md#the-comparison-at-one-position) uses a signed sum of one-position volumes with the same power list and coefficients of total sum zero.
 [C3003](../claims/Yin_C_A3003_v1.md#a-scalar-word-independent-of-the-period) tests the difference between expectations over two finite sets of weights.
 [C3004](../claims/Yin_C_A3004_v1.md#additivity-on-product-tests) takes the best uniform error over ordinary tuples of unrestricted common dimension.
+[C3005](../claims/Yin_C_A3005_v1.md#a-reference-value-and-a-simultaneous-model) uses the worst pair and the volume at opposite spectral quantiles.
+[C3006 v2](../claims/Yin_C_A3006_v2.md#data-on-one-finite-table) uses different functions of the same original Gram matrix on a list of powers.
 
 ### Approximate groups and the trace norm
 
