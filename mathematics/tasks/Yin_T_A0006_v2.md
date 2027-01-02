@@ -1852,6 +1852,10 @@ For any prescribed \(p(t)\to0\) one choice of \(D\) gives injective \(X-D I_2\) 
 Scalar differences from this \(D\) over the division closure have finite logarithms.
 The coefficient \(D\) still has infinite support.
 
+[C3063](../claims/Yin_C_A3063_v1.md#decision-reviewed-constant-arc) gives a positive coefficient \(f\) on two circles with the same commuting tests and linear bounds for the exponents in the dyadic denominators of both \(f\) and its reciprocal.
+The product of \(f\) with its reflection in the first angle minus one lies between fixed positive multiples of a prescribed smooth even function \(b\) from zero to one, constant and positive on a fixed arc about zero.
+The choice has the form of an analytic function plus \(b\) times another analytic function.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.
