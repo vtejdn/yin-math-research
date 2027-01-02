@@ -82,8 +82,10 @@ This root route isolates the self-similar algebraic and spectral mechanisms by w
    [C2989](../claims/Yin_C_A2989_v1.md#decision-reviewed-row-loss) transfers the logarithmic loss to the selected square independently of the number of sites and resolves two positions in the torsion-free case.
    [C2990](../claims/Yin_C_A2990_v1.md#decision-reviewed-rectangular-bound) allows a bounded rank denominator with extra rows and removes the number of sites from the comparison with locally indicable lamps.
    [C2991](../claims/Yin_C_A2991_v1.md#decision-reviewed-two-selections) encodes the whole torsion-free determinant problem in one selection while a second selection on the same input has logarithm zero.
-   Seek a useful simultaneous bound for all the rows in a stack by testing how repeated copies suppress the intersection of their kernels.
-   Keep the individual and uniform questions separate when changing the group.
+   [C2992](../claims/Yin_C_A2992_v1.md#decision-reviewed-independent-rows) computes the exact rate at which independent copies sharing a matrix index suppress a common kernel and its small spectral neighborhoods.
+   [C2993](../claims/Yin_C_A2993_v1.md#decision-reviewed-independent-words) uses the finite estimate for translates at linear cost and gives a uniform determinant comparison for three positions on one site with torsion-free lamps.
+   Test whether one can allow the additional action to mix the centers across sites with different stabilizers in C2985.
+   Distinguish a bound for one input from a bound independent of the action or the number of sites.
 2. **All-prime denominator exclusion for $T^2\sim 1-\frac{1}{8}(1-T)^2$ and one-sided pairs (`C2173`, `C2301`, `C2624`).**
    At \(c=1/8\), [C2301](../claims/Yin_C_A2301_v1.md#decision-reviewed-moment-denominators) forces every odd prime below 3500 to divide the product of the size and the rational denominator.
    Seek infinitely many prime obstructions in [C2624 (12)](../claims/Yin_C_A2624_v1.md#decision-reviewed-formal-congruences) by testing whether the two polynomial solutions in [C2894](../claims/Yin_C_A2894_v1.md#decision-reviewed-cyclic-moments) can satisfy the full midpoint identity at once.

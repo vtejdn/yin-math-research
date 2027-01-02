@@ -284,6 +284,8 @@ The [rows in C2988](../claims/Yin_C_A2988_v1.md#short-words-fixing-a-prescribed-
 [C2989](../claims/Yin_C_A2989_v1.md#a-single-matrix-of-differences) uses the orbit size of the coefficient tuple and the summed logarithmic loss.
 [C2990](../claims/Yin_C_A2990_v1.md#a-rectangular-test) uses a common denominator for the regular ranks of integral matrices over the subgroup of displacements.
 [C2991](../claims/Yin_C_A2991_v1.md#two-arrays-in-one-action) compares two choices of the rows for one action.
+[C2992](../claims/Yin_C_A2992_v1.md#repeated-copies) uses one normalized matrix trace for the tensor copies of the entries.
+[C2993](../claims/Yin_C_A2993_v1.md#a-logarithmic-moment-estimate) restores the summed trace for the logarithmic moments of the original matrices.
 
 ### Twists and the two reductions
 

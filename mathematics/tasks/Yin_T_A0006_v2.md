@@ -1482,6 +1482,14 @@ A bounded denominator on ranks allows a rectangular test with extra rows.
 For the same scalar input with a bounded condition number one valid selection has logarithm zero, whereas another can carry the logarithm of any prescribed injective integer input.
 Testing all such first arrays is equivalent to the original torsion-free question at each of the two levels.
 For uniform bounds one fixed finitely presented universal group suffices in the construction.
+
+[C2992](../claims/Yin_C_A2992_v1.md#decision-reviewed-independent-rows) computes the exponential rate of the small spectral mass of the mean of independent tensor copies sharing a matrix index.
+At thresholds tending to zero the rate is the largest kernel trace of a scalar compression of one copy.
+[C2993](../claims/Yin_C_A2993_v1.md#decision-reviewed-independent-words) applies the finite estimate when \(n\) independent copies are available at inverse word length at most \(\alpha n+b\).
+For three positions with pairwise ratios of infinite order the scalar mass at zero is at most \(1/3\), with a uniform estimate on nearby cuts.
+This gives a bound for moments of order \(0<q<\log 3/(\alpha\log 2)\) of the negative logarithm after normalization.
+In particular \(q=1\) works for three positions on one site with torsion-free lamps, all site orbits infinite and an arbitrary commuting action of \(J\).
+Under the quadratic inequality, for square integral inputs and sofic \(J\) this gives a lower bound at fixed \(d,k\).
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
