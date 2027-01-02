@@ -296,6 +296,19 @@ At finite order greater than one, [C2974](../claims/Yin_C_A2974_v1.md#decision-r
 Two weights approaching opposite endpoints and powers of a single integral scalar with nonnegative logarithm suffice for the lower bound.
 This leaves the determinant questions open even when the error is bounded uniformly in size and spectral precision.
 
+For several translates, [C2998](../claims/Yin_C_A2998_v1.md#decision-reviewed-tensor-order) recovers the joint moments after normalizing by the arithmetic mean, up to simultaneous reversal.
+For real parts through degree \(D\ge4\), one tensor order \(N\ge D-2\) suffices when using all distributions on the paths.
+The number of rational tests for prescribed accuracy can be bounded independently of that order.
+[C2999](../claims/Yin_C_A2999_v1.md#decision-reviewed-two-position) writes a mixed comparison with two tensor positions as a weighted sum of squared differences of all word moments.
+Three integral triples have identical spectra for every scalar linear combination, but a fixed distribution with probabilities \(1/27\) on the diagonal and \(4/27\) elsewhere separates their comparisons.
+
+[C3000](../claims/Yin_C_A3000_v1.md#decision-reviewed-three-translates) gives a ten-dimensional integral shear with integral inverse and zero logarithm on one finitely presented torsion-free group.
+Use the three conjugations of its Gram matrix by the powers \(0,2,3\) of one infinite-order element.
+Each pair admits the binary approximation at every fixed regularization.
+For all sufficiently large tensor orders, a bounded number of strictly positive rational distributions force a fixed positive error for every common triple of ordinary positive definite matrices, even with no lattice conditions.
+This persists under the stated constant-path subtractions and high-precision regularization.
+It obstructs vanishing simultaneous error and gives no divergence of the original logarithm.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**

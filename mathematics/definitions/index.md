@@ -227,6 +227,9 @@ The [two differences in C2966](../claims/Yin_C_A2966_v1.md#the-two-differences) 
 The [binary tensor mixtures in C2972](../claims/Yin_C_A2972_v1.md#all-binary-tensor-mixtures) use arbitrary probability distributions and subtract the first volume after normalization per factor.
 [C2973](../claims/Yin_C_A2973_v1.md#conditional-weights) compares all such distributions at once.
 The [weighted error in C2974](../claims/Yin_C_A2974_v1.md#error-for-all-weights-at-once) uses one assignment for every weight before passing to the limit.
+[C2998](../claims/Yin_C_A2998_v1.md#centering-by-the-arithmetic-mean) subtracts the volume of the mean and uses word moments after congruence by its inverse square root.
+[C2999](../claims/Yin_C_A2999_v1.md#a-distance-from-three-volumes) pairs one normalized tuple with the conjugate of another.
+[C3000](../claims/Yin_C_A3000_v1.md#simultaneous-tests) uses one common ordinary triple for all tests at the given order.
 
 ### Approximate groups and the trace norm
 

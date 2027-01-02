@@ -123,7 +123,12 @@ The first three mechanisms are summarized in [L178](../ledger/Yin_L_A0178_v1.md#
    [C2973](../claims/Yin_C_A2973_v1.md#decision-reviewed-all-weights) shows that arbitrary tensor correlations add nothing to the worst single weight.
    [C2974](../claims/Yin_C_A2974_v1.md#decision-reviewed-moving-weights) gives logarithmic worst error in the coefficient budget at any other order greater than one.
    Set aside a bound from the full curve of weights for two summands.
-   To resume, test several translates with a common assignment and selection, or obtain a bound using the equations before separating the two log indices.
+   [C2998](../claims/Yin_C_A2998_v1.md#decision-reviewed-tensor-order) recovers the joint moments after normalization by the mean, up to simultaneous reversal, from scalar correlated tensor tests.
+   [C2999](../claims/Yin_C_A2999_v1.md#decision-reviewed-two-position) detects the difference of two moment lists by a fixed two-position distribution and separates three-letter mixtures from their one-position data.
+   [C3000](../claims/Yin_C_A3000_v1.md#decision-reviewed-three-translates) obstructs vanishing simultaneous error at three translates of one integral shear even with all pairwise table orders infinite.
+   Test whether a longer finite list already obstructs simultaneous approximation of the single-position function.
+   Keep the same acting element and the integral inverse if possible.
+   For a determinant bound seek an estimate on the equations before separating the two log indices.
    Keep the paired output test for one map separate from joint approximation of its translates.
    Set aside bounds by absolute input height or by selecting only individual translates.
    [C2891](../claims/Yin_C_A2891_v1.md#decision-reviewed-carry-limits) controls all prefixes at once by the difference between the two orders of summing earlier carry contributions in [C2872](../claims/Yin_C_A2872_v1.md#decision-reviewed-carry-information).
