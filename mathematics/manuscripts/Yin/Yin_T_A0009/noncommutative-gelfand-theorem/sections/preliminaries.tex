@@ -1,6 +1,9 @@
 % Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2, Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clauses 1 and 3).
 \section{Preliminaries}\label{sec:preliminaries}
 
+Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=tx_1+(1-t)x_2$ with $x_1,x_2\in K$ and $t\in(0,1)$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
+A map $f$ from $K$ into a convex subset of a real or complex vector space is \emph{affine} if $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$.
+
 \subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
 
 Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
@@ -10,6 +13,7 @@ For $a,b\in\cA_{\mathrm{sa}}$, we write $a\le b$ when $b-a\in\cA_+$.
 \begin{definition}\label{def:cstar-probes}
 Let $\cA$ be a unital $C^*$-algebra.
 The \emph{state space} of $\cA$ is the set $S_1(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
+The elements of $S_1(\cA)$ are called \emph{states}, and the extreme points of $S_1(\cA)$ are called \emph{pure states} \cite[Definition~1.97]{AS01}.
 We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
 \[
  \Phi^{(2)}(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
@@ -42,9 +46,6 @@ For every $\Phi\in S_2(\cA)$ and every $a\in\cA$, one has $\Phi(a^*a)\ge\Phi(a)^
 
 Throughout, we write $\Tr_2$ for the unnormalized trace on $M_2(\C)$ and set $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
 We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonormal basis of $\C^2$, and equip $M_2(\C)$ with the operator norm $\|\cdot\|$ induced by the Euclidean norm $\|\cdot\|_2$ on $\C^2$.
-
-Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=tx_1+(1-t)x_2$ with $x_1,x_2\in K$ and $t\in(0,1)$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
-A map $f$ from $K$ into a convex subset of a real or complex vector space is \emph{affine} if $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$.
 
 A \emph{compact convex space} is a non-empty compact convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, equipped with the subspace topology inherited from $E$.
 We write $\Aff(K)$ and $\Aff_{\R}(K)$ for the spaces of continuous affine functions $K\rightarrow\C$ and $K\rightarrow\R$, respectively, and equip $\Aff(K)$ with the constant unit function $1(x):=1$ ($x\in K$), pointwise complex conjugation $\overline{f}(x):=\overline{f(x)}$ ($x\in K$), and the uniform norm $\|f\|_\infty:=\sup_{x\in K}|f(x)|$.
@@ -124,19 +125,25 @@ For every $\rho\in B^3$,
 Uniqueness in \eqref{eq:matrix-pullback} yields $(\Theta^U)^\#(f)=U^*\Theta^\#(f)U$.
 \end{proof}
 
-For a compact convex space $K\subseteq E$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$.
+For a compact convex space $K$, we equip $\Aff(B^3,K)$ with the pointwise topology inherited from the product topology on $K^{B^3}$.
 We also record the Pauli matrices
 \[
  \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
  \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
  \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
 \]
-the center state $\rho_0:=\frac{1}{2}I_2\in B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
+the center $\rho_0:=\frac{1}{2}I_2$ of $B^3$, and the six pure states $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ ($k\in\{1,2,3\}$).
 Note that $\rho_3^+=e_1 e_1^*$ and $\rho_3^-=e_2 e_2^*$.
 
 \begin{lemma}\label{lem:bloch-compactness-and-combinations}
-Let $K\subseteq E$ be a compact convex space.
+Let $K$ be a compact convex space in a real locally convex Hausdorff topological vector space $E$.
 \begin{enumerate}
+\item Every affine map $\Theta\colon B^3\rightarrow K$ satisfies
+\begin{equation}\label{eq:bloch-affine-expansion}
+ \Theta(\rho)
+ =\Theta(\rho_0)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\bigl(\Theta(\rho_k^+)-\Theta(\rho_k^-)\bigr)
+ \qquad(\rho\in B^3).
+\end{equation}
 \item Every affine map $\Theta\colon B^3\rightarrow K$ is automatically continuous.
 \item The space $\Aff(B^3,K)$ is compact Hausdorff in the pointwise topology.
 \item For every $\Theta\in\Aff(B^3,K)$ and every $f\in\Aff(K)$,
@@ -155,7 +162,7 @@ Then the formula
  \qquad(\rho\in B^3)
 \end{equation}
 defines a map $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
-\item Under the hypotheses of \textup{(v)}, one has
+\item Under the hypotheses of \textup{(vi)}, one has
 \begin{equation}\label{eq:m2-convex-pullback}
  \mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)^\#(f)
  =\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j
@@ -181,12 +188,15 @@ For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt
 Applying the preceding identity to $\tilde{\rho}$ and using $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\rho_0)+\frac{1}{2}\Theta(\rho)$ yields
 \[
  \Theta(\rho)=\Theta(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k
- \qquad(\rho\in B^3).
+ \qquad(\rho\in B^3),
 \]
+which is \eqref{eq:bloch-affine-expansion}.
+
+(ii) By part~\textup{(i)}, every affine map $\Theta\colon B^3\rightarrow K$ is given by \eqref{eq:bloch-affine-expansion}.
 Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
 
-(ii) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
-By part~\textup{(i)},
+(iii) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
+By part~\textup{(ii)},
 \[
  \Aff(B^3,K)
  =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
@@ -194,8 +204,9 @@ By part~\textup{(i)},
 Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
 Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
 
-(iii) Let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
-Applying the affine expansion from the proof of part~\textup{(i)} to the scalar affine function $f\circ\Theta\colon B^3\rightarrow\C$ gives
+(iv) Let $\Theta\in\Aff(B^3,K)$ and $f\in\Aff(K)$, and let $M$ denote the right-hand side of \eqref{eq:pauli-pullback}.
+Because $f$ is continuous and affine on the compact convex space $K$, its image $f(K)$ is a compact convex space in $\C$ and $f\circ\Theta\colon B^3\rightarrow f(K)$ is affine.
+Applying \eqref{eq:bloch-affine-expansion} from part~\textup{(i)} to $f\circ\Theta$ gives
 \[
  f\bigl(\Theta(\rho)\bigr)
  =f\bigl(\Theta(\rho_0)\bigr)+\frac{1}{2}\sum_{k=1}^3\Tr_2(\rho\sigma_k)\Bigl(f\bigl(\Theta(\rho_k^+)\bigr)-f\bigl(\Theta(\rho_k^-)\bigr)\Bigr)
@@ -204,10 +215,10 @@ Applying the affine expansion from the proof of part~\textup{(i)} to the scalar 
 for every $\rho\in B^3$.
 Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta^\#(f)=M$, proving \eqref{eq:pauli-pullback}.
 
-(iv) Formula \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$ ($k\in\{1,2,3\}$).
+(v) Formula \eqref{eq:pauli-pullback} expresses $\Theta^\#(f)$ as a fixed finite linear combination of the seven point evaluations $f(\Theta(\rho_0))$ and $f(\Theta(\rho_k^\pm))$ ($k\in\{1,2,3\}$).
 Since $f$ is continuous on $K$ and each evaluation $\Theta\mapsto\Theta(\rho)$ is continuous for the pointwise topology, the map $\Theta\mapsto\Theta^\#(f)$ is continuous on $\Aff(B^3,K)$.
 
-(v) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
+(vi) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
 \[
  \sum_{j=1}^r t_j(\rho)
  =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*W_j\Biggr)
@@ -225,9 +236,9 @@ If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, affinity of $\Theta_j$ gives
   +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
 \]
 If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
-Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by part~\textup{(i)}, so $\Theta\in\Aff(B^3,K)$.
+Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by part~\textup{(ii)}, so $\Theta\in\Aff(B^3,K)$.
 
-(vi) Let $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
+(vii) Let $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$.
 For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and \eqref{eq:matrix-pullback} yields
 \[
  f\bigl(\Theta(\rho)\bigr)
@@ -236,7 +247,7 @@ For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j
 \]
 Uniqueness in \eqref{eq:matrix-pullback} gives \eqref{eq:m2-convex-pullback}.
 
-(vii) For fixed $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
+(viii) For fixed $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
 Hence each coordinate evaluation $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is continuous on $\Aff(B^3,K)^r$, so $(\Theta_1,\dots,\Theta_r)\mapsto\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)$ is continuous for the pointwise topology.
 \end{proof}
 

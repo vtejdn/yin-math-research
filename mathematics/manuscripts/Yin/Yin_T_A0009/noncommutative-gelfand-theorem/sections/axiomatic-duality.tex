@@ -36,13 +36,13 @@ Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref
 \end{lemma}
 
 \begin{proof}
-(i) Since $K$ is non-empty and $\cG$ contains $\{\Theta_x\mid x\in K\}$ and is closed in the compact Hausdorff space $\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(ii)}), $\cG$ is compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+(i) Since $K$ is non-empty and $\cG$ contains $\{\Theta_x\mid x\in K\}$ and is closed in the compact Hausdorff space $\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iii)}), $\cG$ is compact Hausdorff \cite[Theorem~26.2]{Mun00}.
 For every $\Theta\in\cG$ and $U\in U(2)$, taking $r=1$ and $W_1=U$ in \eqref{eq:m2-convex-combination} gives $t_1(\rho)=\Tr_2(U\rho U^*)=1$ and $\mathcal{C}_{(U)}(\Theta)(\rho)=\Theta(U\rho U^*)=\Theta^U(\rho)$ ($\rho\in B^3$), so $\Theta^U\in\cG$ by \ref{ax:a1}.
 Thus $\cG$ is unitarily invariant.
 
 (ii) Fix $f\in\Aff(K)$ and $x\in K$.
 The evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$ from $\cG$ into the Hausdorff space $K$ is continuous, so the fiber $\cG_x:=\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ is closed in $\cG$ and contains $\Theta_x$, hence is non-empty and compact \cite[Theorem~26.2]{Mun00}.
-By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}, the real-valued function $\Theta\mapsto\|\Theta^\#(f)e_1\|_2^2$ is continuous on $\cG_x$ and therefore attains its maximum on $\cG_x$ \cite[Theorem~27.4]{Mun00}.
+By Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(v)}, the real-valued function $\Theta\mapsto\|\Theta^\#(f)e_1\|_2^2$ is continuous on $\cG_x$ and therefore attains its maximum on $\cG_x$ \cite[Theorem~27.4]{Mun00}.
 By Remark~\ref{rem:unitary-invariance-envelope}, this maximum equals $\cQ_{\cG}(f)(x)$.
 
 (iii) Fix $f\in\Aff(K)$.
@@ -83,7 +83,7 @@ We verify \ref{ax:a1}, \ref{ax:a2}, and \ref{ax:a3} in turn.
 To see that $\cG(\cA)$ is pointwise closed in $\Aff(B^3,S_1(\cA))$, let $(\Theta_{\Phi_\alpha})$ be a net in $\cG(\cA)$ ($\Phi_\alpha\in S_2(\cA)$) converging pointwise to $\Theta\in\Aff(B^3,S_1(\cA))$.
 Define $\Phi\colon\cA\rightarrow M_2(\C)$ by $\Phi(a):=\Theta^\#(\Gamma(a))$.
 By Lemma~\ref{lem:kadison-surjectivity} and Lemma~\ref{lem:bloch-pullback}\textup{(i)}, $\Phi$ is complex-linear with $\Phi(1)=I_2$.
-By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}, we have $\Phi_\alpha(a)=\Theta_{\Phi_\alpha}^\#(\Gamma(a))\rightarrow\Theta^\#(\Gamma(a))=\Phi(a)$ in $M_2(\C)$ for every $a\in\cA$.
+By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(v)}, we have $\Phi_\alpha(a)=\Theta_{\Phi_\alpha}^\#(\Gamma(a))\rightarrow\Theta^\#(\Gamma(a))=\Phi(a)$ in $M_2(\C)$ for every $a\in\cA$.
 For every $A\in M_2(\cA)_+$, we have $\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$ for all $\alpha$, and since $M_4(\C)_+$ is closed in $M_4(\C)$ \cite[Proposition~VIII.3.7]{Con90}, it follows that $\Phi^{(2)}(A)=\lim_\alpha\Phi_\alpha^{(2)}(A)\in M_4(\C)_+$.
 Hence $\Phi\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$, \eqref{eq:matrix-pullback} gives
 \[
@@ -327,7 +327,7 @@ This proves \eqref{eq:converse-positive-cone}.
 
 (ii) By \eqref{eq:converse-positive-cone}, we have $\mathrm{ev}(x)\in S_1(\cA_K)$ for every $x\in K$.
 The map $\mathrm{ev}\colon K\rightarrow S_1(\cA_K)$ is affine and continuous (since $x\mapsto\mathrm{ev}(x)(f)=f(x)$ is continuous on $K$ for each $f\in\cA_K$).
-By Hahn--Banach separation in the real locally convex Hausdorff space $E$ \cite[Theorem~IV.3.9]{Con90}, $\Aff_{\R}(K)$ separates points of $K$, so $\mathrm{ev}$ is injective.
+By Hahn--Banach separation in the ambient real locally convex Hausdorff topological vector space containing $K$ \cite[Theorem~IV.3.9]{Con90}, $\Aff_{\R}(K)$ separates points of $K$, so $\mathrm{ev}$ is injective.
 Since $K$ is compact and $S_1(\cA_K)$ is Hausdorff, $\mathrm{ev}$ is an affine homeomorphism onto the compact convex subset $\mathrm{ev}(K)\subseteq S_1(\cA_K)$ \cite[Theorems~26.5 and~26.6]{Mun00}.
 Suppose for contradiction that there exists $\varphi_0\in S_1(\cA_K)\setminus\mathrm{ev}(K)$.
 Since every state on $\cA_K$ is determined by its restriction to $(\cA_K)_{\mathrm{sa}}=\Aff_{\R}(K)$, restricting states to $(\cA_K)_{\mathrm{sa}}$ embeds $S_1(\cA_K)$ continuously and injectively into the real weak$^*$ dual $((\cA_K)_{\mathrm{sa}}^*,\mathrm{wk}^*)$.
