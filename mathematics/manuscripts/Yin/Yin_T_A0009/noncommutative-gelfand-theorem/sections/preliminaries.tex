@@ -136,7 +136,7 @@ Since $\Theta$ is affine, we also have $\Theta(\tilde{\rho})=\frac{1}{2}\Theta(\
 which is \eqref{eq:bloch-affine-expansion}.
 
 (ii) By part~\textup{(i)}, every affine map $\Theta\colon B^3\rightarrow K$ is given by \eqref{eq:bloch-affine-expansion}.
-Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and the vector-space operations on $E$ are continuous, $\Theta$ is continuous.
+Since each $\rho\mapsto\Tr_2(\rho\sigma_k)$ is continuous on $B^3$ and addition and scalar multiplication on $E$ are continuous, $\Theta$ is continuous.
 
 (iii) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, the product space $K^{B^3}$ is compact Hausdorff.
 By part~\textup{(ii)},
@@ -144,7 +144,8 @@ By part~\textup{(ii)},
  \Aff(B^3,K)
  =\bigcap_{\rho_1,\rho_2\in B^3,\ t\in[0,1]}\bigl\{\Theta\in K^{B^3}\;\big|\;\Theta(t\rho_1+(1-t)\rho_2)=t\Theta(\rho_1)+(1-t)\Theta(\rho_2)\bigr\}.
 \]
-Because $E$ is Hausdorff and the coordinate evaluations and vector-space operations are continuous, each set in this intersection is closed in $K^{B^3}$.
+Since addition and scalar multiplication on $E$ and the coordinate evaluations on $K^{B^3}$ are continuous, the maps $\Theta\mapsto\Theta(t\rho_1+(1-t)\rho_2)$ and $\Theta\mapsto t\Theta(\rho_1)+(1-t)\Theta(\rho_2)$ from $K^{B^3}$ to $E$ are continuous for each fixed $\rho_1,\rho_2\in B^3$ and $t\in[0,1]$.
+Because $E$ is Hausdorff, each set in this intersection is closed in $K^{B^3}$.
 Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theorem~26.2]{Mun00}.
 
 (iv) For every $\rho\in B^3$ and $j\in\{1,\dots,r\}$, we have $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$, so $t_j(\rho)\ge 0$ and
