@@ -53,3 +53,8 @@ I searched the title and authors, correction notices, estimates for the depth of
 This located the comparison with MS02 and the earlier statement in Gai18.
 I found no correction resolving these particular lower estimates in that search.
 This is a scoped inspection, without a finding on the unrelated results or a claim about all other editions.
+
+[The regular sequence in C3064](../../../claims/Yin_C_A3064_v1.md#a-regular-sequence-with-long-constant-intervals-of-ratios) disproves the two lower bounds under the printed hypotheses.
+[The finite polynomials there](../../../claims/Yin_C_A3064_v1.md#explicit-polynomials-for-the-normality-step) also disprove the uniform evaluation estimate directly.
+[R3059](../../reviews/Yin_R_A3059_v1.md#finding) independently checked these conclusions in the two editions.
+The Taylor upper bound of Theorem 3.3 is unaffected.

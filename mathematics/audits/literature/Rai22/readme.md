@@ -12,6 +12,6 @@ This construction is useful when the scale of a cutoff must be chosen without as
 
 On 2 January 2027 UTC I inspected the title, introductory description and selected passages in Sections 2–3 of the 71-page [arXiv v2](https://arxiv.org/abs/2107.01061v2) dated 30 December 2021.
 PDF and printed page numbers agree there.
-[My source check](Yin_U001.md#rai22-u001) covers definitions, the proof of Lemma 3.3 and the statement of Theorem 3.6.
+[My source check](Yin_U001.md#rai22-u001) covers definitions, the proof of Lemma 3.3, the statement of Theorem 3.6 and the maximum norm construction in Proposition 3.11.
 The [journal record](https://www.sciencedirect.com/science/article/pii/S0723086921000736) is used for publication metadata.
 I have not compared the mathematical text of the journal edition.

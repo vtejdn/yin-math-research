@@ -1856,6 +1856,11 @@ The coefficient \(D\) still has infinite support.
 The product of \(f\) with its reflection in the first angle minus one lies between fixed positive multiples of a prescribed smooth even function \(b\) from zero to one, constant and positive on a fixed arc about zero.
 The choice has the form of an analytic function plus \(b\) times another analytic function.
 
+[C3064](../claims/Yin_C_A3064_v1.md#decision-reviewed-levels) determines up to absolute factors the minimum distance from a flat point to a specified level under log-convex derivative bounds with summable reciprocal ratios.
+A single smooth function gives the upper distance estimate at every level.
+The lower distance estimate uses a normalized derivative attained before that level and the cost of the preceding levels.
+The same investigation gives a regular sequence contradicting the lower estimates for the interval supremum in Gai18, Theorem 3, and Gai23, Theorems 3.2 and 3.3.
+
 [C3037](../claims/Yin_C_A3037_v1.md#decision-reviewed-coefficient-descent) gives injectivity of multiplication over the regular closure of a normal subgroup at finite rank denominator when the quotient is locally indicable, including for rational coefficients.
 It identifies the field required in the determinant test after adjoining a free generator.
 For the quotient actions of C3034 and C3035, [C3038](../claims/Yin_C_A3038_v1.md#decision-reviewed-quotient-groups) compares the whole group to the free product of the original data groups and two free generators.

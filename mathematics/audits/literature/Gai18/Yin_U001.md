@@ -35,3 +35,7 @@ This assertion would indeed give the lower estimate for \(J_M(2\delta)\) when \(
 It requires a constant independent of \(\delta\) for the general sequence.
 I do not accept this step as input.
 I have not checked the full proof of Lemma 2 under its own hypotheses.
+
+[The counterexample in C3064](../../../claims/Yin_C_A3064_v1.md#a-regular-sequence-with-long-constant-intervals-of-ratios) disproves both the proposed lower bound of Theorem 3 and the assertion used to derive it on p. 978.
+The author of [R3059](../../reviews/Yin_R_A3059_v1.md#finding) independently checked the argument against the original statement.
+This finding leaves the special sequence of Lemma 2 outside its scope.

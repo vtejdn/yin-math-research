@@ -68,3 +68,17 @@ The summability assumption in [Corollary 3.5, p. 13](../../../literature/pdf/Rai
 The proof uses \(\sum_k\alpha_k<\infty\).
 This notation does not enter the proof of Lemma 3.3.
 The observation concerns arXiv v2.
+
+<a id="product-cutoff"></a>
+## Maximum norm cutoffs
+
+I also checked the maximum norm case of [Proposition 3.11, pp. 14–15](../../../literature/pdf/Rai22--arxiv-v2.pdf#page=14).
+For a compact set in an open subset of \(\mathbb R^d\), take positive nonincreasing lengths \(\ell_i\), \(i\ge1\), summing to less than the distance to the complement.
+Center the density above with these lengths and take the product in all coordinates.
+It has support in the cube with radius half the sum of lengths.
+For a derivative of total order \(n\), the integral norm is at most \(2^n/(\ell_1\cdots\ell_n)\).
+Indeed the integral norms multiply, and successive initial segments of the lengths have product at least the product of the first \(n\) lengths.
+The convolution with the indicator of the neighborhood of half the given distance is one near the compact set, supported inside the open set and satisfies this same supremum bound on each partial derivative.
+Expansion of directional derivatives gives the dimension cost for that norm.
+This verifies the maximum norm construction used here.
+I do not use the subsequent comparison of arbitrary norms.
