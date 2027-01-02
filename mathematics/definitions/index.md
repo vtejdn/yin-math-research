@@ -286,6 +286,8 @@ The [rows in C2988](../claims/Yin_C_A2988_v1.md#short-words-fixing-a-prescribed-
 [C2991](../claims/Yin_C_A2991_v1.md#two-arrays-in-one-action) compares two choices of the rows for one action.
 [C2992](../claims/Yin_C_A2992_v1.md#repeated-copies) uses one normalized matrix trace for the tensor copies of the entries.
 [C2993](../claims/Yin_C_A2993_v1.md#a-logarithmic-moment-estimate) restores the summed trace for the logarithmic moments of the original matrices.
+[C2994](../claims/Yin_C_A2994_v1.md#a-finite-family-of-subgroups) compares the restrictions for the two finite-orbit subgroups attached to each set of ratios.
+[C2995](../claims/Yin_C_A2995_v1.md#two-restrictions-of-the-same-matrix) chooses the second acting subgroup by fixing the sites in \(F_W\), so its intersection with the actual stabilizer has finite index in the latter.
 
 ### Twists and the two reductions
 

@@ -1490,6 +1490,14 @@ For three positions with pairwise ratios of infinite order the scalar mass at ze
 This gives a bound for moments of order \(0<q<\log 3/(\alpha\log 2)\) of the negative logarithm after normalization.
 In particular \(q=1\) works for three positions on one site with torsion-free lamps, all site orbits infinite and an arbitrary commuting action of \(J\).
 Under the quadratic inequality, for square integral inputs and sofic \(J\) this gives a lower bound at fixed \(d,k\).
+
+[C2994](../claims/Yin_C_A2994_v1.md#decision-reviewed-comparison-count) reduces the estimates for restrictions to a finite family of subgroups closed under conjugation, provided logarithmic tails transfer back to the actual stabilizers.
+[C2995](../claims/Yin_C_A2995_v1.md#decision-reviewed-central-returns) verifies the transfer for any commuting action of the additional group on a restricted sum of lamps with torsion-free center, when the inverse letters generate the acting group as a monoid.
+This includes two generators of finite order.
+The proof separates the noncentral coordinates first, then distinguishes the terms in an abelian determinant by choosing new sites.
+Under the quadratic inequality the relative loss in C2987 is finite, even if both original omitted logarithms diverge.
+The bound still depends on the action with its two generators and a fixed finite set of sites containing the supports of the positions.
+The result excludes the exact scaled identity with equal initial projections of the polar factors in this setting.
 For a product with distinct factors [C2775](../claims/Yin_C_A2775_v1.md#two-ways-of-forcing-noninjectivity) rules out the five-state choice of coordinates.
 
 For \(X=A^*A\) write \(P=X+\pi_{\ker A}\).
