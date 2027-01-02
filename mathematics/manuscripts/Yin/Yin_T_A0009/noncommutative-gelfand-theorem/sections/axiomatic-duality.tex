@@ -233,10 +233,10 @@ The key tool is the following single-vector multiplicative identity at any maxim
 
 \begin{lemma}\label{lem:vector-multiplicative-identity}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}--\ref{ax:a3}.
-Let $x\in K$, let $f\in\Aff(K)$, and let $\Theta_0\in\cG$ satisfy $\Theta_0(e_1 e_1^*)=x$ and $\|\Theta_0^\#(f)e_1\|_2^2=\cQ_{\cG}(f)(x)$.
+Let $x\in K$, let $f\in\Aff(K)$, let $\Theta_0\in\cG$, and let $u\in\C^2$ be a unit vector satisfying $\Theta_0(uu^*)=x$ and $\|\Theta_0^\#(f)u\|_2^2=\cQ_{\cG}(f)(x)$.
 Then for every $a\in\Aff(K)$,
 \begin{equation}\label{eq:vector-multiplicative}
- \Theta_0^\#(a\star f)e_1=\Theta_0^\#(a)\,\Theta_0^\#(f)e_1.
+ \Theta_0^\#(a\star f)u=\Theta_0^\#(a)\,\Theta_0^\#(f)u.
 \end{equation}
 \end{lemma}
 
@@ -253,32 +253,32 @@ Applying \eqref{eq:q-shift} to $\cQ_{\cG}(w_k+\nu_k 1)$ inside \eqref{eq:polariz
 \end{aligned}
 \end{equation}
 
-Now fix $x\in K$, $f\in\Aff(K)$, and a maximizer $\Theta_0\in\cG$ as in the statement.
-Let $c\in\Aff(K)$ and let $v\in\C^2$ be any vector such that $\{e_1,v\}$ is a basis of $\C^2$.
-Expand $-\Theta_0^\#(f)e_1\in\C^2$ uniquely as
+Now fix $x\in K$, $f\in\Aff(K)$, $\Theta_0\in\cG$, and a unit vector $u\in\C^2$ as in the statement.
+Let $c\in\Aff(K)$ and let $v\in\C^2$ be any vector such that $\{u,v\}$ is a basis of $\C^2$.
+Expand $-\Theta_0^\#(f)u\in\C^2$ uniquely as
 \begin{equation}\label{eq:basis-expansion}
- -\Theta_0^\#(f)e_1=\alpha e_1+\beta v
+ -\Theta_0^\#(f)u=\alpha u+\beta v
  \qquad(\alpha,\beta\in\C).
 \end{equation}
 For each $\varepsilon>0$ and $\omega\in\C$ with $|\omega|=1$, set $\tilde{\beta}:=\varepsilon^{-1}\overline{\omega}\beta$ (so that $\varepsilon\omega\tilde{\beta}=\beta$, $\varepsilon^2\overline{\tilde{\beta}}=\varepsilon\omega\overline{\beta}$, and $\varepsilon^2|\tilde{\beta}|^2=|\beta|^2$), and define
 \[
  g_1:=f+\alpha 1\in\Aff(K),\qquad
  g_{2,\varepsilon}:=c+\tilde{\beta}1\in\Aff(K),\qquad
- \eta_\varepsilon:=\begin{pmatrix}e_1\\\varepsilon\omega v\end{pmatrix}\in\C^4.
+ \eta_\varepsilon:=\begin{pmatrix}u\\\varepsilon\omega v\end{pmatrix}\in\C^4.
 \]
 By \ref{ax:a3}, $M_{\Theta_0}(g_1,g_{2,\varepsilon})\in M_4(\C)_+$, so $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0$.
 Expanding the four blocks of $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon$ by means of \eqref{eq:star-scalar-shift}, Lemma~\ref{lem:bloch-pullback}\textup{(i)}, and Proposition~\ref{prop:polarized-product}\textup{(i)} (which gives $\overline{\overline{g_{2,\varepsilon}}\star g_1}=\overline{g_1}\star g_{2,\varepsilon}$) yields:
 \begin{itemize}
 \item for the $(1,1)$ block,
 \[
- e_1^*\Theta_0^\#(\overline{g_1}\star g_1)e_1
- =e_1^*\Theta_0^\#(\overline{f}\star f)e_1+2\operatorname{Re}\bigl(\alpha\,e_1^*\Theta_0^\#(f)^*e_1\bigr)+|\alpha|^2;
+ u^*\Theta_0^\#(\overline{g_1}\star g_1)u
+ =u^*\Theta_0^\#(\overline{f}\star f)u+2\operatorname{Re}\bigl(\alpha\,u^*\Theta_0^\#(f)^*u\bigr)+|\alpha|^2;
 \]
 \item for the sum of the $(1,2)$ and $(2,1)$ blocks,
 \begin{align*}
- 2\operatorname{Re}\bigl(\varepsilon\omega\,e_1^*\Theta_0^\#(\overline{g_1}\star g_{2,\varepsilon})v\bigr)
- &=2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v+\overline{\alpha}\,e_1^*\Theta_0^\#(c)v\bigr]\Bigr)\\
- &\quad+2\operatorname{Re}\bigl(\beta\,e_1^*\Theta_0^\#(f)^*v+\overline{\alpha}\beta\,e_1^*v\bigr);
+ 2\operatorname{Re}\bigl(\varepsilon\omega\,u^*\Theta_0^\#(\overline{g_1}\star g_{2,\varepsilon})v\bigr)
+ &=2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[u^*\Theta_0^\#(\overline{f}\star c)v+\overline{\alpha}\,u^*\Theta_0^\#(c)v\bigr]\Bigr)\\
+ &\quad+2\operatorname{Re}\bigl(\beta\,u^*\Theta_0^\#(f)^*v+\overline{\alpha}\beta\,u^*v\bigr);
 \end{align*}
 \item for the $(2,2)$ block,
 \[
@@ -286,31 +286,63 @@ Expanding the four blocks of $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsil
  =\varepsilon^2 v^*\Theta_0^\#(\overline{c}\star c)v+2\varepsilon\operatorname{Re}\bigl(\omega\overline{\beta}\,v^*\Theta_0^\#(c)v\bigr)+|\beta|^2\|v\|_2^2.
 \]
 \end{itemize}
-By Proposition~\ref{prop:polarized-product}\textup{(i)}, \eqref{eq:rank-one-pullback}, and the choice of $\Theta_0$, we have $e_1^*\Theta_0^\#(\overline{f}\star f)e_1=\cQ_{\cG}(f)(x)=\|\Theta_0^\#(f)e_1\|_2^2$.
-Collecting powers of $\varepsilon$ and using \eqref{eq:basis-expansion}, the $\varepsilon^0$ term is
+By Proposition~\ref{prop:polarized-product}\textup{(i)}, \eqref{eq:rank-one-pullback}, and the choice of $(\Theta_0,u)$, we have $u^*\Theta_0^\#(\overline{f}\star f)u=\cQ_{\cG}(f)(x)=\|\Theta_0^\#(f)u\|_2^2$.
+Collecting powers of $\varepsilon$ and using \eqref{eq:basis-expansion} together with $\|u\|_2=1$, the $\varepsilon^0$ term is
 \begin{align*}
- &e_1^*\Theta_0^\#(\overline{f}\star f)e_1
-  +2\operatorname{Re}\bigl(e_1^*\Theta_0^\#(f)^*(\alpha e_1+\beta v)\bigr)
-  +\|\alpha e_1+\beta v\|_2^2\\
- &\qquad=\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2-2\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2+\bigl\|\Theta_0^\#(f)e_1\bigr\|_2^2
+ &u^*\Theta_0^\#(\overline{f}\star f)u
+  +2\operatorname{Re}\bigl(u^*\Theta_0^\#(f)^*(\alpha u+\beta v)\bigr)
+  +\|\alpha u+\beta v\|_2^2\\
+ &\qquad=\bigl\|\Theta_0^\#(f)u\bigr\|_2^2-2\bigl\|\Theta_0^\#(f)u\bigr\|_2^2+\bigl\|\Theta_0^\#(f)u\bigr\|_2^2
   =0.
 \end{align*}
-Since $\overline{\alpha}e_1^*+\overline{\beta}v^*=-(\Theta_0^\#(f)e_1)^*$ by \eqref{eq:basis-expansion}, the inequality $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0$ simplifies to
+Since $\overline{\alpha}u^*+\overline{\beta}v^*=-(\Theta_0^\#(f)u)^*$ by \eqref{eq:basis-expansion}, the inequality $\eta_\varepsilon^* M_{\Theta_0}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0$ simplifies to
 \[
- 0\le 2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)
+ 0\le 2\varepsilon\operatorname{Re}\Bigl(\omega\bigl[u^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)u\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)
   +\varepsilon^2 v^*\Theta_0^\#(\overline{c}\star c)v.
 \]
 Dividing by $\varepsilon>0$ and letting $\varepsilon\downarrow 0$ gives
 \[
- \operatorname{Re}\Bigl(\omega\bigl[e_1^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)\ge 0
+ \operatorname{Re}\Bigl(\omega\bigl[u^*\Theta_0^\#(\overline{f}\star c)v-\bigl(\Theta_0^\#(f)u\bigr)^*\Theta_0^\#(c)v\bigr]\Bigr)\ge 0
 \]
 for every $\omega\in\C$ with $|\omega|=1$, which forces
 \[
- e_1^*\Theta_0^\#(\overline{f}\star c)v=\bigl(\Theta_0^\#(f)e_1\bigr)^*\Theta_0^\#(c)v.
+ u^*\Theta_0^\#(\overline{f}\star c)v=\bigl(\Theta_0^\#(f)u\bigr)^*\Theta_0^\#(c)v.
 \]
-Applying this equality to $v=e_2$ and $v=e_1+e_2$ and subtracting shows that it also holds for $v=e_1$, and hence $e_1^*\Theta_0^\#(\overline{f}\star c)=(\Theta_0^\#(f)e_1)^*\Theta_0^\#(c)$ in $M_{1,2}(\C)$.
+Choosing a unit vector $u_\perp\in\C^2$ orthogonal to $u$, applying this equality to $v=u_\perp$ and $v=u+u_\perp$, and subtracting shows that it also holds for $v=u$, and hence $u^*\Theta_0^\#(\overline{f}\star c)=(\Theta_0^\#(f)u)^*\Theta_0^\#(c)$ in $M_{1,2}(\C)$.
 Taking matrix adjoints, setting $a:=\overline{c}\in\Aff(K)$, and using Lemma~\ref{lem:bloch-pullback}\textup{(i)} and Proposition~\ref{prop:polarized-product}\textup{(i)} yields \eqref{eq:vector-multiplicative}.
 \end{proof}
+
+\begin{corollary}\label{cor:single-map-product}
+Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}--\ref{ax:a3}.
+Let $a,f\in\Aff(K)$, let $x\in K$, let $\Theta_0\in\cG$, and let $u\in\C^2$ be a unit vector satisfying $\Theta_0(uu^*)=x$ and $\|\Theta_0^\#(f)u\|_2^2=\cQ_{\cG}(f)(x)$.
+Then for any unit vector $v\in\C^2$ orthogonal to $u$,
+\begin{equation}\label{eq:single-map-product}
+ (a\star f)(x)
+ =u^*\Theta_0^\#(a)\Theta_0^\#(f)u
+ =a(x)\,f(x)+\bigl(u^*\Theta_0^\#(a)v\bigr)\bigl(v^*\Theta_0^\#(f)u\bigr).
+\end{equation}
+In particular, for every unital $C^*$-algebra $\cA$, this identity holds on $S_1(\cA)$ with $\cG=\cG(\cA)$ whenever $\Phi\in S_2(\cA)$ and a unit vector $u\in\C^2$ satisfy $\Theta_\Phi(uu^*)=\varphi$ and $\|\Theta_\Phi^\#(f)u\|_2^2=\cQ_{\cG(\cA)}(f)(\varphi)$.
+\end{corollary}
+
+\begin{proof}
+Left-multiplying \eqref{eq:vector-multiplicative} by $u^*$, applying \eqref{eq:rank-one-pullback}, and expanding the matrix product in the orthonormal basis $\{u,v\}$ of $\C^2$ yields
+\begin{align*}
+ (a\star f)(x)
+ &=u^*\Theta_0^\#(a\star f)u\\
+ &=u^*\Theta_0^\#(a)\Theta_0^\#(f)u\\
+ &=\bigl(u^*\Theta_0^\#(a)u\bigr)\bigl(u^*\Theta_0^\#(f)u\bigr)+\bigl(u^*\Theta_0^\#(a)v\bigr)\bigl(v^*\Theta_0^\#(f)u\bigr)\\
+ &=a(x)\,f(x)+\bigl(u^*\Theta_0^\#(a)v\bigr)\bigl(v^*\Theta_0^\#(f)u\bigr),
+\end{align*}
+where the last equality again uses \eqref{eq:rank-one-pullback}.
+The specialization to $S_1(\cA)$ and $\cG(\cA)$ follows immediately from Proposition~\ref{prop:forward-axioms}.
+\end{proof}
+
+\begin{remark}[Relation to Choi's multiplicative domain]\label{rem:multiplicative-domain}
+Recall Choi's multiplicative-domain criterion \cite{Cho74}: for any unital $2$-positive map $\Phi\colon\cA\rightarrow\mathcal{B}$ between unital $C^*$-algebras and any $b\in\cA$, the identity $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ holds if and only if $\Phi(ab)=\Phi(a)\Phi(b)$ for all $a\in\cA$; similarly, $\Phi(bb^*)=\Phi(b)\Phi(b)^*$ holds if and only if $\Phi(ba)=\Phi(b)\Phi(a)$ for all $a\in\cA$.
+In particular, the multiplicative domain $\{b\in\cA\mid\Phi(b^*b)=\Phi(b)^*\Phi(b)\text{ and }\Phi(bb^*)=\Phi(b)\Phi(b)^*\}$ is a $C^*$-subalgebra of $\cA$ on which $\Phi$ is a $*$-homomorphism.
+In the $C^*$-algebra case of Lemma~\ref{lem:vector-multiplicative-identity} and Corollary~\ref{cor:single-map-product}, by contrast, a maximizer $(\Theta_\Phi,u)$ (with $\Phi\in S_2(\cA)$ and unit vector $u\in\C^2$) for $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ satisfying $\Theta_\Phi(uu^*)=\varphi$ need not satisfy the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on $\C^2$, but only the scalar equality $u^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))u=0$ at $u$.
+By Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and Proposition~\ref{prop:forward-axioms}, Lemma~\ref{lem:vector-multiplicative-identity} shows that this weaker condition at the single vector $u$ already implies the vector multiplicative identity $\Phi(ab)u=\Phi(a)\Phi(b)u$ for every $a\in\cA$, which in turn yields $u^*\Phi(ab)u=u^*\Phi(a)\Phi(b)u$ and \eqref{eq:single-map-product}.
+\end{remark}
 
 \begin{theorem}\label{thm:converse-reconstruction}
 Let $K$ be a compact convex space and let $\cG\subseteq\Aff(B^3,K)$ satisfy \ref{ax:a1}--\ref{ax:a3}.
@@ -334,11 +366,11 @@ Moreover, for every $f\in\cA_K$ and $x\in K$, the evaluation isomorphism $\Gamma
 \begin{proof}
 (i) We first verify that $\star$ is complex-bilinear and associative on $\Aff(K)$.
 Fix $x\in K$ and $f\in\Aff(K)$, and choose a maximizer $\Theta_0\in\cG$ for $\cQ_{\cG}(f)(x)$ with $\Theta_0(e_1 e_1^*)=x$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(ii)}).
-Left-multiplying \eqref{eq:vector-multiplicative} by $e_1^*$ and using \eqref{eq:rank-one-pullback} gives
-\begin{equation}\label{eq:scalar-multiplicative-converse}
- (a\star f)(x)=e_1^*\Theta_0^\#(a\star f)e_1=e_1^*\Theta_0^\#(a)\,\Theta_0^\#(f)e_1
+By \eqref{eq:single-map-product} with $u=e_1$,
+\[
+ (a\star f)(x)=e_1^*\Theta_0^\#(a)\,\Theta_0^\#(f)e_1
  \qquad\bigl(a\in\Aff(K)\bigr).
-\end{equation}
+\]
 Because $\Theta_0$ depends only on $(x,f)$ and $a\mapsto\Theta_0^\#(a)$ is complex-linear (Lemma~\ref{lem:bloch-pullback}\textup{(i)}), the map $a\mapsto(a\star f)(x)$ is complex-linear at every $x\in K$; hence $\star$ is complex-linear in its first variable.
 By $\overline{f\star g}=\overline{g}\star\overline{f}$ (Proposition~\ref{prop:polarized-product}\textup{(i)}), for all $b_1,b_2\in\Aff(K)$ and $\mu_1,\mu_2\in\C$,
 \[
@@ -349,7 +381,7 @@ By $\overline{f\star g}=\overline{g}\star\overline{f}$ (Proposition~\ref{prop:po
 so $\star$ is complex-bilinear on $\Aff(K)$.
 
 Next, let $f,c\in\Aff(K)$ and $x\in K$, and keep the maximizer $\Theta_0$ for $(x,f)$.
-Applying \eqref{eq:scalar-multiplicative-converse} with $a:=\overline{f}\star c=\overline{\overline{c}\star f}$ and then \eqref{eq:vector-multiplicative} with $a=\overline{c}$ (using Lemma~\ref{lem:bloch-pullback}\textup{(i)}) yields
+Applying \eqref{eq:single-map-product} (with $u=e_1$) to $a:=\overline{f}\star c=\overline{\overline{c}\star f}$ and then \eqref{eq:vector-multiplicative} (with $u=e_1$) to $a=\overline{c}$ (using Lemma~\ref{lem:bloch-pullback}\textup{(i)}) yields
 \begin{equation}\label{eq:triple-product-quadratic}
 \begin{aligned}
  \bigl((\overline{f}\star c)\star f\bigr)(x)

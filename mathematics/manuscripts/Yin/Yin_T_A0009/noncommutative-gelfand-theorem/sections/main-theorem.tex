@@ -1,7 +1,7 @@
 % Responsible local sources: Yin_C_A1281_v2 (Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clause 3).
 \section{Proofs of the main results}\label{sec:main-theorem}
 
-We first prove Proposition~\ref{prop:cstar-quadratic-envelope}, then deduce Theorem~\ref{thm:main} and Proposition~\ref{prop:single-map-product}, and conclude with the commutative specialization in Corollary~\ref{cor:commutative-case}.
+We first prove Proposition~\ref{prop:cstar-quadratic-envelope}, then deduce Theorem~\ref{thm:main}, and conclude with the commutative specialization in Corollary~\ref{cor:commutative-case}.
 
 \begin{proposition}\label{prop:cstar-quadratic-envelope}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -113,96 +113,6 @@ Applying Lemma~\ref{lem:kadison-surjectivity} to the self-adjoint element $a^*a\
 Therefore $\Gamma\colon\cA\rightarrow(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is an isometric $*$-isomorphism.
 In particular, $(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
 \end{proof}
-
-\begin{proposition}\label{prop:single-map-product}
-Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, let $\varphi\in S_1(\cA)$, let $\Phi\in S_2(\cA)$, and let $u\in\C^2$ be a unit vector.
-If $\Theta_\Phi(uu^*)=\varphi$ and $(\Theta_\Phi,u)$ attains the supremum
-\[
- \cQ_{\cG(\cA)}(g)(\varphi)
- =\sup_{\substack{\Theta\in\cG(\cA),\ \|w\|_2=1\\ \Theta(ww^*)=\varphi}}
- \bigl\|\Theta^\#(g)w\bigr\|_2^2,
-\]
-then for any unit vector $v\in\C^2$ orthogonal to $u$,
-\begin{equation}\label{eq:single-map-product}
- (f\star g)(\varphi)
- =u^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)u
- =f(\varphi)\,g(\varphi)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr).
-\end{equation}
-\end{proposition}
-
-\begin{proof}
-By Lemma~\ref{lem:kadison-surjectivity}, we may write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$.
-By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
-\[
- \bigl\|\Theta_\Phi^\#(g)u\bigr\|_2^2
- =\cQ_{\cG(\cA)}(g)(\varphi)
- =\varphi(b^*b).
-\]
-
-For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
-By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
-By \eqref{eq:rank-one-pullback}, \eqref{eq:probe-pullback-is-phi}, and $\Theta_\Phi(uu^*)=\varphi$, we have
-\[
- u^*\Phi(c)u
- =u^*\Theta_\Phi^\#(\Gamma(c))u
- =\Gamma(c)\bigl(\Theta_\Phi(uu^*)\bigr)
- =\varphi(c)
- \qquad(c\in\cA).
-\]
-In particular, since $\Phi(b)=\Theta_\Phi^\#(g)$ by \eqref{eq:probe-pullback-is-phi},
-\[
- u^*\Delta(b)u
- =u^*\Phi(b^*b)u-\bigl\|\Phi(b)u\bigr\|_2^2
- =\varphi(b^*b)-\bigl\|\Theta_\Phi^\#(g)u\bigr\|_2^2
- =0.
-\]
-For any $\lambda\in\C$, expanding $\Delta(b+\lambda a^*)$ gives
-\[
- \Delta(b+\lambda a^*)
- =\Delta(b)+\lambda\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)
-  +\overline{\lambda}\bigl(\Phi(ab)-\Phi(a^*)^*\Phi(b)\bigr)+|\lambda|^2\Delta(a^*).
-\]
-Since $\Phi$ is $2$-positive, it is positive \cite[Chapter~3, p.~26]{Pau02} and hence preserves adjoints \cite[pp.~66--67]{AS01}, so the two middle terms are adjoints of each other.
-Using the positivity of $\Delta(b+\lambda a^*)$ and $u^*\Delta(b)u=0$, we therefore obtain
-\[
- 0\le u^*\Delta(b+\lambda a^*)u
- =2\operatorname{Re}\Bigl(\lambda\,u^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)u\Bigr)
-  +|\lambda|^2 u^*\Delta(a^*)u.
-\]
-Since this inequality holds for all $\lambda\in\C$, the term $u^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)u$ must vanish.
-Hence
-\[
- \varphi(b^*a^*)
- =u^*\Phi(b^*a^*)u
- =u^*\Phi(b)^*\Phi(a^*)u.
-\]
-
-Taking complex conjugates in this identity and using that both $\varphi$ and $\Phi$ preserve adjoints yields
-\begin{equation}\label{eq:single-vector-multiplicative}
- \varphi(ab)
- =u^*\Phi(ab)u
- =u^*\Phi(a)\Phi(b)u.
-\end{equation}
-Using Theorem~\ref{thm:main}, \eqref{eq:single-vector-multiplicative}, \eqref{eq:probe-pullback-is-phi}, and the orthonormal basis $\{u,v\}$ of $\C^2$, we obtain
-\begin{align*}
- (f\star g)(\varphi)
- &=\Gamma(ab)(\varphi)\\
- &=\varphi(ab)\\
- &=u^*\Phi(a)\Phi(b)u\\
- &=u^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)u\\
- &=\bigl(u^*\Theta_\Phi^\#(f)u\bigr)\bigl(u^*\Theta_\Phi^\#(g)u\bigr)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr)\\
- &=f(\varphi)\,g(\varphi)+\bigl(u^*\Theta_\Phi^\#(f)v\bigr)\bigl(v^*\Theta_\Phi^\#(g)u\bigr).
-\end{align*}
-The last equality uses $u^*\Theta_\Phi^\#(f)u=f(\varphi)$ and $u^*\Theta_\Phi^\#(g)u=g(\varphi)$ from \eqref{eq:rank-one-pullback}.
-This proves \eqref{eq:single-map-product}.
-\end{proof}
-
-\begin{remark}[Relation to Choi's multiplicative domain]\label{rem:multiplicative-domain}
-Recall Choi's multiplicative-domain criterion \cite{Cho74}: for any unital $2$-positive map $\Phi\colon\cA\rightarrow\mathcal{B}$ between unital $C^*$-algebras and any $b\in\cA$, the identity $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ holds if and only if $\Phi(ab)=\Phi(a)\Phi(b)$ for all $a\in\cA$; similarly, $\Phi(bb^*)=\Phi(b)\Phi(b)^*$ holds if and only if $\Phi(ba)=\Phi(b)\Phi(a)$ for all $a\in\cA$.
-In particular, the multiplicative domain $\{b\in\cA\mid\Phi(b^*b)=\Phi(b)^*\Phi(b)\text{ and }\Phi(bb^*)=\Phi(b)\Phi(b)^*\}$ is a $C^*$-subalgebra of $\cA$ on which $\Phi$ is a $*$-homomorphism.
-In Proposition~\ref{prop:single-map-product}, by contrast, a maximizer $(\Theta_\Phi,u)$ (with $\Phi\in S_2(\cA)$ and unit vector $u\in\C^2$) for $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ satisfying $\Theta_\Phi(uu^*)=\varphi$ need not satisfy the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on $\C^2$, but only the scalar equality $u^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))u=0$ at $u$.
-As the proof shows, this weaker condition at the single vector $u$ already implies $u^*\Phi(ab)u=u^*\Phi(a)\Phi(b)u$ (established in \eqref{eq:single-vector-multiplicative}) for every $a\in\cA$, which in turn yields \eqref{eq:single-map-product}.
-\end{remark}
 
 To conclude, we examine what happens when $\cA$ is commutative.
 In this case, $\cQ_{\cG(\cA)}(f)$ reduces to $|f|^2$ on the extreme points of $S_1(\cA)$, so $\star$ becomes pointwise multiplication there and the norm $\|\cdot\|_{\cG(\cA)}$ collapses to the uniform norm.
