@@ -156,15 +156,23 @@ Thus $\Aff(B^3,K)$ is closed in $K^{B^3}$ and hence compact Hausdorff \cite[Theo
 Whenever $t_j(\rho)=0$, the positive $2\times 2$ matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes; whenever $t_j(\rho)>0$, we have $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
 By convexity of $K$, formula \eqref{eq:m2-convex-combination} defines a map $\Theta\colon B^3\rightarrow K$.
 
-To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$.
-For each $j\in\{1,\dots,r\}$, $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
-If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, then because $\Theta_j$ is affine, we have
+To check that $\Theta$ is affine, let $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$ (the cases $\lambda\in\{0,1\}$ are immediate).
+For each $j\in\{1,\dots,r\}$, we have $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$, which vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$.
+If $t_j(\rho_1)>0$ and $t_j(\rho_2)>0$, then $t_j(\rho)>0$ and
+\[
+ t_j(\rho)^{-1}W_j\rho W_j^*
+ =\frac{\lambda t_j(\rho_1)}{t_j(\rho)}\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
+  +\frac{(1-\lambda)t_j(\rho_2)}{t_j(\rho)}\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr)
+\]
+is a convex combination in $B^3$.
+Because $\Theta_j$ is affine, multiplying by $t_j(\rho)$ gives
 \[
  t_j(\rho)\,\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
  =\lambda t_j(\rho_1)\,\Theta_j\bigl(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*\bigr)
   +(1-\lambda)t_j(\rho_2)\,\Theta_j\bigl(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*\bigr).
 \]
-If $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$, so $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, and symmetrically when $t_j(\rho_2)=0<t_j(\rho_1)$.
+If $t_j(\rho_1)=0<t_j(\rho_2)$, then $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $W_j\rho_1 W_j^*=0$, so $W_j\rho W_j^*=(1-\lambda)W_j\rho_2 W_j^*$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$.
+Thus the $j$-th summand equals $(1-\lambda)t_j(\rho_2)\,\Theta_j(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*)$, and the case $t_j(\rho_2)=0<t_j(\rho_1)$ is symmetric.
 Summing over $j$ shows that $\Theta$ is affine on $B^3$, and therefore continuous by part~\textup{(ii)}, so $\Theta\in\Aff(B^3,K)$.
 
 (v) For fixed $W_1,\dots,W_r\in M_2(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_2$ and each $\rho\in B^3$, the weights $t_j(\rho)$ and points $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ (for $t_j(\rho)>0$) are fixed, so $\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)(\rho)$ is a fixed finite convex combination in $E$ of coordinate evaluations of $\Theta_1,\dots,\Theta_r$.
@@ -262,12 +270,15 @@ Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta^\#(f)=M$, proving \eqref
 Since $f$ is continuous on $K$ and each evaluation $\Theta\mapsto\Theta(\rho)$ is continuous for the pointwise topology, the map $\Theta\mapsto\Theta^\#(f)$ is continuous on $\Aff(B^3,K)$.
 
 (viii) Let $\Theta:=\mathcal{C}_{(W_1,\dots,W_r)}(\Theta_1,\dots,\Theta_r)\in\Aff(B^3,K)$ (Lemma~\ref{lem:bloch-compactness-and-combinations}\textup{(iv)}), and set $t_j(\rho):=\Tr_2(W_j\rho W_j^*)$ ($\rho\in B^3$, $1\le j\le r$).
-For every $f\in\Aff(K)$ and $\rho\in B^3$, using $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and \eqref{eq:matrix-pullback} yields
-\[
+For every $f\in\Aff(K)$ and $\rho\in B^3$, using that $f$ is affine together with \eqref{eq:matrix-pullback} gives
+\begin{align*}
  f\bigl(\Theta(\rho)\bigr)
- =\sum_{j:\,t_j(\rho)>0}\Tr_2\bigl(W_j\rho W_j^*\Theta_j^\#(f)\bigr)
- =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j\Biggr).
-\]
+ &=\sum_{j:\,t_j(\rho)>0}t_j(\rho)\,f\Bigl(\Theta_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)\Bigr)\\
+ &=\sum_{j:\,t_j(\rho)>0}\Tr_2\bigl(W_j\rho W_j^*\Theta_j^\#(f)\bigr)\\
+ &=\sum_{j=1}^r\Tr_2\bigl(W_j\rho W_j^*\Theta_j^\#(f)\bigr)
+  =\Tr_2\Biggl(\rho\sum_{j=1}^r W_j^*\Theta_j^\#(f)W_j\Biggr),
+\end{align*}
+where the third equality uses $W_j\rho W_j^*=0$ whenever $t_j(\rho)=0$ and the last uses cyclicity of $\Tr_2$.
 Uniqueness in \eqref{eq:matrix-pullback} gives \eqref{eq:m2-convex-pullback}.
 \end{proof}
 

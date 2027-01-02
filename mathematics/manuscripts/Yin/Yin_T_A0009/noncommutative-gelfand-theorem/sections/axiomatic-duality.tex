@@ -50,7 +50,8 @@ To prove concavity, let $x_1,x_2\in K$ and $t\in[0,1]$, and by part~\textup{(ii)
 In $\C^4=\C^2\oplus\C^2$, consider the unit vector $\xi:=\sqrt{t}\,e_1\oplus\sqrt{1-t}\,e_1$ and the vector $\eta:=\sqrt{t}\,\Theta_1^\#(f)e_1\oplus\sqrt{1-t}\,\Theta_2^\#(f)e_1$.
 Choose an orthonormal pair $\{v_1,v_2\}\subseteq\C^4$ with $v_1=\xi$ and $\eta\in\operatorname{span}\{v_1,v_2\}$, and let $V:=[v_1\ \ v_2]=\binom{W_1}{W_2}\in M_{4,2}(\C)$ with $W_1,W_2\in M_2(\C)$.
 Then $W_1^*W_1+W_2^*W_2=V^*V=I_2$, so $\Theta:=\mathcal{C}_{(W_1,W_2)}(\Theta_1,\Theta_2)$ belongs to $\cG$ by \ref{ax:a1}.
-Since $W_1 e_1=\sqrt{t}\,e_1$ and $W_2 e_1=\sqrt{1-t}\,e_1$, we have $W_1 e_1 e_1^* W_1^*=t\,e_1 e_1^*$ and $W_2 e_1 e_1^* W_2^*=(1-t)\,e_1 e_1^*$, whence \eqref{eq:m2-convex-combination} gives $\Theta(e_1 e_1^*)=tx_1+(1-t)x_2$.
+Since $Ve_1=v_1=\xi$, we have $W_1 e_1=\sqrt{t}\,e_1$ and $W_2 e_1=\sqrt{1-t}\,e_1$.
+Hence $W_1 e_1 e_1^* W_1^*=t\,e_1 e_1^*$ and $W_2 e_1 e_1^* W_2^*=(1-t)\,e_1 e_1^*$, with traces $t_1(e_1 e_1^*)=t$ and $t_2(e_1 e_1^*)=1-t$, so \eqref{eq:m2-convex-combination} gives $\Theta(e_1 e_1^*)=tx_1+(1-t)x_2$ (including when $t\in\{0,1\}$).
 Moreover, by \eqref{eq:m2-convex-pullback},
 \[
  \Theta^\#(f)e_1
@@ -67,7 +68,8 @@ Because $\eta\in\operatorname{span}\{v_1,v_2\}$ and $\{v_1,v_2\}$ is orthonormal
 \]
 
 To prove upper semicontinuity, let $c\in\R$ and consider the superlevel set $S_c:=\{x\in K\mid\cQ_{\cG}(f)(x)\ge c\}$.
-By part~\textup{(ii)}, $S_c$ is the image of the closed (hence compact) subset $\{\Theta\in\cG\mid\|\Theta^\#(f)e_1\|_2^2\ge c\}$ of $\cG$ under the continuous evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$, so $S_c$ is compact and therefore closed in the Hausdorff space $K$ \cite[Theorems~26.2 and~26.5]{Mun00}.
+By Lemma~\ref{lem:bloch-pullback}\textup{(vii)}, the subset $F_c:=\{\Theta\in\cG\mid\|\Theta^\#(f)e_1\|_2^2\ge c\}$ is closed in the compact space $\cG$ and hence compact \cite[Theorem~26.2]{Mun00}.
+By part~\textup{(ii)} and the definition of $\cQ_{\cG}(f)$, $S_c$ is the image of $F_c$ under the continuous evaluation map $\Theta\mapsto\Theta(e_1 e_1^*)$, so $S_c$ is compact and therefore closed in the Hausdorff space $K$ \cite[Theorems~26.3 and~26.5]{Mun00}.
 \end{proof}
 
 We first verify that every unital $C^*$-algebra satisfies \ref{ax:a1}--\ref{ax:a3}.
@@ -299,7 +301,7 @@ Expanding the equality
  \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\overline{f_k}\star(c\star f_k)
  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,(\overline{f_k}\star c)\star f_k
 \]
-by complex-bilinearity of $\star$ cancels all cross terms except the $k$-independent factor $\mathrm{i}^k\mathrm{i}^{-k}=1$, giving $a\star(c\star d)=(a\star c)\star d$.
+by complex-bilinearity of $\star$ cancels all terms except the $k$-independent term (with factor $\mathrm{i}^k\mathrm{i}^{-k}=1$), giving $a\star(c\star d)=(a\star c)\star d$.
 Thus $\star$ is associative.
 
 To prove submultiplicativity of $\|\cdot\|_{\cG}$, let $b,f\in\Aff(K)$ and $x\in K$, and again let $\Theta_0\in\cG$ attain $\cQ_{\cG}(f)(x)$ with $\Theta_0(e_1 e_1^*)=x$.
@@ -360,6 +362,7 @@ Put $v_1:=Ve_1$ and $v_2:=Ve_2$, which are orthonormal vectors in $\mathcal{H}$,
  \qquad(b\in\cA_K).
 \]
 Since $b\mapsto\langle v_1,\pi(b)v_1\rangle$ lies in $S_1(\cA_K)$ and $\mathrm{ev}$ is bijective, there is a unique $x\in K$ with $b(x)=\langle v_1,\pi(b)v_1\rangle$ for all $b\in\cA_K$.
+Note that for every $b\in\cA_K$, Proposition~\ref{prop:polarized-product}\textup{(i)} and the $*$-homomorphism property of $\pi$ give $\cQ_{\cG}(b)(x)=(\overline{b}\star b)(x)=\langle v_1,\pi(\overline{b}\star b)v_1\rangle=\|\pi(b)v_1\|^2$.
 
 We first treat the case where $v_2=\pi(a)v_1$ for some $a\in\cA_K$ satisfying $a(x)=0$ and $\cQ_{\cG}(a)(x)=\|\pi(a)v_1\|^2=1$.
 Choose $\Theta_0\in\cG$ with $\Theta_0(e_1 e_1^*)=x$ and $\|\Theta_0^\#(a)e_1\|_2^2=\cQ_{\cG}(a)(x)=1$ (Lemma~\ref{lem:a1-compactness-attainment}\textup{(ii)}), and set $u:=\Theta_0^\#(a)e_1\in\C^2$.
@@ -391,7 +394,8 @@ In the general case, let $\mathcal{L}:=\overline{\pi(\cA_K)v_1}\subseteq\mathcal
 Because $\pi$ is a $*$-representation, both $\mathcal{L}$ and $\mathcal{L}^\perp$ reduce $\pi(\cA_K)$, so $\langle v_1,\pi(b)w_1\rangle=0$ and $\langle w_0,\pi(b)w_1\rangle=0$ for all $b\in\cA_K$.
 Moreover, $v_1\in\mathcal{L}$ and $v_2\perp v_1$ imply $w_0\perp v_1$ and $\|w_0\|^2+\|w_1\|^2=1$.
 If $w_0\ne 0$, set $\widehat{w}_0:=\|w_0\|^{-1}w_0\in\mathcal{L}\cap\{v_1\}^\perp$ and choose a sequence $(b_n)$ in $\cA_K$ with $\pi(b_n)v_1\rightarrow\widehat{w}_0$.
-Putting $\tilde{b}_n:=b_n-b_n(x)1$ gives $\langle v_1,\pi(\tilde{b}_n)v_1\rangle=0$ and $\pi(\tilde{b}_n)v_1=\pi(b_n)v_1-\langle v_1,\pi(b_n)v_1\rangle v_1\rightarrow\widehat{w}_0$, so $\|\pi(\tilde{b}_n)v_1\|\rightarrow 1$.
+Putting $\tilde{b}_n:=b_n-b_n(x)1$ gives $\langle v_1,\pi(\tilde{b}_n)v_1\rangle=0$.
+Since $\widehat{w}_0\perp v_1$, we have $\langle v_1,\pi(b_n)v_1\rangle\rightarrow\langle v_1,\widehat{w}_0\rangle=0$, so $\pi(\tilde{b}_n)v_1=\pi(b_n)v_1-\langle v_1,\pi(b_n)v_1\rangle v_1\rightarrow\widehat{w}_0$ and $\|\pi(\tilde{b}_n)v_1\|\rightarrow 1$.
 For sufficiently large $n$, the normalized elements $a_n:=\|\pi(\tilde{b}_n)v_1\|^{-1}\tilde{b}_n$ satisfy $a_n(x)=0$, $\cQ_{\cG}(a_n)(x)=\|\pi(a_n)v_1\|^2=1$, and $\pi(a_n)v_1\rightarrow\widehat{w}_0$.
 By the cyclic case just established, for each such $n$ there exists $\Theta_n\in\cG$ whose pullback $\Theta_n^\#$ is the compression of $\pi$ to $\{v_1,\pi(a_n)v_1\}$.
 As $n\rightarrow\infty$, $\Theta_n^\#(b)$ converges for every $b\in\cA_K$ to the compression $\Phi_0(b)$ of $\pi(b)$ to $\{v_1,\widehat{w}_0\}$, so $\mathrm{ev}(\Theta_n(\rho))\rightarrow\Theta_{\Phi_0}(\rho)$ in $S_1(\cA_K)$ for every $\rho\in B^3$.

@@ -91,7 +91,12 @@ By continuity of $g^2$ at $e$, choose a relatively open neighborhood $U$ of $e$ 
 If $U=K$, then every $(x,s)$ in the generating set of $C_-$ satisfies $s\le g(e)^2+\delta$, so $t\le g(e)^2+\delta$.
 Otherwise, $K\setminus U$ is non-empty and compact, its closed convex hull $C_U:=\overline{\operatorname{co}}(K\setminus U)\subseteq K$ is compact and convex, and $e\notin C_U$ (if $e\in C_U$, then extremality of $e$ in $K\supseteq C_U$ would make $e$ an extreme point of $C_U$, forcing $e\in K\setminus U$ by Milman's theorem \cite[Theorem~V.7.8]{Con90}, a contradiction).
 Choose a net of finite convex combinations $\sum_{i=1}^{m_\alpha}\lambda_{\alpha,i}(x_{\alpha,i},s_{\alpha,i})\rightarrow(e,t)$ with $x_{\alpha,i}\in K$ and $-M-1\le s_{\alpha,i}\le g(x_{\alpha,i})^2$, and put $\Lambda_\alpha:=\sum_{i:\,x_{\alpha,i}\notin U}\lambda_{\alpha,i}\in[0,1]$.
-We must have $\Lambda_\alpha\rightarrow 0$: otherwise, passing to a subnet with $\Lambda_\beta\rightarrow\Lambda\in(0,1]$, $\Lambda_\beta^{-1}\sum_{x_{\beta,i}\notin U}\lambda_{\beta,i}x_{\beta,i}\rightarrow y\in C_U$, and (if $\Lambda<1$) $(1-\Lambda_\beta)^{-1}\sum_{x_{\beta,i}\in U}\lambda_{\beta,i}x_{\beta,i}\rightarrow z\in K$ would yield $e=\Lambda y+(1-\Lambda)z$ with $\Lambda>0$ and $y\in C_U\not\ni e$, contradicting $e\in\partial_{\mathrm{e}}K$.
+We claim that $\Lambda_\alpha\rightarrow 0$.
+Otherwise, passing to a subnet with $\Lambda_\beta\rightarrow\Lambda\in(0,1]$ (so $\Lambda_\beta>0$ eventually), set $y_\beta:=\Lambda_\beta^{-1}\sum_{x_{\beta,i}\notin U}\lambda_{\beta,i}x_{\beta,i}\in C_U$, and define $z_\beta:=(1-\Lambda_\beta)^{-1}\sum_{x_{\beta,i}\in U}\lambda_{\beta,i}x_{\beta,i}\in K$ when $\Lambda_\beta<1$ and $z_\beta:=e\in K$ when $\Lambda_\beta=1$.
+Then $\sum_{i=1}^{m_\beta}\lambda_{\beta,i}x_{\beta,i}=\Lambda_\beta y_\beta+(1-\Lambda_\beta)z_\beta$ for all $\beta$.
+Passing to a further subnet using compactness of $C_U$ and $K$, we may assume $y_\beta\rightarrow y\in C_U$ and $z_\beta\rightarrow z\in K$, whence $e=\Lambda y+(1-\Lambda)z$.
+If $\Lambda=1$, then $e=y\in C_U$, contradicting $e\notin C_U$; if $\Lambda\in(0,1)$, then $y\ne e$ (since $e\notin C_U$) contradicts $e\in\partial_{\mathrm{e}}K$.
+Thus $\Lambda_\alpha\rightarrow 0$.
 Hence
 \[
  \sum_{i=1}^{m_\alpha}\lambda_{\alpha,i}s_{\alpha,i}
@@ -106,7 +111,8 @@ Therefore $g(e)^2\le S(g)(e)\le h_\varepsilon(e)<g(e)^2+\varepsilon$ for every $
 
 Let $Y:=\overline{\partial_{\mathrm{e}}K}\subseteq K$, which is non-empty and compact Hausdorff.
 By continuity, $S(g)(y)=g(y)^2$ for every $y\in Y$ and $g\in\Aff_{\R}(K)$.
-Since $K=\overline{\operatorname{co}}(\partial_{\mathrm{e}}K)$ \cite[Theorem~V.7.4]{Con90}, every $h\in\Aff_{\R}(K)$ satisfies $\|h\|_\infty=\sup_{e\in\partial_{\mathrm{e}}K}|h(e)|=\|h|_Y\|_{C_{\R}(Y)}$, where $C_{\R}(Y)$ denotes the space of continuous real-valued functions on $Y$ with the uniform norm; thus restriction $R_Y\colon\Aff_{\R}(K)\rightarrow C_{\R}(Y)$ is a real-linear isometry onto a closed subspace of $C_{\R}(Y)$ containing $1$ and separating points of $Y$.
+Since $K=\overline{\operatorname{co}}(\partial_{\mathrm{e}}K)$ \cite[Theorem~V.7.4]{Con90}, every $h\in\Aff_{\R}(K)$ satisfies $\|h\|_\infty=\sup_{e\in\partial_{\mathrm{e}}K}|h(e)|=\|h|_Y\|_{C_{\R}(Y)}$, where $C_{\R}(Y)$ denotes the space of continuous real-valued functions on $Y$ with the uniform norm.
+Because $(\Aff_{\R}(K),\|\cdot\|_\infty)$ is complete, restriction $R_Y\colon\Aff_{\R}(K)\rightarrow C_{\R}(Y)$ is a real-linear isometry onto a closed subspace of $C_{\R}(Y)$ containing $1$ and separating points of $Y$.
 For any $g_1,g_2\in\Aff_{\R}(K)$, the element $b:=\frac{1}{4}(S(g_1+g_2)-S(g_1-g_2))\in\Aff_{\R}(K)$ satisfies $b(y)=g_1(y)g_2(y)$ for every $y\in Y$, so $R_Y(\Aff_{\R}(K))$ is a closed unital subalgebra of $C_{\R}(Y)$ separating points of $Y$.
 By the Stone--Weierstrass theorem \cite[Theorem~V.8.1 and Corollary~V.8.2]{Con90}, we have $R_Y(\Aff_{\R}(K))=C_{\R}(Y)$.
 Moreover, if $y\in Y$ satisfies $y=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $x_1,x_2\in K$, then for every $g\in\Aff_{\R}(K)$,
@@ -182,12 +188,13 @@ Direct calculation gives
  A_0^*A_0=(\sigma_1-\mathrm{i}\sigma_3)(\sigma_1+\mathrm{i}\sigma_3)=2I_2+2\sigma_2.
 \]
 Suppose for contradiction that $\cQ_{\cG_{\mathrm{sym}}}(f_0)\in\Aff_{\R}(K_{\mathrm{sym}})$.
-By Proposition~\ref{prop:quadratic-envelope}\textup{(iii)}, $\cQ_{\cG_{\mathrm{sym}}}(f_0)=h_{C_*}$ is the pointwise least element of $\cU_{\cG_{\mathrm{sym}}}(f_0)$.
+By Proposition~\ref{prop:quadratic-envelope}\textup{(iii)}, $\cQ_{\cG_{\mathrm{sym}}}(f_0)=h_{C_*}$ is the pointwise least element of $\cU_{\cG_{\mathrm{sym}}}(f_0)$, where $C_*=c_{*,0}I_2+c_{*,1}\sigma_1+c_{*,3}\sigma_3$ ($c_{*,0},c_{*,1},c_{*,3}\in\R$).
 For any $h_C\in\cU_{\cG_{\mathrm{sym}}}(f_0)$, evaluating at $\Theta_{\mathrm{inc}}$ yields
 \[
- C-A_0^*A_0=(c_0-2)I_2+c_1\sigma_1-2\sigma_2+c_3\sigma_3\in M_2(\C)_+,
+ C-A_0^*A_0=(c_0-2)I_2+c_1\sigma_1-2\sigma_2+c_3\sigma_3\in M_2(\C)_+.
 \]
-which holds if and only if $c_0-2\ge(c_1^2+4+c_3^2)^{1/2}$; in particular, $c_{*,0}\ge 4$.
+Since the Hermitian matrix $c_1\sigma_1-2\sigma_2+c_3\sigma_3$ has eigenvalues $\pm(c_1^2+4+c_3^2)^{1/2}$, this positivity condition holds if and only if $c_0-2\ge(c_1^2+4+c_3^2)^{1/2}$.
+In particular, applying this to $C_*$ gives $c_{*,0}\ge 2+(c_{*,1}^2+4+c_{*,3}^2)^{1/2}\ge 4$.
 Conversely, whenever $c_0=2+(c_1^2+4+c_3^2)^{1/2}$, we have $C\ge A_0^*A_0$ in $M_2(\C)$.
 For every $\rho\in K_{\mathrm{sym}}$, applying Lemma~\ref{lem:choi-schwarz} to $\Phi(A):=\Tr_2(\rho A)I_2\in S_2(M_2(\C))$ then gives $h_C(\rho)=\Tr_2(\rho C)\ge\Tr_2(\rho A_0^*A_0)\ge|\Tr_2(\rho A_0)|^2=|f_0(\rho)|^2$, so $\Theta_\rho^\#(h_C)\ge\Theta_\rho^\#(f_0)^*\Theta_\rho^\#(f_0)$.
 By the same block-isometry inequality as in Lemma~\ref{lem:minimal-family-properties}\textup{(ii)} and closedness of $M_2(\C)_+$, it follows that $h_C\in\cU_{\cG_{\mathrm{sym}}}(f_0)$.
@@ -272,7 +279,7 @@ However, taking $f_1:=\Gamma(E_{11})$ and $f_2:=\Gamma(E_{12})$ yields
 whose central $2\times 2$ principal submatrix has determinant $\frac{1}{16}-\frac{1}{4}=-\frac{3}{16}<0$, so $M_{\Theta_{\Phi_{1/2}}}(f_1,f_2)\notin M_4(\C)_+$ and \ref{ax:a3} fails.
 
 (ii) We first construct a seven-dimensional cross product on $\R^7$ via Cayley--Dickson doubling.
-Realize the real quaternions as $\mathbb{H}:=\bigl\{\bigl(\begin{smallmatrix}z&w\\-\overline{w}&\overline{z}\end{smallmatrix}\bigr)\;\big|\;z,w\in\C\bigr\}\subseteq M_2(\C)$ with conjugation $\overline{p}:=p^*$, real part $\operatorname{Re}(p):=\frac{1}{2}\Tr_2(p)$, squared norm $|p|^2:=\det(p)=p\overline{p}$, and inner product $\langle p,r\rangle:=\operatorname{Re}(p\overline{r})$.
+Realize the real quaternions as $\mathbb{H}:=\bigl\{\bigl(\begin{smallmatrix}z&w\\-\overline{w}&\overline{z}\end{smallmatrix}\bigr)\;\big|\;z,w\in\C\bigr\}\subseteq M_2(\C)$ (writing $1:=I_2\in\mathbb{H}$) with conjugation $\overline{p}:=p^*$, real part $\operatorname{Re}(p):=\frac{1}{2}\Tr_2(p)$, squared norm $|p|^2:=\det(p)$ (so $p\overline{p}=|p|^2 I_2$), and inner product $\langle p,r\rangle:=\operatorname{Re}(p\overline{r})$.
 On $\mathbb{O}:=\mathbb{H}\oplus\mathbb{H}$ with inner product $\langle(p,q),(r,s)\rangle:=\langle p,r\rangle+\langle q,s\rangle$ and squared norm $|(p,q)|^2=|p|^2+|q|^2$, define
 \[
  (p,q)(r,s):=(pr-\overline{s}q,\;sp+q\overline{r}).
@@ -358,6 +365,7 @@ Fix an orthonormal pair $v_1,v_2\in\R^7$, put $v_3:=v_1\times v_2$, choose a uni
 Because $-J_{v_4}$ is an orthogonal operator on $v_4^\perp$ mapping $P:=\operatorname{span}\{v_1,v_2,v_3\}$ into $P^\perp\cap v_4^\perp$, $\{v_1,\dots,v_7\}$ is an orthonormal basis of $\R^7$ with $v_4\times v_{4+j}=v_j$ ($j=1,2,3$).
 For any pairwise orthogonal unit vectors $x,y,z\in\R^7$, applying $J_s^2=-I_{s^\perp}$ to $s:=(x+y)/\sqrt{2}$ yields $x\times(y\times z)=-y\times(x\times z)$.
 Applying this to $(v_4,v_1,v_6)$, $(v_4,v_2,v_7)$, and $(v_4,v_3,v_5)$ gives $v_4\times(v_1\times v_6)=-v_1\times v_2=-v_3=v_4\times(-v_7)$ (and cyclically).
+Since $\langle v_1\times v_6,v_4\rangle=-\langle v_1\times v_4,v_6\rangle=-\langle v_5,v_6\rangle=0$, we have $v_1\times v_6\in v_4^\perp$ (and similarly $v_2\times v_7,v_3\times v_5\in v_4^\perp$).
 By injectivity of $J_{v_4}$ on $v_4^\perp$, it follows that $v_1\times v_6=-v_7$, $v_2\times v_7=-v_5$, and $v_3\times v_5=-v_6$, and hence also $v_5\times v_6=-v_3$, $v_6\times v_7=-v_1$, and $v_7\times v_5=-v_2$.
 In particular,
 \[
